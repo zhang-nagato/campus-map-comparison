@@ -1,0 +1,256 @@
+    27942017 -2.23184 53.47842    1983 commercial   Gateway House 
+   387033351 -2.24261 53.47813    1985 office       Two St Peter's Square 
+   187806028 -2.22871 53.47810    4004 yes          Piccadilly Station Car Park 
+   136037281 -2.23351 53.47785    1801 yes          4PP 
+   984426167 -2.23458 53.47784    1292 apartments   North Block 
+   355195247 -2.23268 53.47783    1314 office       Orega Manchester Piccadilly 
+   984426168 -2.23511 53.47782      61 commercial   Three Little Words 
+   114412249 -2.23749 53.47780    3858 parking      Chorlton Street 
+    84759718 -2.24160 53.47771     114 telecommunications BT 
+   355195246 -2.23306 53.47764     708 yes          3PP 
+   136506108 -2.23548 53.47764     524 warehouse    Minto & Turner 
+  1076438778 -2.23639 53.47753     478 hotel        Leven Hotel 
+  1027198239 -2.23511 53.47751    1429 warehouse    Minshull Warehouse 
+   138623057 -2.23971 53.47746     650 yes          Townhouse Hotel Manchester 
+   984426170 -2.23433 53.47745     669 apartments   The Stack 
+   378959095 -2.24300 53.47745    2639 commercial   One St Peter's Square 
+   137862323 -2.23105 53.47742    2448 train_station Manchester Piccadilly 
+  1076438780 -2.23681 53.47727     550 apartments   Canal Court 
+   137862304 -2.23134 53.47726    3791 mall         Manchester Piccadilly 
+   695872462 -2.23768 53.47716     116 yes          拿破仑（Napoleons) Restaurant and KTV 
+   984426171 -2.23456 53.47715    1978 apartments   South Block 
+  1076438782 -2.23699 53.47708     167 hotel        The Rem Hotel 
+   639819668 -2.24263 53.47705    1527 office       Landmark 
+   695872466 -2.23792 53.47701      51 retail       Krunchy Fried Chicken 
+   695872467 -2.23798 53.47698      66 yes          The Beacon 
+   204256450 -2.23915 53.47696     705 yes          Mechanics' Institute 
+    79707651 -2.23552 53.47692    2715 school       Shena Simon Campus 
+   695872470 -2.23814 53.47688     115 yes          Centre Stage 
+   695872471 -2.23826 53.47681     126 yes          The Docs 
+  1076438786 -2.23798 53.47660     365 bar          G-A-Y 
+  1076438793 -2.23781 53.47658     200 yes          On Bar Manchester 
+   114298696 -2.23712 53.47652     402 commercial   Amazon House 
+   137862330 -2.22906 53.47649     724 yes          Platform 13 & 14 Waiting Area 
+   927306137 -2.23742 53.47637    1101 apartments   Linter Building 
+   114467930 -2.23833 53.47636     409 hotel        New Union Hotel 
+   187808442 -2.23161 53.47636     133 yes          The Bull's Head 
+   182517993 -2.23647 53.47630    1519 residential  Regency House 
+    30927973 -2.24063 53.47610    2006 commercial   Linley House 
+   927306138 -2.23714 53.47607     961 apartments   Carding Building 
+   135909529 -2.23454 53.47604   10195 university   Sackville Street Building 
+   927306136 -2.23786 53.47601    1002 apartments   Calico Building 
+   136038231 -2.22963 53.47596     583 yes          Central Manchester substation 
+   172067090 -2.23959 53.47596    1796 yes          Bloom Street Substation 
+   189642009 -2.23868 53.47575    1944 warehouse    Whitworth Locke, Civic Quarter 
+   188646686 -2.24271 53.47569    1653 yes          NCP Oxford Street 
+   152076258 -2.22794 53.47569    1625 train_station Manchester Mayfield 
+   738799442 -2.24135 53.47565    5044 commercial   St James' Buildings 
+   114604597 -2.24331 53.47559    1224 office       Canada House 
+   189642008 -2.23935 53.47555    1284 yes          NCP Manchester Palace 
+   135909528 -2.23134 53.47546    1132 university   Moffat Building 
+    79707648 -2.23211 53.47523    2488 university   Barnes Wallis Building 
+   702200294 -2.24232 53.47521    2099 commercial   Broadhurst House 
+    r5662389 -2.22868 53.47516    1239 dormitory    Piccadilly Point 
+   155766671 -2.22982 53.47510    2608 hotel        Manchester Marriott Hotel Piccadilly 
+    31178728 -2.24093 53.47507    2234 yes          Palace Theatre 
+   182517482 -2.23585 53.47507     924 apartments   Granby House 
+   117741295 -2.23827 53.47506    1510 apartments   Asia House 
+   114467021 -2.23931 53.47504    1534 apartments   India House 
+   177655207 -2.23472 53.47496     100 guardhouse   The Gatehouse 
+   178409260 -2.23647 53.47495    1471 apartments   Orient House 
+    79707649 -2.23084 53.47493     660 university   Morton Laboratory 
+    79707646 -2.23362 53.47487    3147 university   Renold Building 
+   182517477 -2.23737 53.47482     183 yes          The Garratt 
+    79707647 -2.23252 53.47479     626 university   Manchester Meeting Place 
+   996091749 -2.23717 53.47475     768 apartments   Salisbury House 
+    79707645 -2.23448 53.47465    1125 university   Paper Science Building 
+    r5662388 -2.22864 53.47464    2494 dormitory    Mill Point 
+   135909527 -2.23178 53.47463    3202 university   The Mill 
+   380223617 -2.22917 53.47455      94 yes          Office 
+   705574571 -2.24301 53.47447    1062 public       O2 Ritz 
+   714512658 -2.24116 53.47438     413 university   MMU Arts Culture & Media Hub 
+   114603870 -2.24042 53.47435    3067 hotel        Kimpton Clocktower Hotel 
+    79707650 -2.23099 53.47427    1557 university   Maths and Social Sciences Building 
+   135912656 -2.23559 53.47420    2906 dormitory    Weston Hall 
+    79707644 -2.23338 53.47414    4819 university   Pariser Building 
+   137908520 -2.23672 53.47411     485 yes          ibis Manchester Centre Princess Street 
+   248794455 -2.24107 53.47398     145 yes          Salisbury Ale House 
+   135912649 -2.23528 53.47395    1453 yes          Pendulum Hotel 
+   374924929 -2.24218 53.47393    1858 train_station Manchester Oxford Road 
+   334783122 -2.24018 53.47381      10 yes          Oxford Road Barbers 
+   136999888 -2.24091 53.47378     179 yes          O'Connell's 
+   136999886 -2.23943 53.47376     872 yes          Maldron Hotel Manchester City Centre 
+   135912654 -2.23189 53.47376    2629 university   Ferranti Building 
+   796971150 -2.23830 53.47371     635 dormitory    Vita Student Charles 
+   117741283 -2.23983 53.47367     785 apartments   Oxford Place 
+   683251147 -2.23770 53.47364    1028 dormitory    Vita Student Medlock 
+   258884945 -2.23697 53.47359     507 apartments   Montana House 
+   985533251 -2.24073 53.47347     861 apartments   Unite Students - Artisan Heights 
+   419465660 -2.23318 53.47345    3259 university   Graphene Engineering Innovation Centre 
+    83302180 -2.23442 53.47343    1531 university   Faraday Tower 
+   796971147 -2.23910 53.47339    1705 apartments   Vita Living North 
+   258884946 -2.23681 53.47329     604 apartments   Princess House 
+   135912652 -2.23502 53.47322    3087 university   George Begg Building 
+   204256468 -2.23135 53.47319     328 service      Ardwick SubStation 
+  1077172503 -2.23866 53.47318     234 sports_centre Jett 
+   796971149 -2.23796 53.47309    1621 apartments   Vita Living East 
+   990174133 -2.23736 53.47308     794 dormitory    Vita Student Nobel 
+   135912655 -2.23578 53.47308    2932 university   Manchester Institute of Biotechnology 
+   251425068 -2.23157 53.47294     624 apartments   Lockton Court 
+   990174141 -2.23676 53.47269    2198 office       No.3 Circle Square 
+  1249783145 -2.22710 53.47266    3032 commercial   Tanzaro House 
+   204921654 -2.24330 53.47264    1768 residential  Chorlton Mill 
+   796971148 -2.23869 53.47252    1116 apartments   No.2 Circle Square 
+  1249783148 -2.22792 53.47247     568 school       Spirit Studios Manchester 
+  1249783149 -2.22750 53.47238    1428 military     Ardwick Green Barracks 
+   980736035 -2.23601 53.47236    1051              Premier Inn 
+  1503821186 -2.23645 53.47227    2444 parking      NCP Manchester Circle Square 
+   r14404260 -2.23802 53.47219    3036 office       Manchester Technology Centre *1
+   151751118 -2.24266 53.47207    3676 dormitory    Manchester Student Village 
+   189641412 -2.23334 53.47205     652 apartments   Lamport Court 
+    r1846107 -2.23994 53.47185    8295 university   John Dalton Building *2
+   189641393 -2.23123 53.47169     564 apartments   Silkin Court 
+   136506110 -2.23763 53.47142    1030 university   Institute of Sport 
+  1219775403 -2.24150 53.47132    2800 university   Dalton 
+    26508327 -2.23590 53.47119    5146 university   Sugden Sports Centre 
+    r5667551 -2.24288 53.47103     326              A Block 
+  1174022089 -2.23972 53.47086     987 university   Sandra Burslem 
+   135916334 -2.23444 53.47077    1041 university   Oddfellows Hall 
+   136506119 -2.24042 53.47033    5706 university   Business School 
+   419460177 -2.23388 53.47026    3054 university   Engineering Building B 
+   136506113 -2.23943 53.47025     168 university   Bellhouse 
+   886050223 -2.23553 53.47024    2279 university   York Street Building 
+   419460176 -2.23452 53.46994    8368 university   Nancy Rothwell Building 
+   136999051 -2.23589 53.46992     260 yes          The Church of Jesus Christ of Latter-day Saints 
+    79819299 -2.23923 53.46979     999 university   Ormond Building 
+  1174037683 -2.23740 53.46975    2348 university   Grosvenor East 
+    79819297 -2.23335 53.46953    1030 university   James Chadwick Building 
+   187024712 -2.23547 53.46953    5901 yes          Manchester Aquatics Centre 
+  1174037697 -2.23804 53.46948    2628 university   Grosvenor West 
+   187675952 -2.24130 53.46939     261 apartments   Cambridge House 
+   136506106 -2.23870 53.46937     839 university   Righton Building 
+    79819291 -2.23135 53.46933     670 dormitory    The Chapel 
+   989863362 -2.23475 53.46932      42 yes          Basement Escape Shaft 
+   136506105 -2.23914 53.46929    2601 dormitory    Cavendish Hall 
+   618024231 -2.24105 53.46923     163 apartments   Church Inn 
+    r1839029 -2.24014 53.46921    4880 dormitory    Cambridge Hall *2
+   r17346265 -2.22949 53.46918    1900 apartments   Kincardine Court *1
+   618024230 -2.24099 53.46909     234 apartments   Manchester House 
+   178867194 -2.23236 53.46893    3544 yes          Aquatics Centre Car Park 
+   136506121 -2.24273 53.46887  196717 university   Manchester Metropolitan University – All Saints Campus 
+   172821402 -2.23773 53.46886    2331 university   Chatham 
+    79819305 -2.23545 53.46885    1490 university   Booth Street East Building 
+  1064638780 -2.23505 53.46885      89 yes          Active Travel Hub 
+   187676027 -2.24086 53.46884     642 dormitory    Needham Court 
+   187676024 -2.24262 53.46883     709 apartments   Cavendish Place 
+   172821442 -2.23345 53.46875    1990 university   National Graphene Institute 
+   222133995 -2.23849 53.46866    2341 university   Lowry 
+   187945509 -2.23928 53.46859     165 yes          The Salutation 
+  1006836694 -2.23900 53.46845    1178 university   School of Digital Arts 
+   172821422 -2.23186 53.46844    1801 university   Royce Hub Building 
+   563026730 -2.23281 53.46842      72 yes          Bicycle Shelter 
+   187675985 -2.24249 53.46838    1346 dormitory    Oxford Court 
+  1250952438 -2.23718 53.46834   10005 college      Royal Northern College of Music 
+   136999048 -2.23338 53.46828     509 university   Prospect House 
+    74002447 -2.23950 53.46827    1731 university   The Union 
+   187483264 -2.22944 53.46826    1082 apartments   Elizabeth Yarwood Court 
+    r5491708 -2.23452 53.46826    5136 university   Crawford House *1
+   187675996 -2.24254 53.46810     938 dormitory    Oxford Court 
+   334619210 -2.23154 53.46810    2750 university   Alan Turing Building 
+   187675984 -2.24023 53.46804    1401 dormitory    Rosamond House 
+    79819311 -2.23315 53.46794    1176 university   Information Technology Building 
+   187675990 -2.24094 53.46784    1511 dormitory    Briarfield Hall 
+    r1839025 -2.23887 53.46780    2388 dormitory    Sir Charles Groves Hall *1
+   334619208 -2.23123 53.46777    1663 university   Photon Science Institute 
+   369586586 -2.23652 53.46769   10113 university   Alliance Manchester Business School 
+   187676006 -2.23976 53.46752    1400 dormitory    Rosamond House 
+    75361245 -2.23388 53.46750    5691 university   Kilburn Building 
+   135917439 -2.23206 53.46741     623 dormitory    George Kenyon Hall 
+   187675975 -2.24036 53.46732     516 apartments   Hopton Court 
+   452432847 -2.23840 53.46729     940 yes          Hyatt Regency Manchester 
+   654232165 -2.23006 53.46729     925 university   Schuster Annexe 
+    79819294 -2.23075 53.46720    4158 university   Schuster Building 
+   216682101 -2.23263 53.46715    1559 university   Jean McFarlane Building 
+  1041087782 -2.23834 53.46706    1056 university   Alliance Manchester Business School Executive Education Centre 
+   354359689 -2.23336 53.46692    3077 university   University Place 
+    79819293 -2.23153 53.46692    1450 university   Roscoe Building 
+   r17278963 -2.23922 53.46688    2017 apartments   Trinity Court 
+   354359690 -2.23368 53.46677    1060 university   University place 
+   135918199 -2.23566 53.46677    2903 university   Arthur Lewis building 
+   568985688 -2.23183 53.46670      57 yes          Bicycle Shelter 
+   187677053 -2.23984 53.46653     838 apartments   Cooper House 
+    79819292 -2.23246 53.46653    2765 university   Williamson Building 
+  1452192047 -2.23246 53.46653    2765 university   Williamson Building 
+    r1839030 -2.23659 53.46648    3102 university   Humanities, Bridgeford Street *1
+    79819287 -2.22953 53.46636    4338 university   Chemistry Building 
+   563327802 -2.23036 53.46633      60 yes          Bicycle Shelter 
+   172068745 -2.23746 53.46619    3996 yes          Car Park D 
+    79819285 -2.23057 53.46597    1379 university   Zochonis Building 
+   217170609 -2.23386 53.46585    1218 university   Whitworth Building 
+   217171535 -2.23447 53.46585     474 university   Beyer Building 
+   268930575 -2.24130 53.46583     537 apartments   Meredith Court 
+    79819295 -2.23161 53.46565    4156 university   Simon Building 
+  1064044304 -2.23358 53.46561     100 university   Whitworth Arch 
+    r1839022 -2.23690 53.46555    2272 university   Dental School and Hospital *1
+    r1839027 -2.22861 53.46555    5655 yes          Michael Smith Building *1
+   216684285 -2.22980 53.46555     662 university   Carys Bannister Building 
+   217170181 -2.23336 53.46539    1023 university   Whitworth Hall 
+   135920469 -2.23046 53.46538    1962 university   Dover Street Building 
+    79714496 -2.23460 53.46529    3183 university   John Owens Building 
+   217170046 -2.23370 53.46521     504 university   Christie Building 
+   436868788 -2.23575 53.46514    3412 university   Coupland Building 
+  1033973070 -2.23167 53.46513     327 university   Christabel Pankhurst Building 
+   136502871 -2.23102 53.46504    1284 university   Vaughan House 
+   136502873 -2.22755 53.46500    1770 university   AV Hill Building 
+   136502874 -2.23174 53.46491     714 university   William Kay House 
+   216684105 -2.23308 53.46486    1732 university   Alan Gilbert Learning Commons 
+   217553942 -2.23514 53.46478     235 university   Schunck Building 
+   136502878 -2.23142 53.46469     379 university   Avila House RC Chaplaincy 
+    79713960 -2.23107 53.46450    1804 church       The Holy Name Catholic Church 
+   136502890 -2.22701 53.46438    3867 university   Core Technology Facility 
+   564353698 -2.23038 53.46437      60 yes          Bicycle Shelter 
+    31303112 -2.23225 53.46436    1930 university   University of Manchester Students' Union 
+    r1839028 -2.23530 53.46431    5233 university   Main Library *2
+   r16080032 -2.23885 53.46420    3128 apartments   Burlington Square *1
+  1328646265 -2.23502 53.46418     295              Muriel Stott Centre 
+    r1839023 -2.22954 53.46416   13126 university   Stopford Building *1
+   136502875 -2.22818 53.46408    2212 university   Manchester Incubator Building 
+   611799158 -2.24149 53.46405     361 apartments   Duffield Court 
+   196901849 -2.23651 53.46402    1872 office       Williams House 
+   r14249231 -2.23310 53.46402    3923 university   Samuel Alexander Building *3
+   611799144 -2.24028 53.46389     532 apartments   Fulton Court 
+    79819870 -2.23432 53.46377     231 university   Stephen Joseph Studio 
+   172944652 -2.22692 53.46370     918 hospital     The Wellcome Trust Clinical Research Facility 
+   172821403 -2.23151 53.46361    2227 university   Manchester Academy 
+   172944644 -2.22767 53.46356     379 yes          The Grafton Arms 
+   r14602495 -2.23511 53.46346     680 university   Environmental Services Unit 
+   679675197 -2.23668 53.46344    2000 office       Bright Building 
+   135919795 -2.23427 53.46335    2342 university   Mansfield Cooper Building 
+   187024466 -2.22942 53.46334     830 dormitory    The Grafton 
+   172944607 -2.22774 53.46334     210 hospital     Dermatology 
+   172944647 -2.22801 53.46333     716 hospital     The Nowgen Centre for Genetics in Healthcare 
+  1144216763 -2.22690 53.46317     104 hospital     Temporary A&E and Urgent Care Centre 
+   172944636 -2.22744 53.46315     283 yes          Pankhurst Centre 
+    79819871 -2.23259 53.46308    3001 university   Ellen Wilkinson Building 
+   136502886 -2.23202 53.46302    1640 yes          Contact 
+   463240777 -2.22868 53.46296    3751 yes          NHS Car Park 
+   172944618 -2.22928 53.46288    2608 yes          Muti-Story Car Park 
+   135919796 -2.23354 53.46272    2079 university   AQA 
+   196901864 -2.23875 53.46267    2196 university   Base (UOB Manchester) 
+   172944649 -2.22927 53.46252     245 yes          Turing Tap 
+   172944654 -2.22765 53.46238    2024 yes          Undergraduate Centre 
+   135999847 -2.23015 53.46231     471 university   Accomodation Office 
+   135999840 -2.23054 53.46222     977 dormitory    Grove House 
+   196901840 -2.23942 53.46216    1256 mosque       Darul Amaan Mosque 
+    r7910748 -2.22848 53.46213    2351 yes          Citylabs 1.0 
+    r2309613 -2.22701 53.46193    4953 hospital     Adult Rehabilitation *1
+   172944614 -2.22780 53.46175    1003 university   Library 
+   196901832 -2.23809 53.46167    1997 commercial   Synergy House 
+   172944638 -2.22827 53.46153     908 yes          Postgraduate Centre 
+   135999851 -2.23072 53.46149     127 dormitory    Whitworth Park 
+    r2519806 -2.22901 53.46105     856 university   Denmark Building *1
+   136502872 -2.22967 53.46086     852 yes          Denmark Building 
+   172944606 -2.22738 53.46076    1998 hospital     Cobbett House 
+   172944616 -2.22709 53.46038    2021 yes          Mortuary 
+    79713962 -2.22964 53.46021    4140 university   The Whitworth 
+   172944634 -2.22688 53.45968    5221 hospital     Old Saint Mary’s 

@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>宁波大学与曼彻斯特大学｜校园平面与功能分区</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#193342;background:#fff;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif}button,input{font:inherit;color:inherit}button{background:white;border:1px solid #ced9dc;padding:6px 12px;border-radius:5px;cursor:pointer;white-space:nowrap}button:hover,button:focus-visible{background:#f0f7f6;border-color:#54948c}button:disabled{opacity:.35;pointer-events:none}button:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #12766a;outline-offset:2px}button[aria-pressed=true]{color:#00695d;background:#eaf6f3;border-color:#78a9a3;font-weight:650}a{color:#006d72;text-underline-offset:4px;text-decoration-color:#a2c7c9}main{padding:20px clamp(18px,3vw,64px) 30px;margin:auto;max-width:1850px}
+header,.bar,.legend,.row,.tools,.school,.north,.caption,.note{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header,.bar,.row,.school,.caption{justify-content:space-between}
+header{border-bottom:2px solid #1c404e;padding:1px 0 15px}h1,h2,p{margin:0}h1{letter-spacing:.03em;line-height:1.2;font-size:clamp(23px,2.1vw,36px)}.tabs {display:flex;border:1px solid #b9cbce;border-radius:6px;overflow:hidden} .tabs button{padding:7px 15px;border:0;border-radius:0;font-weight:600}.tabs button[aria-pressed=true]{background:#184655;color:white}
+.bar{padding:13px 0 9px}.tools{gap:6px}.tools button{padding:6px 11px;font-size:13px;min-height:34px}.tools .step{font-size:19px;line-height:1;padding:4px 10px}.tools output{min-width:44px;font-size:14px;text-align:center;display:inline-block;font-variant-numeric:tabular-nums;font-weight:600}
+.legend{padding:0 0 12px;border-bottom:1px solid #dce4e4;gap:5px 9px;font-size:13px}.legend button,.legend span{display:inline-flex;align-items:center;gap:6px} .legend button{border-color:transparent;padding:4px 7px}.legend button[aria-pressed=true]{border-color:#9dbeb8}i.key{display:inline-block;vertical-align:middle;width:13px;height:13px;border-radius:2px;background:var(--c);flex:none}.legend span{color:#536f7b;padding-right:4px}.legend span:first-of-type{margin-left:6px}
+.muted,small{color:#5f7480;font-size:13px}#searchbox{position:relative;flex:0 1 420px;z-index:10}#q{display:block;width:100%;border-radius:5px;border:1px solid #b1c2c8;padding:7px 12px;background:#fafcfb;color:#153348}#results{position:absolute;left:0;right:0;top:calc(100% + 5px);background:#fff;border-radius:5px;box-shadow:0 8px 28px #152e3c29;border:1px solid #cbdadd;max-height:52vh;overflow:auto;padding:5px}#results button{display:flex;align-items:baseline;text-align:left;width:100%;border:0;padding:8px;white-space:normal;gap:8px}#results b{font-size:12px;color:#537282} #results small{display:block;font-size:12px}#results em{display:block;padding:14px}
+.school{padding:14px 0 9px;line-height:1.2}h2{font-size:clamp(18px,1.4vw,25px);font-weight:680}.school span{font-size:13px;color:#137266}.pair,.aux{display:grid;align-items:start;gap:clamp(14px,1.6vw,28px)}.pair{grid-template-columns:repeat(2,minmax(0,1fr))}.aux{grid-template-columns:minmax(0,3fr) minmax(0,2fr) minmax(0,2fr)}[hidden]{display:none!important}.pane{min-width:0}.map{position:relative;overflow:hidden;outline:1px solid #a6b9be;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}.map.grab{cursor:grabbing}.map svg{display:block;width:100%;height:auto;font-family:"Avenir Next","PingFang SC","Microsoft YaHei",Arial,sans-serif}.map svg path,.map svg rect{shape-rendering:geometricPrecision}.map .ground,.map .place,.map .areas,.map .labelLayer{pointer-events:none}.map .mapname{pointer-events:all;cursor:pointer}.map .building{cursor:pointer;pointer-events:visiblePainted}.map .building:hover path:first-of-type,.map .building.selected path:first-of-type{stroke:#102634;stroke-width:1;paint-order:stroke fill}.map .building.selected{opacity:1!important}.map .building.selected path:first-of-type{stroke-width:1.4}.map .building.selected path:first-of-type{filter:drop-shadow(0 0 .6px white)}.map .dim{opacity:.115}.map .labelLayer .dim{display:none}.hideNames .labelLayer,.hideNames .place{display:none}.map svg.adaptive .labelLayer,.map svg.adaptive .place,.hideNames .liveNames{display:none}.map .liveNames{pointer-events:none}.map .pin{fill:white;stroke:#092737;stroke-width:.6;pointer-events:none}.caption{min-height:40px;font-size:12px;color:#526873;gap:6px}.distance{font-weight:600;display:flex;align-items:center;gap:8px;color:#254456}.scale{display:inline-block;border-left:1.5px solid;border-right:1.5px solid;height:7px;border-bottom:2px solid;transform:translateY(-1px)}.north{gap:6px;font-size:13px;color:#163a49;font-weight:700}.north svg{width:11px;height:19px}.caption > span:last-child{margin-left:auto}
+.note{margin:8px 0 8px;align-items:baseline;color:#405e6c;gap:6px 24px}.note p{flex:1;min-width:260px}details{color:#435e6e;font-size:13px;border-top:1px solid #d7e1e2;padding-top:12px;margin-top:11px}summary{cursor:pointer;color:#164f55;font-weight:650}details p{margin:9px 0}footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:9px;margin-top:17px;color:#627881;font-size:12px}
+#readout{position:fixed;z-index:25;left:50%;bottom:14px;transform:translateX(-50%);background:white;width:min(610px,96vw);border:1px solid #b9cdcd;border-top:4px solid var(--accent);padding:15px 45px 15px 20px;box-shadow:0 7px 42px #08283c36;border-radius:7px;max-height:43vh;overflow:auto}#readout h3{font-size:18px;margin:4px 0 5px}#readout .links{display:flex;flex-wrap:wrap;gap:6px 15px;margin-top:6px;font-size:12px}#readout .minor{color:#536c79;font-size:13px;margin-top:4px}#readout .exit{position:absolute;right:10px;top:9px;padding:1px 7px;font-size:19px;line-height:24px}#readout b{color:#2a586a;font-weight:650}#hover{z-index:30;position:fixed;max-width:340px;padding:6px 12px;border-radius:4px;color:white;background:#132f3fed;pointer-events:none;font-size:13px}
+@media(min-width:1550px){.map svg text{letter-spacing:.002em}}
+@media(max-width:1050px){.bar{gap:10px}#searchbox{flex:1 1 240px}.school span{font-size:12px}.legend{font-size:12px}.legend button{padding:4px}.aux .school{min-height:72px;align-content:center;gap:4px}.muted.hint{display:none}}
+@media(max-width:760px){main{padding:14px 15px 20px}header{padding-bottom:12px;gap:12px}header .row{width:100%}.tabs button{font-size:13px;padding:6px 9px}.bar{padding:10px 0}#searchbox{flex:1 1 100%}.pair,.aux{display:block}.school,.aux .school{min-height:0;gap:6px;margin-top:3px;padding:10px 0}.tools{gap:5px}.tools button{font-size:12px;padding:5px 7px;min-height:32px}.tools .step{padding:3px 9px}.tools output{font-size:13px;min-width:40px}.legend{padding-bottom:8px;gap:3px 7px}.legend button{padding:3px}.legend span:first-of-type{margin:0}.note p{min-width:90%}.aux .map{width:100%}.aux .short{width:66.666667%;margin:0 auto}.caption{font-size:12px;min-height:33px}#readout{padding:12px 32px 12px 13px;bottom:8px;font-size:13px}#readout h3{font-size:16px} #hover{display:none}}
+</style></head>
+<body><main>
+<header>
+<h1>校园平面与功能分区</h1>
+<div class="row"><div class="tabs"><button id="mainTab" aria-pressed="true">两校主图</button><button id="auxTab" aria-pressed="false">梅山与曼大分图</button></div>
+<span class="north"><svg viewBox="0 0 12 20" aria-hidden="true"><path d="M6 1L11 18 6 15 1 18Z" stroke="#173849" fill="white"/><path d="M6 1V15L1 18Z" fill="#173849"/></svg>北</span></div>
+</header>
+<div class="bar"><div id="searchbox"><input type="search" id="q" autocomplete="off" placeholder="搜索建筑、用途或编号，例如 N13、Main Library" aria-label="搜索两校建筑" aria-controls="results"><div id="results" hidden></div></div>
+<span class="muted hint">点建筑看用途，拖动地图可平移</span>
+<div class="tools"><button class="step" aria-label="同步缩小" id="minus">−</button><output id="zoom">100%</output><button class="step" aria-label="同步放大" id="plus">+</button><button id="show" aria-pressed="true">标注</button><button id="reset">恢复全图</button></div></div>
+<div class="legend" id="legend"><button aria-pressed="true" data-cat="">全部</button>%%%KEYS%%%<span><i class="key" style="--c:#DBDEDE"></i>其他建筑</span><span><i class="key" style="--c:#DEEBDF"></i>绿地</span><span><i class="key" style="--c:#C3DEE9"></i>水域</span></div>
+<section class="pair" id="mainViews">%%%A%%%</section>
+<section class="aux" id="auxViews" hidden>%%%B%%%</section>
+<div class="note" id="summary"><p>宁大沿甬江展开，风华路隔开北区和东、西两区。</p><p>曼大多座教学楼、博物馆、图书馆及医学楼沿牛津路分布。</p></div>
+<details><summary>图例、比例与资料来源</summary>
+<p>两幅主图均北向上，初始图幅均为 2.16 × 2.16 公里。每组图同步缩放，可独立平移。分图同样北向上，单独取景，使用图下的比例条读数。面积来自之前的建筑清单，地图轮廓估算存在误差。</p>
+<p>彩色楼体按主要用途归类，浅色背景提示同类设施集中位置。浅橙、浅绿色补充宿舍、餐厅和运动场。斜线表示宁大的施工期或局部轮廓，以及曼大原北校区两座建筑。用地范围仅供空间比较。点击图例可以突出一类功能。</p>
+<p>共收录 168 项，含相连楼翼、建筑群及共享场馆。周亦卿综合体育馆按开放地图轮廓绘制，与落成报道的占地值有差异。甬江研究生公寓 3 号楼及蒙民伟伉俪楼的独立边界未确认，仅可检索。宁大 2026 年通知的主校区图附件需要验证码，未能核实最新图版，采用可读地图和近期校方资料校对。</p>
+<p>%%%SRC%%%</p></details>
+<footer><span>校园地图整理于 2026 年 12 月 21 日</span><span>底图数据 <a target="_blank" href="https://www.openstreetmap.org/copyright" rel="noreferrer">© OpenStreetMap contributors · ODbL</a></span></footer>
+</main>
+<div id="readout" role="region" aria-live="polite" hidden><button id="exit" class="exit" aria-label="关闭建筑详情">×</button><div id="info"></div></div>
+<div id="hover" hidden></div>
+<script>
+const list=%%%ITEMS%%%, byid=Object.fromEntries(list.map(r=>[r.id,r])), palette=%%%PALETTE%%%;
+const $=id=>document.getElementById(id),all=q=>Array.from(document.querySelectorAll(q)), bound=(x,l,h)=>Math.min(h,Math.max(l,x)),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+%%%ADAPTIVE%%%
+const fields={},live=()=>Object.values(fields).filter(p=>p.aux===aux);
+let aux=false, zoom=1, focusCat='', selected='', show=true;
+function update(){
+ live().forEach(p=>{
+   const w=p.w/zoom,h=p.h/zoom;p.el.style.touchAction=zoom<=1?'pan-y pinch-zoom':'none';
+   p.x=bound(p.x,(w-p.w)/2,(p.w-w)/2);p.y=bound(p.y,(h-p.h)/2,(p.h-h)/2);
+   p.svg.setAttribute('viewBox',[p.x-w/2,p.y-h/2,w,h].join(' '));
+   const pxPerM=p.svg.getBoundingClientRect().width/(8*w), n=[500,200,100,50,20,10].find(v=>v*pxPerM<=115)||10;
+   $('bar'+p.k).style.width=(n*pxPerM)+'px'; $('len'+p.k).textContent=n+' m';
+ });
+ requestRefresh();$('zoom').textContent=Math.round(100*zoom)+'%';$('minus').disabled=zoom<=1;$('plus').disabled=zoom>=6;
+}
+function changeZoom(z,p,pt){
+ const prev=zoom;zoom=bound(z,1,6);
+ if(p&&pt){p.x+=pt[0]*p.w*(1/prev-1/zoom);p.y+=pt[1]*p.h*(1/prev-1/zoom)}
+ update();
+}
+function setLayer(c){
+ focusCat=c;requestRefresh();
+ all('#legend button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.cat===c));
+ all('[data-zone]').forEach(n=>n.classList.toggle('dim',!!c&&c!==n.dataset.zone));
+}
+function closeDetail(){selected='';requestRefresh();$('readout').hidden=true;all('.building.selected').forEach(e=>e.classList.remove('selected'));all('.pin').forEach(e=>e.remove());$('hover').hidden=true}
+function labels(on){show=on;requestRefresh();document.body.classList.toggle('hideNames',!on);$('show').setAttribute('aria-pressed',on)}
+function reset(){closeDetail();zoom=1;setLayer('');labels(true);$('q').value='';$('results').hidden=true;live().forEach(p=>{p.x=p.y=0});update()}
+function swap(isAux){
+ aux=isAux;$('mainTab').setAttribute('aria-pressed',!aux);$('auxTab').setAttribute('aria-pressed',aux);
+ $('mainViews').hidden=aux;$('auxViews').hidden=!aux;
+ $('summary').innerHTML=aux?'<p>梅山图书馆位于真诚图书馆东南约 33.7 公里。</p><p>约翰·赖兰兹图书馆位于曼大主馆西北约 2.0 公里，阿米蒂奇体育中心位于主馆东南约 2.8 公里。</p>':'<p>宁大沿甬江展开，风华路隔开北区和东、西两区。</p><p>曼大多座教学楼、博物馆、图书馆及医学楼沿牛津路分布。</p>';
+ reset()
+}
+function detail(id,find=false){
+ const r=byid[id]; if(!r)return;
+ closeDetail(); if(find&&r.site&&fields[r.site].aux!==aux)swap(fields[r.site].aux);
+ if(focusCat&&r.cls!==focusCat)setLayer('');
+ selected=id;requestRefresh();$('results').hidden=true;
+ if(r.site){
+   const p=fields[r.site],g=p.svg.querySelector('[data-id="'+id+'"]');
+   g.classList.add('selected');
+   if(find){
+      p.x=r.anchor[0];p.y=r.anchor[1];
+      changeZoom(Math.max(zoom,2.35));
+      if(window.innerWidth<=760)p.el.scrollIntoView({block:'center',behavior:'instant'});
+   }
+   const pin=document.createElementNS('http://www.w3.org/2000/svg','circle');
+   pin.setAttribute('cx',r.anchor[0]);pin.setAttribute('cy',r.anchor[1]);pin.setAttribute('r',1.08);pin.classList.add('pin');p.svg.appendChild(pin);
+ }
+ const sz=r.val?(r.method==='报道占地'?'':'约 ')+r.val.toLocaleString('zh-CN')+' ㎡':'暂无可靠数值';
+ const a=r.gfa?'　'+esc(r.gfat.replace('约，',''))+' '+(r.gfat.startsWith('约')?'约 ':'')+r.gfa.toLocaleString('zh-CN')+' ㎡':'';
+ const links=r.sources.concat(r.edges).map((u,i)=>'<a target="_blank" rel="noreferrer" href="'+esc(u)+'">'+(i<r.sources.length?'资料 '+(i+1):'边界 '+(i+1-r.sources.length))+'</a>').join('');
+ $('readout').style.setProperty('--accent',palette[r.cls][0]);
+ $('info').innerHTML='<div class="minor"><b>'+id+'</b>　'+r.school+' · '+r.zone+'　'+r.cat+(r.site?'':'　未定位')+'</div><h3>'+esc(r.name)+'</h3><p>'+esc(r.use)+'</p><p class="minor">占地 '+sz+'　'+r.method+a+'</p>'+(r.note?'<p class="minor">'+esc(r.note)+'</p>':'')+'<div class="links">'+links+'</div>';
+ $('readout').hidden=false
+}
+function bind(k){
+ const el=$('view'+k),svg=el.querySelector('svg'),vb=svg.viewBox.baseVal,p={k,el,svg,aux:!'NM'.includes(k),x:0,y:0,w:vb.width,h:vb.height};
+ fields[k]=p;let press=null,moved=false;
+ el.addEventListener('pointerdown',e=>{
+   if(e.button!==0)return;
+   const a=e.target.closest('[data-id],.mapname');
+   press={x:e.clientX,y:e.clientY,b:p.x,t:p.y,id:a&&(a.dataset.id||a.dataset.ref)};
+   moved=false;el.setPointerCapture(e.pointerId);$('hover').hidden=true;
+ });
+ el.addEventListener('pointermove',e=>{
+   if(!press){
+     const a=e.target.closest('[data-id],.mapname'),r=a&&byid[a.dataset.id||a.dataset.ref];$('hover').hidden=!r;
+     if(r&&e.pointerType==='mouse'){
+       $('hover').textContent=r.id+' · '+r.name+' / '+r.cat;
+       $('hover').style.left=Math.max(5,Math.min(e.clientX+15,window.innerWidth-$('hover').offsetWidth-10))+'px';
+       $('hover').style.top=Math.min(e.clientY+15,window.innerHeight-$('hover').offsetHeight-12)+'px'
+     }else $('hover').hidden=true;
+     return
+   }
+   const dx=e.clientX-press.x,dy=e.clientY-press.y;
+   if(Math.hypot(dx,dy)>4)moved=true;
+   if(moved&&zoom>1){el.classList.add('grab');p.x=press.b-dx*p.w/(zoom*el.clientWidth);p.y=press.t-dy*p.h/(zoom*el.clientHeight);update()}
+ });
+ el.addEventListener('pointerup',e=>{if(press&&!moved){if(press.id)detail(press.id);else closeDetail()}press=null;el.classList.remove('grab')});
+ el.addEventListener('pointercancel',()=>{press=null;el.classList.remove('grab')});
+ el.addEventListener('pointerleave',()=>$('hover').hidden=true);
+ el.addEventListener('dblclick',e=>{const b=el.getBoundingClientRect();changeZoom(zoom*1.5,p,[(e.clientX-b.left)/b.width-.5,(e.clientY-b.top)/b.height-.5])})
+}
+'NMSRA'.split('').forEach(bind);
+$('plus').onclick=()=>changeZoom(zoom*1.33);$('minus').onclick=()=>changeZoom(zoom/1.33);$('show').onclick=()=>labels(!show);$('reset').onclick=reset;$('mainTab').onclick=()=>swap(false);$('auxTab').onclick=()=>swap(true);$('exit').onclick=closeDetail;
+all('#legend button').forEach(b=>b.onclick=()=>{closeDetail();setLayer(focusCat===b.dataset.cat?'':b.dataset.cat)});
+const aliases={M36:'主馆 主图书馆 曼大图书馆',M25:'曼彻斯特博物馆 曼大博物馆',M31:'惠特沃思礼堂 毕业典礼',M12:'曼彻斯特商学院',M80:'萨克维尔街大楼',M08:'南希 罗斯韦尔 工程楼',M27:'艾伦 图灵',M69:'国家石墨烯研究院',M83:'约翰 赖兰兹 图书馆 特藏',M84:'阿米蒂奇体育中心',M59:'医学楼',M48:'学生会 学生活动中心',M64:'惠特沃思美术馆',N64:'梅山图书馆'};
+function query(){
+ const q=$('q').value.trim().toLowerCase().replaceAll(' ','');
+ const a=list.filter(r=>[r.id,r.name,r.zone,r.school,r.cat,r.use,aliases[r.id]].join('|').toLowerCase().replaceAll(' ','').includes(q));
+ $('results').innerHTML=a.map(r=>'<button data-result="'+r.id+'"><i class="key" style="--c:'+palette[r.cls][0]+'"></i><b>'+r.id+'</b><span>'+esc(r.name)+'<small>'+r.school+' · '+r.zone+(r.site?'':' · 未定位')+'</small></span></button>').join('')||'<em>未找到匹配建筑</em>';
+ $('results').hidden=false;$('results').scrollTop=0
+}
+$('q').addEventListener('focus',query);$('q').addEventListener('input',query);
+$('q').addEventListener('keydown',e=>{if(e.key==='Enter')$('results').querySelector('button')?.click();if(e.key==='ArrowDown'){e.preventDefault();$('results').querySelector('button')?.focus()}});
+$('results').addEventListener('click',e=>{const a=e.target.closest('button');if(!a)return;detail(a.dataset.result,true);$('q').value=byid[a.dataset.result].name;});
+$('results').addEventListener('keydown',e=>{if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();(e.key==='ArrowDown'?e.target.nextElementSibling:e.target.previousElementSibling||$('q'))?.focus()}});
+document.addEventListener('pointerdown',e=>{if(!$('searchbox').contains(e.target))$('results').hidden=true});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('results').hidden=true;closeDetail();document.activeElement.blur()}});
+window.addEventListener('resize',update);update();
+</script></body></html>

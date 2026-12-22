@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>曼大与哥大 · 校园平面对照</title>
+<style>
+:root{--ink:#153348;--teal:#08746d;--pine:#39616e;--rule:#cfdada;--bg:#f6f8f6;--page:#fff;--left:#066d68;--right:#644b8c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font:14px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;background:var(--bg);font-variant-numeric:tabular-nums}
+main{max-width:1700px;margin:auto;padding:20px clamp(14px,3.15vw,55px) 32px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(24px,2.28vw,34px);line-height:1.25;letter-spacing:.04em}h2{font-size:21px;line-height:1.35}h3{font-size:17px}p{color:#446070}
+a{text-decoration:underline;text-underline-offset:3px;color:#125c71}
+.top,.tools,nav,.leg,.tbar,.cap,.ab,.links,.ct,.ref{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.top,.tbar,.cap,.ab{justify-content:space-between}
+.top{padding:0 0 14px;border-bottom:1.6px solid var(--ink);align-items:end}
+.over{letter-spacing:.17em;color:var(--teal);font-size:11px;font-weight:700;margin-bottom:6px}
+.title{display:flex;gap:18px;flex-wrap:wrap;align-items:center}.title>span{border-left:1px solid #abc3c0;padding-left:18px;line-height:1.45;font-size:16px;font-weight:600;color:#3c5368}
+.tools,nav{gap:5px}
+button,select,input{font:inherit;color:inherit;border:1px solid #c0cfd1;border-radius:5px;padding:6px 12px;background:#fff;cursor:pointer;line-height:1.4;min-height:33px}
+button{font-weight:500}button:hover,select:hover,input:hover{border-color:var(--teal);color:var(--teal)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+button.on,button.on:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tools b{min-width:73px;text-align:center;font-size:13px}.zoom{font:600 20px/1 Arial;padding:5px;min-width:34px}.tools .sep,.leg .sep{height:22px;border-left:1px solid var(--rule);margin:0 6px}
+.ab{margin:8px 0 10px;gap:6px}.leg{gap:3px}.leg button{font-size:13px;background:none;border:1px solid transparent;display:flex;align-items:center;gap:7px;padding:6px 8px}
+.leg button.on{color:var(--ink);background:white;border-color:#aebfc1;box-shadow:0 1px 2px #17364710}
+.dot{height:11px;width:11px;display:inline-block;background:var(--dot);border-radius:2px;flex:none}
+label{display:flex;align-items:center;gap:5px;cursor:pointer;font-size:13px}
+input[type=checkbox]{min-height:0;accent-color:var(--teal);height:15px;width:15px}
+.ab .links{font-size:13px;color:var(--pine)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.5vw,28px)}
+article{min-width:0;--school:var(--left)}article+article{--school:var(--right)}
+.cap{border-top:3px solid var(--school);padding:10px 0;gap:4px}.cap span{font-size:12px;color:var(--pine);font-weight:500;margin-left:12px;letter-spacing:.01em}
+.cap select{font-size:13px;background:transparent;min-width:216px;padding:5px 8px;border:none;text-align:right;color:var(--school);font-weight:600}
+.map{position:relative;isolation:isolate;aspect-ratio:1;overflow:hidden;background:#edf1ef;border:1px solid #bac9cb;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
+.map.drag{cursor:grabbing}.map svg{width:100%;height:100%;display:block;overflow:hidden;font-family:"Avenir Next",Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+.map .labelLayer,.map .place{pointer-events:none}.map .mapname,.map .building{cursor:pointer;pointer-events:auto}
+.map .mapname:hover text{fill:var(--teal)}.map .building:hover path,.map .building.sel path,.map .building:hover circle,.map .building.sel circle{stroke:#102534;stroke-width:2.5;vector-effect:non-scaling-stroke}
+.map .sel.mapname rect{fill:#10354a;fill-opacity:1}.map .sel.mapname text{fill:white}
+.map [data-zone].dim{opacity:.12;pointer-events:none}.map [data-zone].dim.mapname{visibility:hidden}.map .dim[data-ref]{opacity:0}
+.noNames .labelLayer{display:none}.map .cropped{display:none}.map .pin{pointer-events:none;fill:none;stroke:#173647;stroke-width:2;vector-effect:non-scaling-stroke}.map .pin.under{stroke:white;stroke-width:5}
+.north,.meter{pointer-events:none;position:absolute;background:#ffffffe8;padding:6px 9px;color:#173447;box-shadow:0 0 0 1px #a6b6b654;font:600 12px/1.2 "Avenir Next",Arial,sans-serif}
+.north{right:9px;top:9px;text-align:center;padding:5px 8px}.arrow{height:20px;width:16px;display:block;background:var(--ink);clip-path:polygon(50% 0%,100% 100%,50% 76%,0 100%)}
+.meter{left:10px;bottom:10px;display:flex;align-items:center;gap:7px;font-size:11px}#map1 .meter{left:auto;right:10px}.meter i{height:5px;background:linear-gradient(90deg,#153348 25%,#fff 25% 50%,#153348 50% 75%,#fff 75%);border:1px solid var(--ink)}
+.card{background:#fff;padding:13px 16px;border:1px solid var(--rule);border-top:0;min-height:103px;position:relative}
+.card h3{margin-bottom:4px;font-size:16px;color:var(--school);padding-right:32px}.card p{line-height:1.7;font-size:13px}.ct{gap:8px;font-size:12px;color:var(--pine);margin-bottom:5px}.ct strong{color:var(--ink)}
+.card .close{font-size:19px;position:absolute;right:9px;top:7px;border:none;min-height:0;padding:3px 8px}.card .links{margin-top:7px;font-size:12px}
+.scaleInfo{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12px;margin:12px 0 24px;color:#496473}
+#tip{position:fixed;pointer-events:none;max-width:315px;padding:9px 12px;background:#112f41f5;color:white;box-shadow:0 4px 20px #15334824;border-radius:4px;z-index:9;line-height:1.5;font-size:13px}
+#tip b{display:block;margin-bottom:2px}#tip span{color:#d3edef}
+#directory{border-top:2px solid var(--ink);padding-top:16px}.tbar{margin-bottom:12px}.tbar input{width:280px;cursor:text;max-width:100%}.tbar .links{gap:7px}
+.count{font-size:13px;font-weight:500;color:var(--pine);margin-left:12px}
+.scroller{background:white;border:1px solid var(--rule);overflow:auto;max-height:68vh}
+table{width:100%;border-collapse:separate;border-spacing:0;font-size:13px;text-align:left}
+th,td{padding:10px 12px;line-height:1.5}th{position:sticky;top:0;color:white;background:#203d50;z-index:3;white-space:nowrap}td{border-bottom:1px solid #e2e8e6}
+tr:nth-child(even){background:#f3f7f7}tr:hover{background:#e3f1ef}tr.sel{background:#deeeea}
+td:nth-child(3){min-width:170px;max-width:245px}td:nth-child(5){min-width:220px;max-width:310px}td:nth-child(6),td:nth-child(7),th:nth-child(6),th:nth-child(7){text-align:right}
+td:nth-child(6){color:var(--teal);font-weight:600}td:nth-child(7){color:#95511e}
+td:nth-child(1),td:nth-child(4),td:nth-child(6),td:nth-child(7),td:nth-child(8){white-space:nowrap}
+td .dot{margin-right:7px}td button{font-size:13px;background:transparent;border:none;text-align:left;line-height:1.5;padding:0;min-height:0;font-weight:600;color:#175874;text-decoration:underline;text-decoration-color:#b7d6d6;text-underline-offset:3px}
+#empty{padding:30px;text-align:center}footer{padding-top:14px;font-size:13px;line-height:1.7}footer p{margin-bottom:5px}footer .ref{gap:8px 16px;margin-top:10px}
+@media(max-width:1200px){.cap span{display:none}.cap h2{font-size:18px}.top{align-items:center}.title>span{font-size:13px}}
+@media(max-width:850px){.pair{grid-template-columns:minmax(0,1fr)}main{padding:14px}.tools{flex-wrap:wrap}.title{gap:10px}.cap select{min-width:0;max-width:55%;font-size:12px}.ab .links{margin-left:4px}.card{min-height:0}.top{gap:12px}.scaleInfo{margin:10px 0}.title>span{border:0;padding:0}.title h1{width:100%}.tools button{font-size:13px;padding:6px}.meter{bottom:4px;left:5px;font-size:10px;padding:4px 5px}#map1 .meter{right:5px}.north{padding:3px 5px;font-size:10px}.arrow{height:14px;width:12px}.sep{display:none}}
+</style></head><body><main>
+<div class="top" id="home"><div><div class="over">CAMPUS ATLAS &nbsp; / &nbsp; MANCHESTER &nbsp; + &nbsp; NEW YORK</div>
+<div class="title"><h1>校园平面对照</h1><span>曼彻斯特大学<br>哥伦比亚大学</span></div></div>
+<div class="tools"><nav id="modes"><button data-mode="0" class="on">主校区</button><button data-mode="1">教学核心</button><button data-mode="2">特藏馆与医学中心</button><button data-mode="3">体育片区</button></nav><i class="sep"></i>
+<button class="zoom" id="out" aria-label="缩小">−</button><b id="ext">2,160 米</b><button class="zoom" id="in" aria-label="放大">+</button><button id="reset">复位</button></div></div>
+<div class="ab"><div class="leg" id="legend"></div><div class="links"><label><input type="checkbox" checked id="names">主要楼名</label><a href="#directory">查找建筑 ↓</a></div></div>
+<div class="pair" id="pair"></div>
+<div class="scaleInfo"><span>两图联动缩放，分别拖动平移。点选建筑查资料，双击放大。放大后隐藏超出视野的楼名。</span><span>正北朝上　·　空心圈为位置标记　·　斜线为曼大旧址　·　灰色为其他建筑</span></div>
+<section id="directory"><div class="tbar"><h2>主要建筑清单<span id="count" class="count"></span></h2>
+<div class="links"><input id="find" type="search" placeholder="检索楼名、索引、片区或用途" aria-label="搜索建筑"><select id="which" aria-label="按学校筛选"><option value="">两校全部</option><option value="M">曼彻斯特大学</option><option value="C">哥伦比亚大学</option></select><select id="kind" aria-label="按功能筛选"></select><button id="clear">清空筛选</button><a href="#home">返回地图 ↑</a></div></div>
+<div class="scroller"><table><thead><tr><th>索引</th><th>片区</th><th>建筑名称 · 点击定位</th><th>功能</th><th>具体用途</th><th>估算占地 ㎡</th><th>参考建面 ㎡</th><th>对象范围</th><th>依据</th></tr></thead><tbody id="data"></tbody></table><p id="empty" hidden>未找到符合条件的项目。请更换关键词或清空筛选。</p></div></section>
+<footer><p><b>统计范围</b>　选列曼大 84 项、哥大 101 项，含楼群、相连分区、合作设施与旧址。校图用于核对名称和位置，功能按主要用途归类。图幅边缘不表示校界。</p>
+<p><b>面积口径</b>　180 项用曼大地图、纽约市或 OpenStreetMap 的建筑轮廓换算为局部米制坐标，扣除图示内院及重叠部分，估算至 10 ㎡。轮廓可能含平台或雨棚。另 5 项只列参考建面，不能与占地加总。C53 与 C54 的参考建面为两楼合计，仅列在 C53。点击建筑可查看原始来源。</p>
+<div id="src" class="ref"></div></footer></main><div id="tip" hidden></div>
+<script>const DB=__DATA__,S=__SVG__,C=__CATS__,URLS=__URLS__;
+const $=id=>document.getElementById(id),all=q=>[...document.querySelectorAll(q)],html=s=>String(s||'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),fmt=n=>n.toLocaleString('en-US'),link=(u,t)=>'<a target="_blank" rel="noopener noreferrer" href="'+html(u)+'">'+html(t)+'</a>',tag=k=>'<i class="dot" style="--dot:'+C[k][0]+'"></i>';
+const idx=Object.fromEntries(DB.map(t=>[t.id,t])),P=[['M','R','A'],['C','H','B']],regions={M:'牛津路与萨克维尔街',C:'晨边高地与曼哈顿维尔',R:'丁斯盖特 · 特藏图书馆',A:'法洛菲尔德 · 体育中心',H:'欧文医学中心',B:'贝克体育区'},universities=['曼彻斯特大学','哥伦比亚大学'];
+const intro={M:['沿牛津路延伸的城市校园','工程教学与科研设施集中在北段。沿牛津路向南，博物馆、主图书馆、学生会与医学楼依次分布在道路两侧。'],C:['以广场为中心的校园与北侧新校区','晨边高地以洛氏纪念图书馆和巴特勒图书馆之间的开放空间为核心。商学院、脑科学和艺术设施聚集在北侧的曼哈顿维尔。'],R:['市中心的特藏阅览与研究','约翰·赖兰兹图书馆设在丁斯盖特街，保存珍本、手稿和档案，向研究者和公众开放。'],A:['宿舍与体育场地相邻','阿米蒂奇体育中心位于法洛菲尔德，邻近学生公寓。浅绿色为室外球场，估算占地只计馆舍。'],H:['医学教育、科研与临床相邻','华盛顿高地的欧文医学中心集中布置医学教学、实验室、健康科学图书馆和合作医院。'],B:['哈勒姆河畔的校队运动区','室内网球场、校队训练中心、运动员用房和船库与大片室外运动场相邻。']};
+const presets=[['M','C',2160,[[0,0],[0,0]]],['M','C',1050,[[0,150],[-140,380]]],['R','H',1000,[[0,0],[0,0]]],['A','B',1000,[[0,0],[0,0]]]];
+let sites=[],center=[],sel=[null,null],wide=2160,category='',moving=null,mode=0;
+$('pair').innerHTML=P.map((arr,i)=>'<article><div class="cap"><h2>'+universities[i]+'<span>'+(i?'Columbia University':'The University of Manchester')+'</span></h2><select id="site'+i+'" aria-label="'+universities[i]+'图幅">'+arr.map(k=>'<option value="'+k+'">'+regions[k]+'</option>').join('')+'</select></div><div class="map" id="map'+i+'"></div><div aria-live="polite" class="card" id="info'+i+'"></div></article>').join('');
+$('legend').innerHTML='<button data-cat="">全部功能</button>'+Object.keys(C).map(k=>'<button data-cat="'+k+'">'+tag(k)+C[k][1]+'</button>').join('');
+$('kind').innerHTML='<option value="">全部功能</option>'+Object.keys(C).map(k=>'<option value="'+k+'">'+C[k][1]+'</option>').join('');
+$('src').innerHTML=Object.entries({M:'曼大校园总图',G:'曼大校园轮廓',C:'晨边高地校图',V:'曼哈顿维尔校图',H:'医学中心地图',B:'贝克体育区',U:'哥大设施目录',N:'NYC Open Data',O:'© OpenStreetMap contributors · ODbL'}).map(([k,s])=>link(URLS[k],s)).join('')+'<span>2026.12.22</span>';
+const box=i=>$('map'+i),svg=i=>box(i).querySelector('svg');
+const area=r=>r.val?'约 '+fmt(r.val)+' ㎡':'仅列建面 '+fmt(r.gfa)+' ㎡';
+function describe(i){
+ let r=idx[sel[i]],t=intro[sites[i]],div=$('info'+i);
+ if(!r){div.innerHTML='<h3>'+t[0]+'</h3><p>'+t[1]+'</p>';return}
+ let foot=r.val?'估算占地约 '+fmt(r.val)+' ㎡':'无独立占地估算';
+ let ref=r.gfa?'　'+(r.gfat||'参考建面')+' '+fmt(r.gfa)+' ㎡'+(r.sf?'（'+fmt(r.sf)+' ft²）':''):'';
+ div.innerHTML='<button class="close" aria-label="取消选中">×</button><div class="ct">'+tag(r.cls)+'<strong>'+r.id+'　'+C[r.cls][1]+'</strong> '+r.zone+'　/　'+r.kind+(r.number?'　/　校图 '+r.number:'')+'</div><h3>'+html(r.name)+'</h3><p><b>'+foot+'</b>　'+r.method+ref+'</p><p>'+html(r.use)+'。</p><p>'+html(r.note)+'</p><div class="links">'+r.sources.map((u,j)=>link(u,'资料 '+(j+1))).join(' ')+r.edges.filter(u=>!r.sources.includes(u)).map((u,j)=>link(u,'轮廓 '+(j+1))).join(' ')+'<span>'+html(r.shape)+'</span></div>';
+ div.querySelector('button').onclick=()=>{sel[i]=null;describe(i);mark()}
+}
+function render(i,k){
+ sites[i]=k;center[i]=[0,0];sel[i]=null;$('site'+i).value=k;
+ box(i).innerHTML=S[k]+'<div class="north">N<i class="arrow"></i></div><div class="meter"><i></i><span></span></div>';
+ let el=svg(i),b=el.viewBox.baseVal,id='clip'+k;
+ el.innerHTML='<defs><clipPath id="'+id+'"><rect x="'+b.x+'" y="'+b.y+'" width="'+b.width+'" height="'+b.height+'"/></clipPath></defs><g clip-path="url(#'+id+')">'+el.innerHTML+'</g>';
+ el.querySelectorAll('title').forEach(x=>x.remove());
+ el.querySelectorAll('.mapname').forEach(n=>{let t=n.querySelector('rect');n.bb=['x','y','width','height'].map(k=>Number(t.getAttribute(k)));let tr=t.parentElement.transform.baseVal.getItem(0).matrix;n.bb[0]+=tr.e;n.bb[1]+=tr.f;n.stem=el.querySelector('[data-ref="'+n.dataset.ref+'"]')});el.setAttribute('aria-label',universities[i]+regions[k]+'校园图');
+ describe(i)
+}
+function ring(i){
+ const r=idx[sel[i]],el=svg(i);
+ el.querySelectorAll('.pin').forEach(q=>q.remove());
+ if(!r)return;
+ for(const c of ['pin under','pin']){
+ let a=document.createElementNS('http://www.w3.org/2000/svg','circle');
+ a.setAttribute('class',c); a.setAttribute('cx',r.pt[0]/8); a.setAttribute('cy',r.pt[1]/8);
+ a.setAttribute('r',Math.max(1.6,wide/8*14/box(i).clientWidth));el.appendChild(a)
+ }
+}
+function mark(){
+ [0,1].forEach(ring);
+ all('[data-id],[data-ref],[data-row]').forEach(n=>n.classList.toggle('sel',sel.includes(n.dataset.id||n.dataset.ref||n.dataset.row)));
+ all('[data-zone]').forEach(n=>n.classList.toggle('dim',!!category&&n.dataset.zone!==category));
+ all('[data-cat]').forEach(n=>n.classList.toggle('on',n.dataset.cat===category));
+ all('[data-mode]').forEach(n=>n.classList.toggle('on',Number(n.dataset.mode)===mode));
+}
+function refresh(){
+ $('ext').textContent=fmt(Math.round(wide))+' 米';$('ext').title='每幅视图的实际宽度';
+ for(let i of [0,1]){
+  let site=sites[i],bounds=site==='M'||site==='C'?[2160,2160]:(site==='A'||site==='R')?[896,768]:[1000,800];
+  center[i]=center[i].map((v,j)=>{let lim=Math.max(0,(bounds[j]-wide)/2);return Math.max(-lim,Math.min(lim,v))});
+  const [x,y]=center[i];svg(i).setAttribute('viewBox',[(x-wide/2)/8,(y-wide/2)/8,wide/8,wide/8].join(' '));
+  let hw=wide/16;
+  svg(i).querySelectorAll('.mapname').forEach(n=>{let [l,t,w,h]=n.bb;
+  const pt=idx[n.dataset.ref].pt,clip=Math.abs(pt[0]-x)>wide/2||Math.abs(pt[1]-y)>wide/2||l<x/8-hw||l+w>x/8+hw||t<y/8-hw||t+h>y/8+hw||wide<530;
+  n.classList.toggle('cropped',clip);n.stem.classList.toggle('cropped',clip)});
+  ring(i);
+  let sz=[500,250,200,100,50,25,20,10].find(x=>x<=wide*.235)||10;
+  box(i).querySelector('.meter i').style.width=sz*box(i).clientWidth/wide+'px';
+  box(i).querySelector('.meter span').textContent=sz+' m';
+ }
+}
+function preset(n){mode=n;let p=presets[n];render(0,p[0]);render(1,p[1]);wide=p[2];center=p[3].map(a=>a.slice());$('tip').hidden=true;mark();refresh()}
+function adjust(mult,i,dx=0,dy=0){
+ let old=wide;wide=Math.max(140,Math.min(sites.some(k=>k==='M'||k==='C')?2160:1000,wide*mult));
+ if(i!==undefined){center[i][0]+=(old-wide)*dx;center[i][1]+=(old-wide)*dy}
+ mode=-1;$('tip').hidden=true;refresh();all('[data-mode]').forEach(n=>n.classList.remove('on'))
+}
+function choose(id,jump=false){
+ let i=Number(id[0]==='C'),r=idx[id];
+ if(sites[i]!==r.site)render(i,r.site);
+ if(category&&r.cls!==category){filter('')}
+ sel[i]=id;
+ if(jump){
+   if(wide>720)wide=720;
+   center[i]=r.pt.slice();mode=-1;refresh();$('home').scrollIntoView({behavior:'instant'});
+   if(innerWidth<=850)box(i).parentElement.scrollIntoView({behavior:'instant',block:'start'});
+ }
+ $('tip').hidden=true;describe(i);mark()
+}
+const locate=e=>{let a=e.target.closest('[data-id],[data-ref]');return a&&(a.dataset.id||a.dataset.ref)};
+for(let i of [0,1]){
+ const el=box(i),tip=$('tip');
+ $('site'+i).onchange=e=>{mode=-1;render(i,e.target.value);wide=['M','C'].includes(sites[i])?2160:1000;refresh();mark()};
+ el.onpointerdown=e=>{if(e.button!==0)return;moving={x:e.clientX,y:e.clientY,pt:center[i].slice(),id:locate(e),p:e.pointerId,i,drag:false};el.setPointerCapture(e.pointerId)};
+ el.onpointermove=e=>{
+  if(moving&&moving.i===i&&moving.p===e.pointerId){
+    let m=moving,dx=e.clientX-m.x,dy=e.clientY-m.y;
+    if(Math.hypot(dx,dy)>4||m.drag){m.drag=true;el.classList.add('drag');center[i]=[m.pt[0]-dx*wide/el.clientWidth,m.pt[1]-dy*wide/el.clientWidth];tip.hidden=true;refresh()}
+    return
+  }
+  let r=idx[locate(e)];if(!r||e.pointerType==='touch'){tip.hidden=true;return}
+  tip.innerHTML='<b>'+r.id+'　'+html(r.name)+'</b><span>'+C[r.cls][1]+'　·　'+area(r)+'</span>';tip.hidden=false;
+  tip.style.left=Math.max(8,Math.min(e.clientX+14,innerWidth-tip.offsetWidth-10))+'px';tip.style.top=Math.min(e.clientY+16,innerHeight-tip.offsetHeight-10)+'px'
+ };
+ el.onpointerup=e=>{let m=moving;moving=null;el.classList.remove('drag');if(m&&!m.drag&&m.id)choose(m.id)};
+ el.onpointercancel=()=>{moving=null;el.classList.remove('drag')};el.onpointerleave=()=>{tip.hidden=true};
+ const zoomAt=(e,f)=>{let b=el.getBoundingClientRect();adjust(f,i,(e.clientX-b.x)/b.width-.5,(e.clientY-b.y)/b.height-.5)};
+ el.ondblclick=e=>zoomAt(e,.6);
+ el.addEventListener('wheel',e=>{if(!e.ctrlKey&&!e.metaKey&&!e.altKey)return;e.preventDefault();zoomAt(e,Math.exp(Math.sign(e.deltaY)*.17))},{passive:false});
+}
+function listing(){
+ let q=$('find').value.trim().toLowerCase(),w=$('which').value;
+ let a=DB.filter(r=>(!w||r.id[0]===w)&&(!category||r.cls===category)&&(!q||[r.id,r.zone,r.name,r.school,r.use,r.cls,r.note,r.kind,r.cell].join(' ').toLowerCase().includes(q)));
+ $('data').innerHTML=a.map(r=>'<tr data-row="'+r.id+'"><td>'+r.id+'</td><td>'+html(r.zone)+'</td><td><button data-go="'+r.id+'">'+html(r.name)+'</button></td><td>'+tag(r.cls)+r.cls+'</td><td>'+html(r.use)+'</td><td>'+(r.val?'约 '+fmt(r.val):'—')+'</td><td>'+(r.gfa?fmt(r.gfa)+(r.id==='C53'?'（两栋）':''):'—')+'</td><td>'+r.kind+'</td><td>'+link(r.sources[0],'来源')+'</td></tr>').join('');
+ $('count').textContent=a.length+' / '+DB.length+' 项　　曼大 '+a.filter(r=>r.id[0]==='M').length+'　哥大 '+a.filter(r=>r.id[0]==='C').length;
+ $('empty').hidden=a.length>0;document.querySelector('.scroller').scrollTop=0;mark()
+}
+function filter(c){category=c;$('kind').value=c;for(const i of [0,1])if(sel[i]&&c&&idx[sel[i]].cls!==c){sel[i]=null;describe(i)}listing()}
+$('data').onclick=e=>{let b=e.target.closest('button[data-go]');if(b)choose(b.dataset.go,true)};
+$('kind').onchange=e=>filter(e.target.value);$('find').oninput=listing;$('which').onchange=listing;
+$('clear').onclick=()=>{$('find').value='';$('which').value='';filter('')};
+$('in').onclick=()=>adjust(.725);$('out').onclick=()=>adjust(1/.725);$('reset').onclick=()=>{$('clear').click();$('names').checked=true;$('pair').classList.remove('noNames');preset(0)};
+$('names').onchange=e=>$('pair').classList.toggle('noNames',!e.target.checked);
+all('[data-mode]').forEach(b=>b.onclick=()=>preset(Number(b.dataset.mode)));all('[data-cat]').forEach(b=>b.onclick=()=>filter(category===b.dataset.cat?'':b.dataset.cat));
+window.onresize=refresh;window.addEventListener('scroll',()=>$('tip').hidden=true);
+preset(0);listing();
+</script></body></html>

@@ -1,0 +1,168 @@
+N01	1	包玉刚教学楼 1 号楼	950	None	None
+N02	2	包玉刚教学楼 2 号楼	900	None	None
+N03	3	包玉刚教学楼 3 号楼	1050	None	None
+N04	4	包玉刚教学楼 4 号楼	950	None	None
+N05	5	包玉刚教学楼 5 号楼	950	None	None
+N06	6	包玉刚教学楼 6 号楼	1000	None	None
+N07	7	包玉书科学楼 7 号楼	1550	None	None
+N08	8	包玉书科学楼 8 号楼	1550	None	None
+N09	9	包玉书科学楼 9 号楼	1800	None	None
+N10	10	包玉书科学楼 10 号楼	1350	None	None
+N11	11	包玉书科学楼 11 号楼	1350	None	None
+N12	12	包玉书科学楼 12 号楼	1950	None	None
+N13		真诚图书馆	9620	None	40000
+N14		包玉刚图书馆（含校史馆）	1790	None	None
+N15		安中大楼	2170	None	None
+N16		黄陈月莉楼	820	None	None
+N17		林杏琴会堂	2020	None	None
+N18		奠基厅（校友之家）	390	None	None
+N19		锦绣学生活动中心	2800	None	None
+N20		李达三外语楼	1460	None	None
+N21		绣山工程楼	1950	None	None
+N22		思禹建工楼	3680	None	None
+N23		宗瑞航海楼	1870	None	None
+N24		曹光彪科技楼	1980	None	None
+N25		曹光彪信息楼	1650	None	None
+N26		龙赛理科楼北楼	2190	None	None
+N27		龙赛理科楼南楼	2260	None	None
+N28		王长来楼	1620	None	None
+N29		至真楼	1070	None	None
+N30		王明康楼（高等技术研究院）	4400	None	None
+N31		金工及爆炸实验室	1380	None	None
+N32		叶耀珍楼	1060	None	None
+N33		严信才楼	1200	None	None
+N34		黄庆苗楼	2010	None	None
+N35		体育中心（东区）	4790	None	None
+N36		周亦卿综合体育馆	5100	9610	14500
+N37		校医院	580	None	None
+N38		第一餐厅	3480	None	None
+N39		第二餐厅	2500	None	None
+N40		甬江餐厅	3710	None	None
+N41		黄庆苗留学生楼	1960	None	None
+N42		甬江研究生公寓 1 号楼	1930	None	None
+N43		甬江研究生公寓 2 号楼	1940	None	None
+N44		甬江研究生公寓 3 号楼	None	None	35400
+N45		邵逸夫教学楼	1030	None	None
+N46		邵逸夫图书馆楼	1780	None	None
+N47		教育楼（原实验楼）	2300	None	None
+N48		潘天寿建筑与艺术设计学院大楼（伉俪	3790	None	46000
+N49		逸夫艺术楼	1480	None	None
+N50		小音乐厅	350	None	None
+N51		西区体育中心	1530	None	None
+N52		科技创新中心（项目）	16490	None	120000
+N53		怀真楼（北区 1 号教学楼）	1440	None	None
+N54		静虚楼（北区 2 号教学楼）	2560	None	None
+N55		涵美楼（北区 3 号教学楼）	1440	None	None
+N56		慎思楼（北区 1 号实验楼）	2640	None	None
+N57		笃行楼（北区 2 号实验楼）	1980	None	None
+N58		邵逸夫楼（北区 3 号实验楼）	1220	None	None
+N59		杨咏曼楼	2480	None	None
+N60		忻元甫楼（活动中心）	3670	None	None
+N61		雅戈尔医学楼（医学部楼群）	11360	None	75863
+N62		蒙民伟伉俪楼	None	None	None
+N63		周月琴楼（综合教学楼）	2330	None	None
+N64		刘浩清孔爱菊图书馆	2440	None	10950
+N65		赵龚碧华楼（海洋北楼）	2510	None	14740
+N66		王明康乐雪芳海洋楼	1860	None	None
+N67		竺银康楼	1180	None	5345
+N68		王明康乐雪芳海运楼	1270	None	None
+N69		水艺楼	3760	None	11398
+N70		船模拖曳水池实验室	3850	None	None
+N71		香港甬港联谊会甬港同心楼	4760	None	None
+N72		天象馆	500	None	None
+N73		消防楼	630	None	None
+N74		李达三叶耀珍伉俪李本俊楼	1970	None	12017
+N75		叶杰全楼	1310	None	None
+N76		叶袁玉卿会堂	2080	None	None
+N77		国际会议中心	2510	None	None
+N78		叶傅体育馆	2130	None	None
+N79		体育馆（田径场西侧）	2220	None	None
+N80		第一餐厅	2180	None	None
+N81		第二餐厅	1350	None	None
+N82		留学生宿舍（北侧长楼）	1860	None	None
+N83		研究生宿舍 8 号楼	600	None	None
+N84		研究生宿舍 9 号楼	620	None	None
+M01	11	Weston Hall	2680	2910	12454
+M02	11	Manchester Confer	2680	None	None
+M03	16	John Garside Buil	2930	1520	None
+M04	17	George Begg Build	3090	2780	10317
+M05	19	Masdar Building（石	3260	4170	8400
+M06	22	Sugden Sports Cen	5150	5290	None
+M07	23	Oddfellows Hall	1040	800	None
+M08	24	Nancy Rothwell Bu	8370	7960	None
+M09	25	Engineering Build	3050	3170	None
+M10	26	Booth Street East	1490	1590	None
+M11	27	York Street Build	2280	2090	None
+M12	29	Alliance Manchest	10110	10240	None
+M13	31	Crawford House	4540	None	None
+M14	33	Crawford House Le	960	None	None
+M15	34	Prospect House	510	610	None
+M16	35	Humanities Bridge	3100	3560	None
+M17	36	Arthur Lewis Buil	2900	3610	None
+M18	37	University Place	3080	3070	None
+M19	38	Waterloo Place	1050	None	None
+M20	39	Kilburn Building	5690	5980	None
+M21	40	Information Techn	1180	1260	None
+M22	41	Dental Hospital	2270	2740	None
+M23	42	Martin Harris Cen	1790	None	None
+M24	43	Coupland Building	1330	None	None
+M25	44	Manchester Museum	1040	None	None
+M26	45	Rutherford Buildi	2790	None	None
+M27	46	Alan Turing Build	4410	5510	None
+M28	47	Coupland Building	4360	None	None
+M29	48	John Owens Buildi	2260	None	None
+M30	49	Beyer Building	670	None	None
+M31	50	Whitworth Hall	900	1020	None
+M32	51	Whitworth Buildin	1090	1220	None
+M33	52	Williamson Buildi	2770	3090	None
+M34	53	Roscoe Building	1450	1470	None
+M35	54	Schuster Building	4160	5570	None
+M36	55	Main Library	5230	6140	None
+M37	57	Eddie Newcomb Bui	920	None	None
+M38	58	Christie Building	670	500	None
+M39	59	Simon Building	4160	4140	None
+M40	60	Zochonis Building	1380	1560	None
+M41	61	Chemistry Buildin	4340	4620	None
+M42	62	Dryden Street Nur	750	None	None
+M43	63	Alan Gilbert Lear	1730	1670	5697
+M44	64	Environmental Ser	620	None	None
+M45	65	Mansfield Cooper 	2340	2450	None
+M46	66	Stephen Joseph St	190	None	None
+M47	67	Samuel Alexander 	3920	6950	None
+M48	68	Students’ Union	1930	1980	None
+M49	69	William Kay House	710	550	None
+M50	70	Dover Street Buil	1960	1510	None
+M51	71	Michael Smith Bui	5660	7610	None
+M52	72	Vaughan House	1280	660	None
+M53	73	Avila House（大学天主教	380	380	None
+M54	74	Holy Name Church	1800	2000	None
+M55	75	AV Hill Building	1770	2140	None
+M56	76	AQA	2100	None	None
+M57	77	Ellen Wilkinson B	3000	3280	None
+M58	78	The Academy（Manch	2230	1800	None
+M59	79	Stopford Building	13130	16480	None
+M60	80	Horniman House	710	None	None
+M61	81	Manchester Incuba	2210	1500	None
+M62	82	Whitworth Park	8960	None	None
+M63	83	Grove House	980	1470	None
+M64	84	The Whitworth	4140	3760	None
+M65	86	Core Technology F	3870	3160	None
+M66	87	Denmark Road Buil	1130	None	None
+M67	88	Carys Bannister B	660	1010	None
+M68	89	James Chadwick Bu	1030	1080	None
+M69	90	National Graphene	1990	1570	7825
+M70	91	McDougall Centre	2490	None	None
+M71	92	Jean McFarlane Bu	1560	1510	None
+M72	93	George Kenyon Bui	620	630	None
+M73	100	Denmark Road Hall	1240	None	None
+M74	121	Brook Hall	2870	None	None
+M75	123	NIHR / Wellcome T	840	None	None
+M76	124	Hyatt Regency Man	1020	None	None
+M77	125	Alliance Manchest	1000	1060	None
+M78	126	Royce Hub Buildin	1800	1780	None
+M79	127	Christabel Pankhu	330	490	None
+M80		Sackville Street 	10200	None	None
+M81		Renold Building	3150	None	None
+M82		Manchester Aquati	5900	5860	None
+M83		John Rylands Rese	1150	None	None
+M84	120	Armitage Sports C	2700	None	None

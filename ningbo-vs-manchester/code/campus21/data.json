@@ -1,0 +1,4222 @@
+[
+ {
+  "id": "N01",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "1",
+  "name": "包玉刚教学楼 1 号楼",
+  "use": "公共课、智慧讨论课及同步直播录课",
+  "val": 950,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "西北翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "W232142823 v7 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142823"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N02",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "2",
+  "name": "包玉刚教学楼 2 号楼",
+  "use": "直录播教学、公共课和研究生考试",
+  "val": 900,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "东北翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "W232142823 v7 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm",
+   "https://jwc.nbu.edu.cn/info/1129/19086.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142823"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N03",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "3",
+  "name": "包玉刚教学楼 3 号楼",
+  "use": "阶梯教室授课和复试笔试等，一楼设阶三教室",
+  "val": 1050,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "东侧翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "W232142823 v7 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://hyxy.nbu.edu.cn/info/2322/44865.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142823"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N04",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "4",
+  "name": "包玉刚教学楼 4 号楼",
+  "use": "白板教学、研讨及夜间自修",
+  "val": 950,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "东南翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "W232142823 v7 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://jwc.nbu.edu.cn/info/1124/18286.htm",
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142823"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N05",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "5",
+  "name": "包玉刚教学楼 5 号楼",
+  "use": "公共课、智慧教学和研究生考试",
+  "val": 950,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "西南翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "W232142823 v7 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm",
+   "https://jwc.nbu.edu.cn/info/1129/19086.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142823"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N06",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "6",
+  "name": "包玉刚教学楼 6 号楼",
+  "use": "黑板授课、智慧教室教学和研究生考试",
+  "val": 1000,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "西侧翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "W232142823 v7 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm",
+   "https://jwc.nbu.edu.cn/info/1129/19086.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142823"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N07",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "7",
+  "name": "包玉书科学楼 7 号楼",
+  "use": "力学与工程科学相关教务、报告厅及研究生事务",
+  "val": 1550,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "西北翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "R10166766 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://eng.nbu.edu.cn/info/1433/66223.htm",
+   "https://eng.nbu.edu.cn/info/1311/61293.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/10166766"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N08",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "8",
+  "name": "包玉书科学楼 8 号楼",
+  "use": "公共课、学生科研项目评审与研究生开题",
+  "val": 1550,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "东北翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "R10166766 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://eng.nbu.edu.cn/info/1381/55073.htm",
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/10166766"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N09",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "9",
+  "name": "包玉书科学楼 9 号楼",
+  "use": "数学与统计学院教学、学术报告和培训",
+  "val": 1800,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "东侧翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "R10166766 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://medicine.nbu.edu.cn/info/7241/64981.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/10166766"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N10",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "10",
+  "name": "包玉书科学楼 10 号楼",
+  "use": "人文与传媒学术讲座及课堂教学",
+  "val": 1350,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "东南翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "R10166766 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://www.nbu.edu.cn/info/2191/125931.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/10166766"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N11",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "11",
+  "name": "包玉书科学楼 11 号楼",
+  "use": "法学学术交流、商科研究生培养及院系办公",
+  "val": 1350,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "西南翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "R10166766 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://fxy.nbu.edu.cn/info/1077/40283.htm",
+   "https://nbubs.nbu.edu.cn/mf/index.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/10166766"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N12",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "科研",
+  "number": "12",
+  "name": "包玉书科学楼 12 号楼",
+  "use": "岩石力学研究、研究生答辩和实验室工作",
+  "val": 1950,
+  "method": "分翼估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "西侧翼。仅计主体，连廊等共用部分另见「面积口径」。",
+  "alt": null,
+  "shape": "R10166766 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://jgxy.nbu.edu.cn/info/1050/43541.htm",
+   "https://medicine.nbu.edu.cn/info/1334/63021.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/10166766"
+  ],
+  "kind": "楼翼"
+ },
+ {
+  "id": "N13",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "图书",
+  "number": "",
+  "name": "真诚图书馆",
+  "use": "中心馆，文献借阅、自习阅览及信息服务",
+  "val": 9620,
+  "method": "开放图估算",
+  "gfa": 40000,
+  "gfat": "约，建筑面积",
+  "note": "新中轴线上的中心馆。与包玉刚图书馆分列。",
+  "alt": null,
+  "shape": "W735409437 v5 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://www.nbu.edu.cn/info/2111/99741.htm",
+   "https://news.nbu.edu.cn/info/1005/48148.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/735409437"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N14",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "文化",
+  "number": "",
+  "name": "包玉刚图书馆（含校史馆）",
+  "use": "一、二层设校史、办学成果及宁波帮专题展",
+  "val": 1790,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按旧馆整栋估计。校方公布的约 1,500 ㎡ 仅为三个展馆的布展面积。",
+  "alt": null,
+  "shape": "W232142818 v4 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://news.nbu.edu.cn/info/1003/117471.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm",
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142818"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N15",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "行政",
+  "number": "",
+  "name": "安中大楼",
+  "use": "学校行政办公、研究生培养和教材项目管理",
+  "val": 2170,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "含研究生院办事办公室。",
+  "alt": null,
+  "shape": "W553897999 v4 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://graduate.nbu.edu.cn/info/1016/26431.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/553897999"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N16",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "行政",
+  "number": "",
+  "name": "黄陈月莉楼",
+  "use": "教务处课程评审、学分认定及教学管理",
+  "val": 820,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "与西区伉俪楼群分开。",
+  "alt": null,
+  "shape": "W553897998 v3 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://jwc.nbu.edu.cn/info/1129/18416.htm",
+   "https://jwc.nbu.edu.cn/info/1261/15526.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/553897998"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N17",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "文化",
+  "number": "",
+  "name": "林杏琴会堂",
+  "use": "大型学术报告、集会及文娱演出",
+  "val": 2020,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1030614534 v4 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://nbubs.nbu.edu.cn/info/2934/253240.htm",
+   "https://zsb.nbu.edu.cn/info/1011/3976.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1030614534"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N18",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "文化",
+  "number": "",
+  "name": "奠基厅（校友之家）",
+  "use": "校史纪念、校友座谈和理事会活动",
+  "val": 390,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W819856908 v3 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://eng.nbu.edu.cn/info/1385/55343.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/819856908"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N19",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "活动",
+  "number": "",
+  "name": "锦绣学生活动中心",
+  "use": "学生社团活动、文艺演出和锦绣小剧场讲座",
+  "val": 2800,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "小剧场在中心内。",
+  "alt": null,
+  "shape": "W1009299105 v1 · 2021-12-05",
+  "official": "",
+  "sources": [
+   "https://www.nbu.edu.cn/info/2531/115411.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1009299105"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N20",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "",
+  "name": "李达三外语楼",
+  "use": "英语、日语、德语等语言教学和外国语学院办公",
+  "val": 1460,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W232142786 v4 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://ffl.nbu.edu.cn/xygk/xyjj.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142786"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N21",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "",
+  "name": "绣山工程楼",
+  "use": "机械工程与力学相关教研、院系办公和合作交流",
+  "val": 1950,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W232142817 v4 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://eng.nbu.edu.cn/info/1344/54153.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142817"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N22",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "科研",
+  "number": "",
+  "name": "思禹建工楼",
+  "use": "土木工程教学、工程实验及校企课程研讨",
+  "val": 3680,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1030614535 v4 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://jgxy.nbu.edu.cn/info/1045/34501.htm",
+   "https://news.nbu.edu.cn/info/1003/119481.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1030614535"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N23",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "",
+  "name": "宗瑞航海楼",
+  "use": "机械、力学学术报告及院系活动",
+  "val": 1870,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "海运学院主体已迁至梅山。此处列主校区近期可核用途。",
+  "alt": null,
+  "shape": "W1030614538 v4 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://eng.nbu.edu.cn/info/1343/62883.htm",
+   "https://eng.nbu.edu.cn/info/1388/54813.htm",
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1030614538"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N24",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "科研",
+  "number": "",
+  "name": "曹光彪科技楼",
+  "use": "农业生物技术及植物病毒学等科研、实验",
+  "val": 1980,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "已扣除图上内院。",
+  "alt": null,
+  "shape": "R21213031 v2 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://zjrb.zjol.com.cn/html/2026-02/11/content_3887189.htm?div=-1",
+   "https://medicine.nbu.edu.cn/info/1334/63021.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/21213031"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N25",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "",
+  "name": "曹光彪信息楼",
+  "use": "商学院高级培训、继续教育和院系教学办公",
+  "val": 1650,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "沿用楼名，列可查的培训职能。",
+  "alt": null,
+  "shape": "W232142811 v4 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://nbubs.nbu.edu.cn/gp/sy.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142811"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N26",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "科研",
+  "number": "",
+  "name": "龙赛理科楼北楼",
+  "use": "物理学术报告、教研及学院学生工作",
+  "val": 2190,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W232142814 v5 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://www.nbu.edu.cn/info/1073/70770.htm",
+   "https://phys.nbu.edu.cn/info/1492/21292.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142814"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N27",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "科研",
+  "number": "",
+  "name": "龙赛理科楼南楼",
+  "use": "高压物理研究、材料制备及 X 射线衍射实验",
+  "val": 2260,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1557845037 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://phys.nbu.edu.cn/sysyyjy/yqsb.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557845037"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N28",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "科研",
+  "number": "",
+  "name": "王长来楼",
+  "use": "医学实验教学、实验室安全培训及学术交流",
+  "val": 1620,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "列新医学楼启用前可核实的分工。",
+  "alt": null,
+  "shape": "W819856905 v2 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://medicine.nbu.edu.cn/info/1334/64081.htm",
+   "https://medicine.nbu.edu.cn/info/1334/63221.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/819856905"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N29",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "科研",
+  "number": "",
+  "name": "至真楼",
+  "use": "医学部教学、实验及教研办公",
+  "val": 1070,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "原医学部用房，新楼启用后用途可能调整。",
+  "alt": null,
+  "shape": "W819856899 v3 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://medicine.nbu.edu.cn/info/1309/65121.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/819856899"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N30",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "科研",
+  "number": "",
+  "name": "王明康楼（高等技术研究院）",
+  "use": "新材料、电子与先进制造技术研究，研究生培养",
+  "val": 4400,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "与梅山海洋楼、海运楼分开。",
+  "alt": null,
+  "shape": "W232142828 v4 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://graduate.nbu.edu.cn/info/1049/14522.htm",
+   "https://atri.nbu.edu.cn/index.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/232142828"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N31",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "科研",
+  "number": "",
+  "name": "金工及爆炸实验室",
+  "use": "金工实习、工程材料与冲击实验",
+  "val": 1380,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按图上实验室标注归类。",
+  "alt": null,
+  "shape": "W1030614536 v3 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://www.bilibili.com/opus/919414625343111201",
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1030614536"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N32",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "",
+  "name": "叶耀珍楼",
+  "use": "商科专题研讨、课程教学和考试组织",
+  "val": 1060,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1030614456 v3 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://nbubs.nbu.edu.cn/info/2934/261610.htm",
+   "https://jwc.nbu.edu.cn/info/1124/18856.htm",
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1030614456"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N33",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "教学",
+  "number": "",
+  "name": "严信才楼",
+  "use": "会计专业学位教育、研究生教学管理",
+  "val": 1200,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1030614455 v3 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://nbubs.nbu.edu.cn/mpacc/index.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1030614455"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N34",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "活动",
+  "number": "",
+  "name": "黄庆苗楼",
+  "use": "师生交流及跨学院学生活动，设创咖空间",
+  "val": 2010,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "与西区潘艺学院楼群、留学生楼分开。",
+  "alt": null,
+  "shape": "W1548687795 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://eng.nbu.edu.cn/info/1388/56203.htm",
+   "https://news.nbu.edu.cn/info/1005/42300.htm",
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1548687795"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N35",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "体育",
+  "number": "",
+  "name": "体育中心（东区）",
+  "use": "室内球类教学、训练及体育相关办公",
+  "val": 4790,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "不含相邻露天田径场、看台和球场。",
+  "alt": null,
+  "shape": "W1030614531 v4 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm",
+   "https://www.nbu.edu.cn/ndgk1/lsyg.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1030614531"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N36",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "体育",
+  "number": "",
+  "name": "周亦卿综合体育馆",
+  "use": "篮球、排球、乒乓球、体操、武术教学与比赛",
+  "val": 5100,
+  "method": "报道占地",
+  "gfa": 14500,
+  "gfat": "浙江在线报道的建筑面积。另一报道为 15,000 多㎡。",
+  "note": "落成报道明确写占地 5,100 ㎡。地图轮廓约 9,610 ㎡，边界差异未明，采用报道值。",
+  "alt": 9610,
+  "shape": "W1009303839 v4 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://news.cnnb.com.cn/system/2017/10/27/008693408.shtml",
+   "https://zjnews.zjol.com.cn/zjnews/nbnews/201710/t20171027_5469695.shtml",
+   "https://tyxy.nbu.edu.cn/info/1282/2144.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1009303839"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N37",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "医疗",
+  "number": "",
+  "name": "校医院",
+  "use": "师生门诊、日常诊疗与校园保健服务",
+  "val": 580,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "主校区门诊楼，不含附属医院。",
+  "alt": null,
+  "shape": "W1030614529 v5 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm",
+   "https://www.nbu.edu.cn/bgdh.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1030614529"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N38",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "餐饮",
+  "number": "",
+  "name": "第一餐厅",
+  "use": "东区校园餐饮，服务邻近教学区和学生宿舍",
+  "val": 3480,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1030614430 v4 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1030614430"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N39",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "餐饮",
+  "number": "",
+  "name": "第二餐厅",
+  "use": "为东区学生公寓片区提供日常餐饮",
+  "val": 2500,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1548687706 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1548687706"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N40",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "餐饮",
+  "number": "",
+  "name": "甬江餐厅",
+  "use": "甬江生活区师生就餐、食品加工供应",
+  "val": 3710,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1009302488 v1 · 2021-12-05",
+  "official": "",
+  "sources": [
+   "https://news.nbu.edu.cn/info/1003/124381.htm",
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1009302488"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N41",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "住宿",
+  "number": "",
+  "name": "黄庆苗留学生楼",
+  "use": "留学生住宿与日常起居",
+  "val": 1960,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "甬江片区。",
+  "alt": null,
+  "shape": "W1009303367 v4 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://medicine.nbu.edu.cn/info/1345/8387.htm",
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1009303367"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N42",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "住宿",
+  "number": "",
+  "name": "甬江研究生公寓 1 号楼",
+  "use": "研究生住宿与公共生活空间",
+  "val": 1930,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1009303371 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1009303371"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N43",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "住宿",
+  "number": "",
+  "name": "甬江研究生公寓 2 号楼",
+  "use": "研究生住宿与公共生活空间",
+  "val": 1940,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1009303372 v3 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1009303372"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N44",
+  "school": "宁波大学",
+  "zone": "主校区东区",
+  "cat": "住宿",
+  "number": "",
+  "name": "甬江研究生公寓 3 号楼",
+  "use": "研究生住宿，原建设计划设学生公寓 572 套",
+  "val": null,
+  "method": "仅有项目建筑面积",
+  "gfa": 35400,
+  "gfat": "约，项目总建筑面积",
+  "note": "未能可靠对应单体边界。参考项目含一栋公寓和一间配电房。",
+  "alt": null,
+  "shape": "",
+  "official": "",
+  "sources": [
+   "https://news.cnnb.com.cn/system/2022/12/08/030423852.shtml",
+   "https://news.nbu.edu.cn/info/1003/47928.htm"
+  ],
+  "edges": [],
+  "kind": "主楼"
+ },
+ {
+  "id": "N45",
+  "school": "宁波大学",
+  "zone": "主校区西区",
+  "cat": "教学",
+  "number": "",
+  "name": "邵逸夫教学楼",
+  "use": "教师教育、应用心理等课程和学术讲座",
+  "val": 1030,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W819318091 v3 · 2026-08-10",
+  "official": "",
+  "sources": [
+   "https://jsjy.nbu.edu.cn/info/1141/106901.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/819318091"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N46",
+  "school": "宁波大学",
+  "zone": "主校区西区",
+  "cat": "教学",
+  "number": "",
+  "name": "邵逸夫图书馆楼",
+  "use": "昂热大学联合学院办事、学生工作及教学配套",
+  "val": 1780,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "沿用原图书馆楼名。现行图书馆总分馆另列。",
+  "alt": null,
+  "shape": "W819318160 v3 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://lhxy.nbu.edu.cn/info/1160/25151.htm",
+   "https://lhxy.nbu.edu.cn/info/1160/25141.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/819318160"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N47",
+  "school": "宁波大学",
+  "zone": "主校区西区",
+  "cat": "教学",
+  "number": "",
+  "name": "教育楼（原实验楼）",
+  "use": "教师教育学院教学、心理学研究及学术论坛",
+  "val": 2300,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W819318051 v1 · 2020-06-25",
+  "official": "",
+  "sources": [
+   "https://jsjy.nbu.edu.cn/info/1069/102811.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/819318051"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N48",
+  "school": "宁波大学",
+  "zone": "主校区西区",
+  "cat": "教学",
+  "number": "",
+  "name": "潘天寿建筑与艺术设计学院大楼（伉俪楼群）",
+  "use": "建筑、艺术设计教学，工作室创作及科研",
+  "val": 3790,
+  "method": "局部估算",
+  "gfa": 46000,
+  "gfat": "约，楼群总建筑面积",
+  "note": "仅估图上潘天寿艺术楼部分。参考面积为黄庆苗黄陈月莉伉俪楼群合计。",
+  "alt": null,
+  "shape": "W1548742523 v3 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://news.nbu.edu.cn/info/1005/42302.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1548742523"
+  ],
+  "kind": "主楼局部"
+ },
+ {
+  "id": "N49",
+  "school": "宁波大学",
+  "zone": "主校区西区",
+  "cat": "教学",
+  "number": "",
+  "name": "逸夫艺术楼",
+  "use": "艺术课程、排练及作品创作空间",
+  "val": 1480,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按图名归类，未确认当前院系分配。",
+  "alt": null,
+  "shape": "W819318062 v4 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/819318062"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N50",
+  "school": "宁波大学",
+  "zone": "主校区西区",
+  "cat": "文化",
+  "number": "",
+  "name": "小音乐厅",
+  "use": "小型音乐会、排练及音乐教学展示",
+  "val": 350,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按场馆功能归类。",
+  "alt": null,
+  "shape": "W819318156 v2 · 2026-08-10",
+  "official": "",
+  "sources": [
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/819318156"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N51",
+  "school": "宁波大学",
+  "zone": "主校区西区",
+  "cat": "体育",
+  "number": "",
+  "name": "西区体育中心",
+  "use": "西区体育教学和室内训练",
+  "val": 1530,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "不含室外跑道和球场。",
+  "alt": null,
+  "shape": "W819318224 v2 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/819318224"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N52",
+  "school": "宁波大学",
+  "zone": "主校区西区",
+  "cat": "科研",
+  "number": "",
+  "name": "科技创新中心（项目）",
+  "use": "规划建设基础实验室、共享仪器、成果展示及孵化空间",
+  "val": 16490,
+  "method": "施工期轮廓估算",
+  "gfa": 120000,
+  "gfat": "约，规划总建筑面积",
+  "note": "按在建时的项目轮廓估算，已扣两处内院。规划用地约 38,000 ㎡，未核实全部交付。",
+  "alt": null,
+  "shape": "R21214102 v2 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://www.nbyz.gov.cn/module/download/downfile.jsp?classid=0&filename=a2147b3a01a640d2b1859cbd71146402.pdf#page=3"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/21214102"
+  ],
+  "kind": "楼群"
+ },
+ {
+  "id": "N53",
+  "school": "宁波大学",
+  "zone": "主校区北区",
+  "cat": "教学",
+  "number": "",
+  "name": "怀真楼（北区 1 号教学楼）",
+  "use": "公共课程、直录播授课和智慧讨论课",
+  "val": 1440,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校区编号与东区不同。",
+  "alt": null,
+  "shape": "R10676319 v3 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm",
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/10676319"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N54",
+  "school": "宁波大学",
+  "zone": "主校区北区",
+  "cat": "教学",
+  "number": "",
+  "name": "静虚楼（北区 2 号教学楼）",
+  "use": "智慧教室、公共课、晚间自习和考试",
+  "val": 2560,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "R10676320 v3 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm",
+   "https://jwc.nbu.edu.cn/info/1124/18286.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/10676320"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N55",
+  "school": "宁波大学",
+  "zone": "主校区北区",
+  "cat": "教学",
+  "number": "",
+  "name": "涵美楼（北区 3 号教学楼）",
+  "use": "白板教学、讨论课与录播教学",
+  "val": 1440,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "R10676321 v3 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm",
+   "https://www.bilibili.com/opus/919414625343111201"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/10676321"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N56",
+  "school": "宁波大学",
+  "zone": "主校区北区",
+  "cat": "科研",
+  "number": "",
+  "name": "慎思楼（北区 1 号实验楼）",
+  "use": "信息与通信工程研究、实验与学位论文中期检查",
+  "val": 2640,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1557632966 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://eecs.nbu.edu.cn/info/1330/21477.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557632966"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N57",
+  "school": "宁波大学",
+  "zone": "主校区北区",
+  "cat": "科研",
+  "number": "",
+  "name": "笃行楼（北区 2 号实验楼）",
+  "use": "信息类专业机房、控制与通信实验教学",
+  "val": 1980,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W770248564 v5 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://eecs.nbu.edu.cn/yqzl/szhy.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/770248564"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N58",
+  "school": "宁波大学",
+  "zone": "主校区北区",
+  "cat": "科研",
+  "number": "",
+  "name": "邵逸夫楼（北区 3 号实验楼）",
+  "use": "材料科学与化学工程教研、实验及教师办公",
+  "val": 1220,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W770248566 v4 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://fmsce.nbu.edu.cn/info/1309/8873.htm",
+   "https://fmsce.nbu.edu.cn/info/1310/8943.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/770248566"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N59",
+  "school": "宁波大学",
+  "zone": "主校区北区",
+  "cat": "教学",
+  "number": "",
+  "name": "杨咏曼楼",
+  "use": "人工智能与信息相关院系办公、会议交流",
+  "val": 2480,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "早期图作博达楼，采用近期校方楼名。",
+  "alt": null,
+  "shape": "W770248562 v5 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://news.nbu.edu.cn/info/1004/119711.htm",
+   "https://eecs.nbu.edu.cn/yqzl/szhy.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/770248562"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N60",
+  "school": "宁波大学",
+  "zone": "主校区北区",
+  "cat": "活动",
+  "number": "",
+  "name": "忻元甫楼（活动中心）",
+  "use": "体育训练、机器人竞赛和报告厅讲座",
+  "val": 3670,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "R21239024 v2 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://news.nbu.edu.cn/info/1005/108851.htm",
+   "https://www.nbu.edu.cn/info/2531/97131.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/21239024"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N61",
+  "school": "宁波大学",
+  "zone": "主校区北区",
+  "cat": "医疗",
+  "number": "",
+  "name": "雅戈尔医学楼（医学部楼群）",
+  "use": "医学教学、科研和实践实训",
+  "val": 11360,
+  "method": "施工期轮廓估算",
+  "gfa": 75863,
+  "gfat": "楼群总建筑面积",
+  "note": "采用冠名前医学部综合大楼的施工期外轮廓。校方另报项目用地约 24,543 ㎡。",
+  "alt": null,
+  "shape": "W1557632962 v1 · 2026-09-09",
+  "official": "",
+  "sources": [
+   "https://news.nbu.edu.cn/info/1003/119561.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557632962"
+  ],
+  "kind": "楼群"
+ },
+ {
+  "id": "N62",
+  "school": "宁波大学",
+  "zone": "主校区",
+  "cat": "科研",
+  "number": "",
+  "name": "蒙民伟伉俪楼",
+  "use": "为集成电路学院、人工智能学院规划教学科研空间",
+  "val": null,
+  "method": "暂无可靠值",
+  "gfa": null,
+  "gfat": "",
+  "note": "2026 年 10 月落成。校方报道未列单体面积，未确认独立边界，不能分摊科创中心面积。",
+  "alt": null,
+  "shape": "",
+  "official": "",
+  "sources": [
+   "https://news.nbu.edu.cn/info/1003/119601.htm"
+  ],
+  "edges": [],
+  "kind": "主楼"
+ },
+ {
+  "id": "N63",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "教学",
+  "number": "",
+  "name": "周月琴楼（综合教学楼）",
+  "use": "跨学院公共课、智慧讨论课、录播及考试",
+  "val": 2330,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "位于共享教学区。",
+  "alt": null,
+  "shape": "W1557937244 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm",
+   "https://jwc.nbu.edu.cn/info/1124/18516.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937244"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N64",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "图书",
+  "number": "",
+  "name": "刘浩清孔爱菊图书馆",
+  "use": "海洋特色分馆，侧重水产、生物和交通运输文献",
+  "val": 2440,
+  "method": "开放图估算",
+  "gfa": 10950,
+  "gfat": "建筑面积",
+  "note": "位于阳明湖畔。",
+  "alt": null,
+  "shape": "W1557937243 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://zjnews.zjol.com.cn/zjnews/nbnews/201811/t20181115_8755680_ext.shtml",
+   "https://www.nbu.edu.cn/info/2111/99741.htm",
+   "https://meishan.nbu.edu.cn/info/1241/3382.htm",
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937243"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N65",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "科研",
+  "number": "",
+  "name": "赵龚碧华楼（海洋北楼）",
+  "use": "海洋学院、食品科学与工程学院教学实验及研究",
+  "val": 2510,
+  "method": "开放图估算",
+  "gfa": 14740,
+  "gfat": "总建筑面积",
+  "note": "2024 年冠名。",
+  "alt": null,
+  "shape": "W1557937247 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://epaper.cnnb.com.cn/xdjb/pc/content/202411/01/content_182046.html",
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937247"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N66",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "科研",
+  "number": "",
+  "name": "王明康乐雪芳海洋楼",
+  "use": "海洋生物、海洋科学相关实验与研究",
+  "val": 1860,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "海洋学院科研实验楼。",
+  "alt": null,
+  "shape": "W1557937246 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937246"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N67",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "行政",
+  "number": "",
+  "name": "竺银康楼",
+  "use": "海洋及食品学院行政办公、教学管理",
+  "val": 1180,
+  "method": "开放图估算",
+  "gfa": 5345,
+  "gfat": "建筑面积",
+  "note": "落成报道亦称海洋学院东大楼。",
+  "alt": null,
+  "shape": "W1557937245 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://zjnews.zjol.com.cn/zjnews/nbnews/201811/t20181115_8755680_ext.shtml",
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937245"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N68",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "行政",
+  "number": "",
+  "name": "王明康乐雪芳海运楼",
+  "use": "海运学院行政办公、师生联系及教研事务",
+  "val": 1270,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按海运行政部分单列。",
+  "alt": null,
+  "shape": "W1557937234 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm",
+   "https://hyxy.nbu.edu.cn/info/2642/44435.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937234"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N69",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "科研",
+  "number": "",
+  "name": "水艺楼",
+  "use": "海运学院实验中心，开展海运工程教学及科研实验",
+  "val": 3760,
+  "method": "开放图估算",
+  "gfa": 11398,
+  "gfat": "总建筑面积",
+  "note": "与海运楼相接。",
+  "alt": null,
+  "shape": "W1557937235 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://zjnews.zjol.com.cn/zjnews/nbnews/201811/t20181115_8755680_ext.shtml",
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937235"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N70",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "科研",
+  "number": "",
+  "name": "船模拖曳水池实验室",
+  "use": "利用拖曳水池进行船模阻力与水动力试验",
+  "val": 3850,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "北侧狭长实验建筑，按实验设施功能归类。",
+  "alt": null,
+  "shape": "W1557937230 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937230"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N71",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "科研",
+  "number": "",
+  "name": "香港甬港联谊会甬港同心楼",
+  "use": "海洋、食品学科的教学、科研及中试放大",
+  "val": 4760,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "2026 年冠名，对应原图中试基地。",
+  "alt": null,
+  "shape": "W1557937228 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://news.nbu.edu.cn/info/1003/119601.htm",
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937228"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N72",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "教学",
+  "number": "",
+  "name": "天象馆",
+  "use": "天文演示与航海天文教学训练",
+  "val": 500,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按设施功能归类。",
+  "alt": null,
+  "shape": "W1557937227 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937227"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N73",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "教学",
+  "number": "",
+  "name": "消防楼",
+  "use": "消防演练与安全实训",
+  "val": 630,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按设施功能归类。",
+  "alt": null,
+  "shape": "W1557937229 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937229"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N74",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "科研",
+  "number": "",
+  "name": "李达三叶耀珍伉俪李本俊楼",
+  "use": "国际教育、海洋生物医药及食品科研实验",
+  "val": 1970,
+  "method": "开放图估算",
+  "gfa": 12017,
+  "gfat": "建筑面积",
+  "note": "地图西南侧七层长楼，不含邻近五层建筑。",
+  "alt": null,
+  "shape": "W1557937223 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://zjnews.zjol.com.cn/zjnews/nbnews/201811/t20181115_8755680_ext.shtml",
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937223"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N75",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "行政",
+  "number": "",
+  "name": "叶杰全楼",
+  "use": "师生服务中心、校区管委会办公",
+  "val": 1310,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "与叶袁玉卿会堂合计建筑面积 9,594 ㎡，不作单栋分摊。",
+  "alt": null,
+  "shape": "W1557937221 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm",
+   "https://www.nbu.edu.cn/info/1072/50754.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937221"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N76",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "文化",
+  "number": "",
+  "name": "叶袁玉卿会堂",
+  "use": "校区大型会议、庆典、讲座和文艺活动",
+  "val": 2080,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "建筑面积合计见叶杰全楼。占地分栋估算。",
+  "alt": null,
+  "shape": "W1557937222 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm",
+   "https://www.nbu.edu.cn/info/1072/50754.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937222"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N77",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "文化",
+  "number": "",
+  "name": "国际会议中心",
+  "use": "国际会议、学术研讨与校际交流",
+  "val": 2510,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按图示会议设施归类。",
+  "alt": null,
+  "shape": "W1557937220 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937220"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N78",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "体育",
+  "number": "",
+  "name": "叶傅体育馆",
+  "use": "室内体育教学、球类训练和运动活动",
+  "val": 2130,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校图示田径场东侧场馆，按位置匹配。",
+  "alt": null,
+  "shape": "W1106915755 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://news.nbu.edu.cn/info/1003/119601.htm",
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1106915755"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N79",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "体育",
+  "number": "",
+  "name": "体育馆（田径场西侧）",
+  "use": "室内体育课和日常锻炼",
+  "val": 2220,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按图示位置与叶傅体育馆区分。",
+  "alt": null,
+  "shape": "W1557937252 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm",
+   "https://meishan.nbu.edu.cn/info/1101/1642.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937252"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N80",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "餐饮",
+  "number": "",
+  "name": "第一餐厅",
+  "use": "本科生生活区供餐",
+  "val": 2180,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按图中阳明湖西岸位置匹配。",
+  "alt": null,
+  "shape": "W1557937257 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557937257"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N81",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "餐饮",
+  "number": "",
+  "name": "第二餐厅",
+  "use": "服务研究生及留学生宿舍片区的餐厅",
+  "val": 1350,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": null,
+  "shape": "W1557847242 v1 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557847242"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N82",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "住宿",
+  "number": "",
+  "name": "留学生宿舍（北侧长楼）",
+  "use": "国际学生住宿与生活服务",
+  "val": 1860,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "只计该长楼。",
+  "alt": null,
+  "shape": "W1557847241 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557847241"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N83",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "住宿",
+  "number": "",
+  "name": "研究生宿舍 8 号楼",
+  "use": "研究生住宿与生活服务",
+  "val": 600,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "楼号据开放地图。",
+  "alt": null,
+  "shape": "W1557847244 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557847244"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "N84",
+  "school": "宁波大学",
+  "zone": "梅山校区",
+  "cat": "住宿",
+  "number": "",
+  "name": "研究生宿舍 9 号楼",
+  "use": "研究生住宿与生活服务",
+  "val": 620,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "楼号据开放地图。",
+  "alt": null,
+  "shape": "W1557847243 v2 · 2026-09-10",
+  "official": "",
+  "sources": [
+   "https://meishan.nbu.edu.cn/info/1121/5922.htm"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1557847243"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M01",
+  "school": "曼彻斯特大学",
+  "zone": "萨克维尔街",
+  "cat": "住宿",
+  "number": "11",
+  "name": "Weston Hall",
+  "use": "市中心自炊式学生公寓，提供学习和生活空间",
+  "val": 2680,
+  "method": "校图估算",
+  "gfa": 12454,
+  "gfat": "内部总面积 GIA",
+  "note": "只计宿舍部分。参考值取自曼大学位论文表 5.5。",
+  "alt": 2910,
+  "shape": "W135912656 v10 · 2024-06-17",
+  "official": "101",
+  "sources": [
+   "https://www.manchester.ac.uk/study/accommodation/student-accommodation/search/weston-hall/",
+   "https://pure.manchester.ac.uk/ws/portalfiles/portal/248985957/FULL_TEXT.PDF#page=145",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135912656",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M02",
+  "school": "曼彻斯特大学",
+  "zone": "萨克维尔街",
+  "cat": "活动",
+  "number": "11",
+  "name": "Manchester Conference Centre and Pendulum Hotel",
+  "use": "会议、会务接待及住宿，同编号还标出 Echoes 托儿所",
+  "val": 2680,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校图将会议中心、酒店和托儿所合标，分不开单栋。",
+  "alt": null,
+  "shape": "",
+  "official": "157",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合并轮廓"
+ },
+ {
+  "id": "M03",
+  "school": "曼彻斯特大学",
+  "zone": "萨克维尔街",
+  "cat": "科研",
+  "number": "16",
+  "name": "John Garside Building",
+  "use": "曼彻斯特生物技术研究所，研究合成生物学、生物催化和自动化",
+  "val": 2930,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校图与开放地图对楼体范围的划分差异较大，取有完整楼名和门牌的外轮廓。",
+  "alt": 1520,
+  "shape": "W135912655 v14 · 2026-05-05",
+  "official": "90",
+  "sources": [
+   "https://www.mib.manchester.ac.uk/research/facilities/",
+   "https://www.scieng.manchester.ac.uk/tomorrowlabs/bioautomation-facility/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135912655",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M04",
+  "school": "曼彻斯特大学",
+  "zone": "萨克维尔街",
+  "cat": "教学",
+  "number": "17",
+  "name": "George Begg Building",
+  "use": "工程教学机房、仪器实验及改造期间临时办公",
+  "val": 3090,
+  "method": "开放图估算",
+  "gfa": 10317,
+  "gfat": "内部总面积 GIA",
+  "note": "参考值取自曼大学位论文表 5.5。",
+  "alt": 2780,
+  "shape": "W135912652 v12 · 2026-05-05",
+  "official": "91",
+  "sources": [
+   "https://www.itservices.manchester.ac.uk/students/pc-on-campus/cluster-list/",
+   "https://www.staffnet.manchester.ac.uk/news/archive/list/display/?id=33275&month=11&year=2025",
+   "https://pure.manchester.ac.uk/ws/portalfiles/portal/248985957/FULL_TEXT.PDF#page=145",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135912652",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M05",
+  "school": "曼彻斯特大学",
+  "zone": "萨克维尔街",
+  "cat": "科研",
+  "number": "19",
+  "name": "Masdar Building（石墨烯工程创新中心）",
+  "use": "石墨烯与二维材料的工程验证、产业合作和应用开发",
+  "val": 3260,
+  "method": "开放图估算",
+  "gfa": 8400,
+  "gfat": "约，校方介绍的楼宇面积",
+  "note": "即 GEIC，偏向产业转化。",
+  "alt": 4170,
+  "shape": "W419465660 v6 · 2025-06-13",
+  "official": "174",
+  "sources": [
+   "https://www.manchester.ac.uk/about/news/introducing-the-geic/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/419465660",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M06",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "体育",
+  "number": "22",
+  "name": "Sugden Sports Centre",
+  "use": "室内运动、健身和球类活动，面向多校学生及社区",
+  "val": 5150,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "共享场馆，列出校园使用功能。",
+  "alt": 5290,
+  "shape": "W26508327 v17 · 2025-06-13",
+  "official": "88",
+  "sources": [
+   "https://www.sport.manchester.ac.uk/about/sugden-sports-centre/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/26508327",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合作或邻近"
+ },
+ {
+  "id": "M07",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "23",
+  "name": "Oddfellows Hall",
+  "use": "道尔顿核研究所、国际先进材料中心及会议交流",
+  "val": 1040,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "依总图机构索引。",
+  "alt": 800,
+  "shape": "W135916334 v14 · 2022-09-10",
+  "official": "87",
+  "sources": [
+   "https://www.mecd.manchester.ac.uk/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135916334",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M08",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "24",
+  "name": "Nancy Rothwell Building",
+  "use": "工程与材料学科公共教学、实验、师生支持和工程学院办公",
+  "val": 8370,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "原 Engineering Building A。整个工程校园项目的面积不分摊到本栋。",
+  "alt": 7960,
+  "shape": "W419460176 v15 · 2026-04-24",
+  "official": "203",
+  "sources": [
+   "https://www.mecd.manchester.ac.uk/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/419460176",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M09",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "25",
+  "name": "Engineering Building B",
+  "use": "工程和材料实验、设备操作及研究训练",
+  "val": 3050,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "与 24 号楼协同使用，按各自边界计算。",
+  "alt": 3170,
+  "shape": "W419460177 v13 · 2025-06-13",
+  "official": "219",
+  "sources": [
+   "https://www.mecd.manchester.ac.uk/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/419460177",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M10",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "活动",
+  "number": "26",
+  "name": "Booth Street East Building",
+  "use": "通勤学生休息、学习和社交，设专用学生空间",
+  "val": 1490,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 1590,
+  "shape": "W79819305 v10 · 2025-06-13",
+  "official": "79",
+  "sources": [
+   "https://www.welcome.manchester.ac.uk/get-ready/accommodation/living-at-home/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819305",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M11",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "27",
+  "name": "York Street Building",
+  "use": "电气与电子工程高电压研究和实验",
+  "val": 2280,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 2090,
+  "shape": "W886050223 v7 · 2025-06-13",
+  "official": "218",
+  "sources": [
+   "https://www.mecd.manchester.ac.uk/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/886050223",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M12",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "29",
+  "name": "Alliance Manchester Business School",
+  "use": "商科教学、创新管理研究、创业辅导和 Eddie Davies 图书馆",
+  "val": 10110,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "含图书馆，不含另列的高管教育中心。",
+  "alt": 10240,
+  "shape": "W369586586 v8 · 2025-05-14",
+  "official": "65",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/369586586",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M13",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "活动",
+  "number": "31",
+  "name": "Crawford House",
+  "use": "学生医疗、心理咨询、职业健康和就业服务行政支持",
+  "val": 4540,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按校方划界，与 33 号报告厅分列。",
+  "alt": null,
+  "shape": "",
+  "official": "67",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M14",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "33",
+  "name": "Crawford House Lecture Theatres",
+  "use": "集中授课、阶梯讲座及教学演示",
+  "val": 960,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "报告厅部分，避免重复计入 31 号。",
+  "alt": null,
+  "shape": "",
+  "official": "68",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=50716#page=1",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M15",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "34",
+  "name": "Prospect House",
+  "use": "职业发展与毕业生就业研究机构办公旧址",
+  "val": 510,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "另见 Prospects House。按历史办公地址列示，当前入驻单位待核。",
+  "alt": 610,
+  "shape": "W136999048 v12 · 2025-06-13",
+  "official": "70",
+  "sources": [
+   "https://cdn-hedd.prospects.ac.uk/cdn-hedd/2.0.22/pdf/HEDD%20Employers%20Toolkit%202020.pdf#page=8",
+   "https://manchesterhistory.net/manchester/tours/tour10/area10page46.html",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/136999048",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M16",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "35",
+  "name": "Humanities Bridgeford Street",
+  "use": "建筑与规划教学、图形支持工作室和社会调查研究",
+  "val": 3100,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "图上内院已扣。",
+  "alt": 3560,
+  "shape": "R1839030 v9 · 2024-07-13",
+  "official": "229",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/1839030",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M17",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "36",
+  "name": "Arthur Lewis Building",
+  "use": "经济学、政治学、社会学等教学研究，保留地理实验室",
+  "val": 2900,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "地理学科部分人员于 2026 年迁入 45 号楼。",
+  "alt": 3610,
+  "shape": "W135918199 v12 · 2025-06-13",
+  "official": "18",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/news/display/?id=34398",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135918199",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M18",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "37",
+  "name": "University Place",
+  "use": "大型阶梯授课、会议、职业咨询与学生支持",
+  "val": 3080,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "主轮廓已覆盖圆形部分，未重复加上上层图形。",
+  "alt": 3070,
+  "shape": "W354359689 v11 · 2026-02-27",
+  "official": "23",
+  "sources": [
+   "https://www.conference.manchester.ac.uk/venues/search/details/?property=10",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/354359689",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M19",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "38",
+  "name": "Waterloo Place",
+  "use": "人文学部办公、大学出版社、法律咨询及文化交流",
+  "val": 1050,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校图合标的沿街建筑。",
+  "alt": null,
+  "shape": "",
+  "official": "19",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合并轮廓"
+ },
+ {
+  "id": "M20",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "39",
+  "name": "Kilburn Building",
+  "use": "计算机科学教学研究、可视化及计算机教室",
+  "val": 5690,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校方公布改造工程，部分服务临时迁出。",
+  "alt": 5980,
+  "shape": "W75361245 v23 · 2026-04-24",
+  "official": "21",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/news/display/?id=34579",
+   "https://www.itservices.manchester.ac.uk/students/pc-on-campus/cluster-list/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/75361245",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M21",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "40",
+  "name": "Information Technology Building",
+  "use": "数字研究跨学科合作、研究平台及技术办公",
+  "val": 1180,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 1260,
+  "shape": "W79819311 v15 · 2025-08-15",
+  "official": "22",
+  "sources": [
+   "https://research.manchester.ac.uk/en/organisations/digital-futures-research-platform/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819311",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M22",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "医疗",
+  "number": "41",
+  "name": "Dental Hospital",
+  "use": "牙科诊疗、临床实习及曼彻斯特牙科教育中心教学",
+  "val": 2270,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "医教共用建筑，扣除开放地图内院。",
+  "alt": 2740,
+  "shape": "R1839022 v6 · 2023-12-10",
+  "official": "3",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/1839022",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M23",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "文化",
+  "number": "42",
+  "name": "Martin Harris Centre for Music and Drama",
+  "use": "音乐厅、戏剧工作室、电子声学教学及表演",
+  "val": 1790,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校图同号含电声工作室及 Marian Millar Building，按组合轮廓。",
+  "alt": null,
+  "shape": "",
+  "official": "1",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M24",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "43",
+  "name": "Coupland Building 1",
+  "use": "心理健康、语言沟通和听觉等学科研究及教学",
+  "val": 1330,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "与 42、44、45 号连片，按校方边界分列。",
+  "alt": null,
+  "shape": "",
+  "official": "2",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M25",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "文化",
+  "number": "44",
+  "name": "Manchester Museum",
+  "use": "自然史、化石与人类文化收藏，展览、研究和公众教育",
+  "val": 1040,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "只计互动图中 44 号轮廓，连通展厅范围可能更大。",
+  "alt": null,
+  "shape": "",
+  "official": "5",
+  "sources": [
+   "https://www.museum.manchester.ac.uk/about-the-collections/",
+   "https://www.museum.manchester.ac.uk/collections/earth-sciences",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M26",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "45",
+  "name": "Rutherford Building",
+  "use": "地理学者、研究员及博士生办公、研讨与研究",
+  "val": 2790,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "2026 年重新开放，依据 10 月校方迁入公告更新用途。",
+  "alt": null,
+  "shape": "",
+  "official": "4",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/news/display/?id=34398",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M27",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "46",
+  "name": "Alan Turing Building",
+  "use": "数学、天体物理及光子科学研究，设自然科学学生支持点",
+  "val": 4410,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "合计同一校图编号下的数学楼体和光子科学部分，不含两者之间的空地。",
+  "alt": 5510,
+  "shape": "W334619210 v11 · 2025-06-13、W334619208 v12 · 2024-05-03",
+  "official": "28",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/334619210",
+   "https://www.openstreetmap.org/way/334619208",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "两翼合计"
+ },
+ {
+  "id": "M28",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "47",
+  "name": "Coupland Building 3",
+  "use": "牙科及医学相关教学、研究和学部配套",
+  "val": 4360,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校方互动地图同名两块轮廓合计。",
+  "alt": null,
+  "shape": "",
+  "official": "14+15",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/bmh/about-fbmh/our-structure/buildings-and-addresses/on-campus/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合并轮廓"
+ },
+ {
+  "id": "M29",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "48",
+  "name": "John Owens Building",
+  "use": "校长、注册与秘书、财务及学生事务部门办公",
+  "val": 2260,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "老四方院西侧。按校方划界，与 57 号楼分列。",
+  "alt": null,
+  "shape": "",
+  "official": "9",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M30",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "49",
+  "name": "Beyer Building",
+  "use": "校园设施管理、维修合规、停车证和会议事务",
+  "val": 670,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "老四方院相连建筑，按校方分界。",
+  "alt": null,
+  "shape": "",
+  "official": "10",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M31",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "文化",
+  "number": "50",
+  "name": "Whitworth Hall",
+  "use": "毕业典礼、正式集会与委员会会议",
+  "val": 900,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "与 51 号楼及拱门所在通道分开。",
+  "alt": 1020,
+  "shape": "W217170181 v12 · 2024-11-04",
+  "official": "7",
+  "sources": [
+   "https://www.graduation.manchester.ac.uk/relaxed-ceremony/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/217170181",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M32",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "51",
+  "name": "Whitworth Building",
+  "use": "校务会议、委员会会议及正式接待",
+  "val": 1090,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "不将 Queen’s Arch 作为额外一栋重复计量。",
+  "alt": 1220,
+  "shape": "W217170609 v13 · 2026-05-12",
+  "official": "6",
+  "sources": [
+   "https://www.estates.manchester.ac.uk/services/centralteachingspaces/ourservices/roomcatalogue/?building=33",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/217170609",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M33",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "52",
+  "name": "Williamson Building",
+  "use": "地球科学、地质学与法学教学研究",
+  "val": 2770,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "开放地图有重合记录，只取一个多边形。",
+  "alt": 3090,
+  "shape": "W79819292 v9 · 2025-06-13",
+  "official": "25",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819292",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M34",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "53",
+  "name": "Roscoe Building",
+  "use": "多学科阶梯教室、大班课和学术讲座",
+  "val": 1450,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 1470,
+  "shape": "W79819293 v11 · 2025-06-13",
+  "official": "26",
+  "sources": [
+   "https://www.estates.manchester.ac.uk/services/centralteachingspaces/ourservices/roomcatalogue/?building=24&room=140",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819293",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M35",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "54",
+  "name": "Schuster Building",
+  "use": "物理与天文学教学研究，设多间物理学阶梯教室",
+  "val": 4160,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按物理楼主轮廓，校图简化边界覆盖范围较大。",
+  "alt": 5570,
+  "shape": "W79819294 v18 · 2025-06-13",
+  "official": "27",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819294",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M36",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "图书",
+  "number": "55",
+  "name": "Main Library",
+  "use": "主馆藏借阅、查阅研究文献、个人自习和学习支持",
+  "val": 5230,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "开放地图标注两处内环，计算时扣除。",
+  "alt": 6140,
+  "shape": "R1839028 v9 · 2024-11-04",
+  "official": "12",
+  "sources": [
+   "https://www.library.manchester.ac.uk/locations-and-opening-hours/main-library/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/1839028",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M37",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "57",
+  "name": "Eddie Newcomb Building",
+  "use": "行政及信息技术服务办公",
+  "val": 920,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校方公布的办公安排，实际入驻时间未单独核实。",
+  "alt": null,
+  "shape": "",
+  "official": "11",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/news/archive/list/display/?id=33275&month=11&year=2025",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M38",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "58",
+  "name": "Christie Building",
+  "use": "研究与企业合作支持，设 Christie’s Bistro 餐饮空间",
+  "val": 670,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "相邻礼堂另列。",
+  "alt": 500,
+  "shape": "W217170046 v7 · 2025-06-13",
+  "official": "8",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/217170046",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "相连分区"
+ },
+ {
+  "id": "M39",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "59",
+  "name": "Simon Building",
+  "use": "科学技术与医学史教学研究，以及人事和健康安全服务",
+  "val": 4160,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 4140,
+  "shape": "W79819295 v12 · 2025-03-13",
+  "official": "29",
+  "sources": [
+   "https://www.itservices.manchester.ac.uk/students/pc-on-campus/cluster-list/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819295",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M40",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "60",
+  "name": "Zochonis Building",
+  "use": "心理学、言语与语言治疗教学及学生支持",
+  "val": 1380,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "2026 年 11 月公告称翻新接近完成，心理学师生预计 2027 年 1 月回迁。",
+  "alt": 1560,
+  "shape": "W79819285 v11 · 2025-07-31",
+  "official": "30",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/news/display/?id=34488",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819285",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M41",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "61",
+  "name": "Chemistry Building",
+  "use": "化学课程、教学实验和化学研究",
+  "val": 4340,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 4620,
+  "shape": "W79819287 v13 · 2025-07-31",
+  "official": "20",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819287",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M42",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "活动",
+  "number": "62",
+  "name": "Dryden Street Nursery",
+  "use": "为幼儿提供日间照护和早期教育",
+  "val": 750,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校图标为托幼设施。",
+  "alt": null,
+  "shape": "",
+  "official": "71",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M43",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "图书",
+  "number": "63",
+  "name": "Alan Gilbert Learning Commons",
+  "use": "个人自习、小组讨论、电脑和打印服务",
+  "val": 1730,
+  "method": "开放图估算",
+  "gfa": 5697,
+  "gfat": "内部总面积 GIA",
+  "note": "参考值为曼大学位论文表 5.5 的内部总面积。",
+  "alt": 1670,
+  "shape": "W216684105 v11 · 2024-10-27",
+  "official": "16",
+  "sources": [
+   "https://www.library.manchester.ac.uk/locations-and-opening-hours/learning-commons/index.htm",
+   "https://pure.manchester.ac.uk/ws/portalfiles/portal/248985957/FULL_TEXT.PDF#page=145",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/216684105",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M44",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "64",
+  "name": "Environmental Services Unit",
+  "use": "校园环境维护、清洁和回收等后勤服务",
+  "val": 620,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "依单位职能归类。",
+  "alt": null,
+  "shape": "",
+  "official": "62",
+  "sources": [
+   "https://www.estates.manchester.ac.uk/services/operationalservices/envsvcs/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M45",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "65",
+  "name": "Mansfield Cooper Building",
+  "use": "考古、艺术史与视觉研究，设艺术与考古图书馆",
+  "val": 2340,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 2450,
+  "shape": "W135919795 v10 · 2024-07-13",
+  "official": "58",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135919795",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M46",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "66",
+  "name": "Stephen Joseph Studio",
+  "use": "工作室课程、小班教学和排练",
+  "val": 190,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按校方标示的工作室轮廓。",
+  "alt": null,
+  "shape": "",
+  "official": "59",
+  "sources": [
+   "https://www.estates.manchester.ac.uk/services/centralteachingspaces/ourservices/roomcatalogue/?building=29",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M47",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "67",
+  "name": "Samuel Alexander Building",
+  "use": "语言、历史、宗教、古典学教学及语言中心",
+  "val": 3920,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "开放地图扣除三处内院，校图边界则较宽。",
+  "alt": 6950,
+  "shape": "R14249231 v5 · 2024-07-13",
+  "official": "60",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/14249231",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M48",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "活动",
+  "number": "68",
+  "name": "Students’ Union",
+  "use": "学生会、社团、体育组织、国际交流与学生住房服务",
+  "val": 1930,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "独立的 Academy 主场馆另列。",
+  "alt": 1980,
+  "shape": "W31303112 v17 · 2025-08-18",
+  "official": "61",
+  "sources": [
+   "https://www.explore.manchester.ac.uk/city/music-and-nightlife/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/31303112",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M49",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "69",
+  "name": "William Kay House",
+  "use": "Unit M 创新合作及项目团队办公",
+  "val": 710,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 550,
+  "shape": "W136502874 v8 · 2025-07-31",
+  "official": "36",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/136502874",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M50",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "70",
+  "name": "Dover Street Building",
+  "use": "生物、医学与健康学部相关办公及教学配套",
+  "val": 1960,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "历史校舍，按现属学部列用途。",
+  "alt": 1510,
+  "shape": "W135920469 v12 · 2025-07-31",
+  "official": "33",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/bmh/about-fbmh/our-structure/buildings-and-addresses/on-campus/",
+   "https://www.manchester.ac.uk/about/history-heritage/history/buildings/dover-street/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135920469",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M51",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "71",
+  "name": "Michael Smith Building",
+  "use": "细胞基质、再生医学、演化与基因组科学研究",
+  "val": 5660,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "扣除中央内院，保留外围楼体。",
+  "alt": 7610,
+  "shape": "R1839027 v8 · 2024-08-28",
+  "official": "31",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/1839027",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M52",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "72",
+  "name": "Vaughan House",
+  "use": "信息学、医学影像及数据科学研究",
+  "val": 1280,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "两图对相邻用房的划界差别较大。",
+  "alt": 660,
+  "shape": "W136502871 v5 · 2024-07-07",
+  "official": "34",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/136502871",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M53",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "活动",
+  "number": "73",
+  "name": "Avila House（大学天主教牧灵中心）",
+  "use": "信仰活动、学生牧灵关怀和社群服务",
+  "val": 380,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "总图沿用 Avila House，互动图称 Manchester Universities Catholic Chaplaincy。",
+  "alt": 380,
+  "shape": "W136502878 v11 · 2025-07-31",
+  "official": "35",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/136502878",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M54",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "文化",
+  "number": "74",
+  "name": "Holy Name Church",
+  "use": "天主教礼拜、宗教活动和社区服务",
+  "val": 1800,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校图所列邻近教堂，非校舍产权认定。",
+  "alt": 2000,
+  "shape": "W79713960 v15 · 2026-02-27",
+  "official": "37",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79713960",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合作或邻近"
+ },
+ {
+  "id": "M55",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "75",
+  "name": "AV Hill Building",
+  "use": "神经科学与生物医学研究、实验室及研究平台",
+  "val": 1770,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 2140,
+  "shape": "W136502873 v10 · 2025-06-13",
+  "official": "38",
+  "sources": [
+   "https://www.masterplan.manchester.ac.uk/projects/biology-medicine-health/av-hill/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/136502873",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M56",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "76",
+  "name": "AQA",
+  "use": "考试与资格评估机构的曼彻斯特办公场所",
+  "val": 2100,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校图上的独立机构，非大学院系。",
+  "alt": null,
+  "shape": "",
+  "official": "57",
+  "sources": [
+   "https://www.aqa.org.uk/contact-us/our-offices",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合作或邻近"
+ },
+ {
+  "id": "M57",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "77",
+  "name": "Ellen Wilkinson Building",
+  "use": "教育学、语言学习、听力与沟通学科教学研究",
+  "val": 3000,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 3280,
+  "shape": "W79819871 v13 · 2025-10-03",
+  "official": "56",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819871",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M58",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "文化",
+  "number": "78",
+  "name": "The Academy（Manchester Academy）",
+  "use": "学生及公众现场音乐演出、大型活动",
+  "val": 2230,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "按独立场馆计，不含学生会楼内的小型场地。",
+  "alt": 1800,
+  "shape": "W172821403 v14 · 2025-08-18",
+  "official": "55",
+  "sources": [
+   "https://www.explore.manchester.ac.uk/city/music-and-nightlife/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/172821403",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M59",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "医疗",
+  "number": "79",
+  "name": "Stopford Building",
+  "use": "医学、药学和生物学教学，临床技能模拟与专业图书馆",
+  "val": 13130,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "采用已扣内院的轮廓，未计相邻孵化楼。",
+  "alt": 16480,
+  "shape": "R1839023 v7 · 2025-01-25",
+  "official": "39",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/relation/1839023",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M60",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "住宿",
+  "number": "80",
+  "name": "Horniman House",
+  "use": "校图所列居住设施，提供公寓式生活空间",
+  "val": 710,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "依总图住宅标记，未核实当学年可租状态。",
+  "alt": null,
+  "shape": "",
+  "official": "42",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M61",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "81",
+  "name": "Manchester Incubator Building",
+  "use": "生物医药科研、企业孵化及实验空间",
+  "val": 2210,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 1500,
+  "shape": "W136502875 v11 · 2026-10-24",
+  "official": "41",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/bmh/about-fbmh/our-structure/buildings-and-addresses/on-campus/",
+   "https://www.manchester.ac.uk/about/news/secretary-of-state-for-business-innovation-and-skills-visits-umic/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/136502875",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M62",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "住宿",
+  "number": "82",
+  "name": "Whitworth Park",
+  "use": "城市校区学生公寓，设自炊式住宿单元",
+  "val": 8960,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "宿舍群合计，互动图标注九块图形。其中部分为附属建筑，不含 83 号。",
+  "alt": null,
+  "shape": "",
+  "official": "46+47+48+49+50+51+52+53+54",
+  "sources": [
+   "https://www.manchester.ac.uk/study/accommodation/student-accommodation/search/whitworth-park/index.htm",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合并轮廓"
+ },
+ {
+  "id": "M63",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "83",
+  "name": "Grove House",
+  "use": "学生住宿事务、宿舍管理和咨询",
+  "val": 980,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校图标注住宿办公室。",
+  "alt": 1470,
+  "shape": "W135999840 v4 · 2025-05-26",
+  "official": "45",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135999840",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M64",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "文化",
+  "number": "84",
+  "name": "The Whitworth",
+  "use": "大学美术馆，艺术收藏、策展、公众教育和公园活动",
+  "val": 4140,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "与 Whitworth Hall 分属不同地点。",
+  "alt": 3760,
+  "shape": "W79713962 v24 · 2026-01-06",
+  "official": "43",
+  "sources": [
+   "https://www.whitworth.manchester.ac.uk/whats-on/creativespaces/thegalleryinthepark/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79713962",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M65",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "86",
+  "name": "Core Technology Facility",
+  "use": "心血管、感染、免疫与呼吸医学研究及技术支持",
+  "val": 3870,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 3160,
+  "shape": "W136502890 v9 · 2025-06-13",
+  "official": "40",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/bmh/about-fbmh/our-structure/buildings-and-addresses/on-campus/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/136502890",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M66",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "行政",
+  "number": "87",
+  "name": "Denmark Road Building",
+  "use": "校园设施管理与维护团队办公基地",
+  "val": 1130,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "与 100 号居民楼区分。",
+  "alt": null,
+  "shape": "",
+  "official": "44",
+  "sources": [
+   "https://www.estates.manchester.ac.uk/services/msu/west/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M67",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "医疗",
+  "number": "88",
+  "name": "Carys Bannister Building",
+  "use": "视光门诊、视觉科学教学与镜片研究",
+  "val": 660,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 1010,
+  "shape": "W216684285 v8 · 2025-06-13",
+  "official": "32",
+  "sources": [
+   "https://www.staffnet.manchester.ac.uk/bmh/about-fbmh/our-structure/buildings-and-addresses/on-campus/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/216684285",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M68",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "89",
+  "name": "James Chadwick Building",
+  "use": "化工中试、过程控制实验及可持续工程产业合作",
+  "val": 1030,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 1080,
+  "shape": "W79819297 v16 · 2025-06-13",
+  "official": "83",
+  "sources": [
+   "https://www.ce.manchester.ac.uk/research/facilities/sustainable-engineering-hub/simatic-pcs-neo/",
+   "https://www.scieng.manchester.ac.uk/tomorrowlabs/industrial-hub-for-sustainable-engineering/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79819297",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M69",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "90",
+  "name": "National Graphene Institute",
+  "use": "石墨烯与二维材料基础研究、洁净室实验",
+  "val": 1990,
+  "method": "开放图估算",
+  "gfa": 7825,
+  "gfat": "校方介绍的五层楼宇面积",
+  "note": "简称 NGI。校方披露的研究楼面积与基底分列。",
+  "alt": 1570,
+  "shape": "W172821442 v13 · 2025-06-13",
+  "official": "162",
+  "sources": [
+   "https://www.manchester.ac.uk/about/news/chancellor-officially-opens-national-graphene-institute/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/172821442",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M70",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "活动",
+  "number": "91",
+  "name": "McDougall Centre",
+  "use": "校区南侧穆斯林礼拜和社群活动",
+  "val": 2490,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "位于 Manchester Science Park 一侧。",
+  "alt": null,
+  "shape": "",
+  "official": "63",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M71",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "92",
+  "name": "Jean McFarlane Building",
+  "use": "护理、助产、社会工作教学及健康科学学生支持",
+  "val": 1560,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 1510,
+  "shape": "W216682101 v9 · 2025-06-13",
+  "official": "24",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/216682101",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M72",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "住宿",
+  "number": "93",
+  "name": "George Kenyon Building and Hall",
+  "use": "学生宿舍及配套空间，本学年住宿暂停",
+  "val": 620,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "住宿官网标明 2026/27 学年该宿舍不使用。",
+  "alt": 630,
+  "shape": "W135917439 v10 · 2024-05-03",
+  "official": "89",
+  "sources": [
+   "https://www.manchester.ac.uk/study/accommodation/student-accommodation/search/george-kenyon-hall/index.htm",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135917439",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M73",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "住宿",
+  "number": "100",
+  "name": "Denmark Road Hall",
+  "use": "本科生住宿、自炊和公共生活空间",
+  "val": 1240,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "互动图的住宿轮廓，未计邻近 87 号建筑。",
+  "alt": null,
+  "shape": "",
+  "official": "167",
+  "sources": [
+   "https://www.manchester.ac.uk/study/accommodation/student-accommodation/search/denmark-road/index.htm",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M74",
+  "school": "曼彻斯特大学",
+  "zone": "维多利亚公园",
+  "cat": "住宿",
+  "number": "121",
+  "name": "Brook Hall",
+  "use": "学生公寓，含自炊式生活设施",
+  "val": 2870,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "Victoria Park 片，按 281 Upper Brook Street 匹配，第三方运营。",
+  "alt": null,
+  "shape": "W1330216573 v2 · 2025-07-31",
+  "official": "",
+  "sources": [
+   "https://www.unitestudents.com/student-accommodation/manchester/brook-hall",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=49270#page=11",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1330216573"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M75",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "医疗",
+  "number": "123",
+  "name": "NIHR / Wellcome Trust Clinical Research Facility",
+  "use": "临床研究、受试者检查及医学影像研究",
+  "val": 840,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "医院片区的合作设施。",
+  "alt": null,
+  "shape": "",
+  "official": "211",
+  "sources": [
+   "https://www.manchester.ac.uk/about/news/new-scanner-will-benefit-patients-across-manchester/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合作或邻近"
+ },
+ {
+  "id": "M76",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "活动",
+  "number": "124",
+  "name": "Hyatt Regency Manchester",
+  "use": "商学院附近的酒店住宿和会议接待",
+  "val": 1020,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "互动图一并标注 Hyatt House，取合并主体，不含 125 号。",
+  "alt": null,
+  "shape": "",
+  "official": "204",
+  "sources": [
+   "https://www.alliancembs.manchester.ac.uk/about/contact/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合作或邻近"
+ },
+ {
+  "id": "M77",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "教学",
+  "number": "125",
+  "name": "Alliance Manchester Business School Executive Education Centre",
+  "use": "高管教育、职业发展及企业定制课程",
+  "val": 1000,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "不含酒店和 29 号商学院主楼。",
+  "alt": 1060,
+  "shape": "W1041087782 v2 · 2022-06-20",
+  "official": "208",
+  "sources": [
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1041087782",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M78",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "126",
+  "name": "Royce Hub Building",
+  "use": "先进材料研究、制备、性能表征及共享仪器",
+  "val": 1800,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "",
+  "alt": 1780,
+  "shape": "W172821422 v11 · 2025-06-13",
+  "official": "210",
+  "sources": [
+   "https://research.manchester.ac.uk/en/equipments/netzsch-pegasus-404f1-dsc/",
+   "https://www.manchester.ac.uk/about/news/introducing-the-geic/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/172821422",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M79",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "科研",
+  "number": "127",
+  "name": "Christabel Pankhurst Institute",
+  "use": "面向医疗需求开发健康技术及推动跨学科转化",
+  "val": 330,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "开放地图称 Christabel Pankhurst Building。",
+  "alt": 490,
+  "shape": "W1033973070 v5 · 2025-07-31",
+  "official": "220",
+  "sources": [
+   "https://www.pankhurst.manchester.ac.uk/about/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/1033973070",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M80",
+  "school": "曼彻斯特大学",
+  "zone": "萨克维尔街",
+  "cat": "教学",
+  "number": "",
+  "name": "Sackville Street Building",
+  "use": "原市立技术学校及原 UMIST 主楼，工程教学与图书馆旧址",
+  "val": 10200,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "历史参照，现行总图建筑清单未列。北片进入 Sister 更新范围，未按现役教学楼计。",
+  "alt": null,
+  "shape": "W135909529 v16 · 2025-01-23",
+  "official": "",
+  "sources": [
+   "https://www.manchester.ac.uk/about/bicentenary/our-stories/celebrating-umist-and-a-200-year-story-of-innovation/",
+   "https://www.estates.manchester.ac.uk/services/msu/north/"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/135909529"
+  ],
+  "kind": "历史建筑"
+ },
+ {
+  "id": "M81",
+  "school": "曼彻斯特大学",
+  "zone": "萨克维尔街",
+  "cat": "科研",
+  "number": "",
+  "name": "Renold Building",
+  "use": "原阶梯教学楼，现为 Sister 创新区科技企业办公与交流场地",
+  "val": 3150,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "历史片区补充，现行总图建筑清单未列。",
+  "alt": null,
+  "shape": "W79707646 v20 · 2024-04-23",
+  "official": "",
+  "sources": [
+   "https://www.manchester.ac.uk/about/news/17bn-innovation-district-and-neighbourhood-in-manchester-opens-its-doors-and-reveals-new-name-sister",
+   "https://www.manchester.ac.uk/about/bicentenary/our-stories/celebrating-umist-and-a-200-year-story-of-innovation/"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/79707646"
+  ],
+  "kind": "历史建筑"
+ },
+ {
+  "id": "M82",
+  "school": "曼彻斯特大学",
+  "zone": "牛津路",
+  "cat": "体育",
+  "number": "",
+  "name": "Manchester Aquatics Centre",
+  "use": "游泳训练、健身和公众水上运动",
+  "val": 5900,
+  "method": "开放图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "校外共享设施，位于工程教学区旁。",
+  "alt": 5860,
+  "shape": "W187024712 v14 · 2025-06-13",
+  "official": "164",
+  "sources": [
+   "https://www.sport.manchester.ac.uk/about/manchester-aquatics-centre/",
+   "https://www.manchester.ac.uk/study/student-life/campus/finding-your-way/"
+  ],
+  "edges": [
+   "https://www.openstreetmap.org/way/187024712",
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "合作或邻近"
+ },
+ {
+  "id": "M83",
+  "school": "曼彻斯特大学",
+  "zone": "丁斯盖特",
+  "cat": "图书",
+  "number": "",
+  "name": "John Rylands Research Institute and Library",
+  "use": "阅览珍本、档案、手稿和特藏研究，亦向公众开放",
+  "val": 1150,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "位于市中心 Deansgate，依据互动地图。",
+  "alt": null,
+  "shape": "",
+  "official": "159",
+  "sources": [
+   "https://library.manchester.ac.uk/rylands/special-collections/using-the-reading-rooms/john-rylands-library/"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ },
+ {
+  "id": "M84",
+  "school": "曼彻斯特大学",
+  "zone": "法洛菲尔德",
+  "cat": "体育",
+  "number": "120",
+  "name": "Armitage Sports Centre",
+  "use": "学生运动队、健身、室内球类及社区体育",
+  "val": 2700,
+  "method": "校图估算",
+  "gfa": null,
+  "gfat": "",
+  "note": "编号出自官方校园图第 2 页住宿图，面积不含室外运动场。",
+  "alt": null,
+  "shape": "",
+  "official": "155",
+  "sources": [
+   "https://www.sport.manchester.ac.uk/about/armitage/",
+   "https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=2"
+  ],
+  "edges": [
+   "https://www.manchester.ac.uk/about/maps/interactive-map/buildings-geojson/"
+  ],
+  "kind": "主楼"
+ }
+]

@@ -1,0 +1,372 @@
+   274986253 -73.96303 40.81200    2953 church       Riverside Church 
+   271917008 -73.96184 40.81195     628 yes          Knox Hall 
+   137339450 -73.96026 40.81191    4307 university   Jewish Theological Seminary 
+   271891686 -73.95212 40.81186    1523 apartments   P.S. 157 Lofts 
+   271893758 -73.95405 40.81176     567 church       Saint Joseph of the Holy Family Catholic Church 
+  1231195078 -73.96210 40.81172    1322 apartments   Claremont Hall 
+   271812720 -73.95098 40.81158     812 apartments   The Hannigan 
+  1234233473 -73.95973 40.81156    1026 apartments   Vandewater 
+   271891704 -73.95312 40.81146    1822 yes          USPS Manhattanville Station 
+   137338868 -73.96212 40.81144    6735 university   Union Theological Seminary 
+   271913367 -73.95937 40.81135     363 yes          Marimpol Court 
+   271913365 -73.95917 40.81126     363 yes          Simna Hall 
+   271913364 -73.95896 40.81117     427 apartments   The Ogontz 
+   271916906 -73.96266 40.81112     409 yes          Columbia Department of Religion 
+   271916966 -73.95987 40.81106     427 yes          The Delaware 
+   271805638 -73.95375 40.81092    1214 yes          Harlem Health Center 
+   271916954 -73.95942 40.81088     303 yes          The Grant 
+   271798927 -73.95162 40.81083     940 retail       P. C. Richard & Son 
+   274986257 -73.96373 40.81082    2858 yes          Interchurch Center 
+   271916949 -73.95926 40.81081     294 yes          The Sarasota 
+   271805706 -73.95347 40.81073     952 yes          Eleven Hancock 
+   271916920 -73.96140 40.81072    1726 university   Horace Mann 
+   271917080 -73.96088 40.81072     920 yes          Thorndike 
+   271916943 -73.95955 40.81057     865 yes          Bancroft Hall 
+   271917011 -73.96048 40.81051     897 yes          Macy 
+   274985961 -73.96284 40.81045    1958 yes          Milbank Hall 
+   271917076 -73.96118 40.81044     795 university   Thompson 
+   730049746 -73.95246 40.81043     599 retail       CVS Pharmacy 
+    r3660076 -73.96424 40.81043     773 yes          Concord Hall *1
+   274985965 -73.96386 40.81033     415 yes          Elliott Hall 
+   723008688 -73.96034 40.81027   14370 university   Teachers College 
+   271917090 -73.96051 40.81027    1988 university   Zankel 
+   271916914 -73.95975 40.81025    1297 yes          Grace Dodge 
+   724049491 -73.95816 40.81023    1238 school       School of Social Work 
+   271917036 -73.95776 40.81019     561 apartments   Marie Runyon Court 
+   274985953 -73.96396 40.81018     383 yes          47 Claremont 
+   274985931 -73.96334 40.81008     776 yes          Altschul Hall 
+   274995764 -73.96195 40.81001    1257 university   Northwest Corner Building 
+   738973812 -73.96140 40.80999     995 university   Pupin Hall 
+   271917067 -73.95747 40.80999     496 apartments   The Circle 
+   274985948 -73.96462 40.80996     355 apartments   Cambridge Hall 
+   271917055 -73.95993 40.80992    1255 university   Russell 
+   724434734 -73.95797 40.80990     598 dormitory    Lenfest Hall 
+   274985964 -73.96297 40.80986     984 university   The Diana Center 
+   728210792 -73.95370 40.80986    1147 hospital     Mannie L. Wilson Towers 
+   274985947 -73.96471 40.80983     351 apartments   Oxford Hall 
+   271917086 -73.95927 40.80983    1623 yes          Whittier 
+    r3629540 -73.95757 40.80974    1063 apartments   Shelburne Hall *1
+   271921521 -73.95853 40.80970     426 dormitory    Plimpton Hall 
+   274985956 -73.96365 40.80969    1733 yes          Milstein Center for Teaching and Learning 
+   274995724 -73.96228 40.80963     635 university   Chandler Hall 
+   274995769 -73.96079 40.80962    1749 university   Schapiro Center (CEPSR) 
+  1449668147 -73.96353 40.80951   20015 university   Columbia University 
+    39243740 -73.96353 40.80951   17211 university   Barnard College 
+   274985938 -73.96445 40.80950     502 yes          Peter Minuit 
+   274985944 -73.96497 40.80946     539 apartments   The Brookfield 
+   274995762 -73.95996 40.80935    2007 university   Mudd Hall 
+   274995734 -73.96217 40.80929    2216 university   Havemeyer Hall 
+   274995773 -73.96112 40.80924    1413 university   University Hall 
+   271800354 -73.95143 40.80914    1115 commercial   Aloft Hotel 
+   274985932 -73.96394 40.80914    1699 yes          Barnard Hall 
+   274995729 -73.96040 40.80909    1567 university   Fairchild Hall 
+   274995726 -73.95990 40.80902    1410 university   Computer Science 
+   274995760 -73.96273 40.80902     781 university   Mathematics 
+   271803302 -73.95535 40.80899     475 yes          Church of the Master 
+   274995776 -73.96128 40.80898    3117 university   Uris Hall 
+   271921519 -73.95900 40.80897     785 apartments   The Poinciana 
+    r3660077 -73.96520 40.80893    1025 apartments   The Paterno *2
+   271805637 -73.95257 40.80883    1001 yes          NYPD 28 PCT 
+   274985935 -73.96438 40.80871     885 dormitory    Hewitt Hall 
+   274995736 -73.96004 40.80868     585 university   Schermerhorn Extension 
+   274985963 -73.96394 40.80867     705 yes          Sulzberger Hall 
+   274995727 -73.96270 40.80859     522 university   Earl Hall 
+   274995770 -73.96043 40.80853    1684 university   Schermerhorn Hall 
+   274982923 -73.96572 40.80851     403 apartments   The Colliseum 
+   723008687 -73.95955 40.80848     136 yes          Croton Aqueduct West 119th Street Gatehouse 
+   274985933 -73.96431 40.80842     461 dormitory    Brooks Hall 
+   274995737 -73.96319 40.80839     781 university   Lewisohn Hall 
+   274985934 -73.96402 40.80838     331 university   Helen Reid Hall 
+   398634902 -73.96074 40.80837    2555 university   Avery Extension 
+   738973811 -73.96094 40.80827     962 university   Avery Hall 
+    r3660042 -73.96601 40.80826     750 dormitory    Woodbridge Hall *1
+   274995757 -73.96184 40.80822    2991 university   Low Memorial Library 
+   274982896 -73.96505 40.80821     185 university   Casa Hispánica 
+   274995730 -73.96047 40.80806     776 university   Fayerweather Hall 
+   733078504 -73.95850 40.80801    1254 yes          Butler Hall 
+   274995789 -73.96319 40.80797    1176 university   Dodge Hall 
+   320581782 -73.96418 40.80794      10 yes          Newsstand 
+   274982907 -73.96517 40.80792     788 apartments   Schapiro Hall 
+   274995768 -73.96095 40.80786     787 yes          Saint Paul's Chapel 
+   732228095 -73.96243 40.80782  482081 university   Columbia University 
+   274982920 -73.96467 40.80770     871 apartments   Regnor Court 
+   274995720 -73.96142 40.80770     384 university   Buell Hall 
+    r3627482 -73.95593 40.80762    3452 yes          P.S. 180 - Hugo Newman  College Preparatory School *1
+   274995723 -73.96020 40.80759     398 university   Casa Italiana 
+   274995725 -73.96347 40.80758    1010 university   Pulitzer Hall 
+   271803327 -73.95423 40.80753     393 school       New York French-American Charter School 
+    r3660340 -73.95977 40.80751    5580 university   Columbia School of International and Public Affairs *1
+   274995735 -73.95891 40.80746     275 university   Heyman Center for the Humanities 
+   274982916 -73.96524 40.80745     439 apartments   Robert K Kraft Center for Jewish Student Life 
+   274995765 -73.96094 40.80744     833 school       Philosophy Hall 
+   274995731 -73.96389 40.80742     933 dormitory    Furnald Hall 
+   274982905 -73.96585 40.80735     916 yes          Saint Hilda's and Saint Hugh's School 
+   274982922 -73.96485 40.80730     611 apartments   The Luxor 
+    r3660041 -73.96552 40.80721     616 apartments   Heathcote Hall *1
+   274995755 -73.96140 40.80721    1105 university   Kent Hall 
+   137327224 -73.95909 40.80720    2244 apartments   East Campus Residence Hall 
+   271803329 -73.95460 40.80719     497 yes          Eglise Adventiste du 7eme jour 
+   274979073 -73.96636 40.80711     476 apartments   River Hall 
+   274982921 -73.96517 40.80709     868 yes          Broadway Presbyterian Church 
+   274979068 -73.96613 40.80701     483 apartments   Revere Hall 
+   274995750 -73.96027 40.80700    4061 university   Jerome Greene Hall 
+   274979061 -73.96585 40.80692      89 yes          Ford Hall 
+   274995718 -73.96404 40.80687    3256 university   Alfred Lerner Hall 
+   r10036618 -73.96168 40.80680    1072 university   Hamilton Hall 
+   274995783 -73.95969 40.80673    1099 university   Wien Hall 
+   274995728 -73.95932 40.80673     917 university   Faculty House 
+   274995722 -73.96408 40.80659     785 university   Carman Hall 
+   274979074 -73.96695 40.80656     730 apartments   The Strathmore 
+   274979078 -73.96550 40.80651    1323 apartments   Forest Chambers 
+   274995766 -73.95941 40.80642     331 university   President's House 
+   274995733 -73.96169 40.80641     955 university   Hartley Hall 
+   274979072 -73.96668 40.80640     619 university   McVickar Hall 
+   274995721 -73.96319 40.80637    4050 yes          Butler Library 
+   381417285 -73.96204 40.80635      27 roof         Van Amringe Memorial 
+   271585144 -73.96460 40.80635     837 dormitory    Hogan Hall 
+   274979040 -73.96698 40.80623    1027 apartments   Fowler Court 
+   274995785 -73.96109 40.80620     890 university   William and June Warren Hall 
+   271585091 -73.96464 40.80615    1382 dormitory    Broadway Residence Hall 
+   274995746 -73.96084 40.80607     434 yes          The Cragsmour 
+   274995779 -73.96195 40.80605     802 university   Wallach Hall 
+   274979077 -73.96583 40.80605     794 dormitory    The Allerton 
+   274995744 -73.96063 40.80598     427 yes          The Munroe 
+    r3625586 -73.96440 40.80592     632 dormitory    Watt Hall *1
+   274995742 -73.96042 40.80590     427 yes          The Colonial 
+   274995753 -73.96237 40.80588    1542 university   John Jay Hall 
+   271291107 -73.95399 40.80584     144 yes          Double Dutch Espresso 
+   274995738 -73.96021 40.80581     410 yes          Park Court 
+    r3625589 -73.96408 40.80579     634 apartments   Cathedral Court *1
+    r3623728 -73.95588 40.80576     876 apartments   The Parthenon *2
+    r3625590 -73.96503 40.80572     937 dormitory    McBain Hall *1
+   271585096 -73.96272 40.80558     469 dormitory    Ruggles Hall 
+   274978285 -73.96667 40.80556    1560 school       Bank Street College of Education 
+   271585137 -73.96525 40.80548     810 university   Armstrong Hall 
+  1341463431 -73.95509 40.80533     224 yes          The Aurelia 
+   274978282 -73.96666 40.80522     316 apartments   The Antlers 
+    r3625591 -73.96453 40.80516     636 apartments   Adlon *1
+   274996134 -73.96037 40.80511    1167 church       Church of Notre Dame 
+    r3625560 -73.96551 40.80509    1067 apartments   Burgess Hall *1
+   271585138 -73.96426 40.80505     477 apartments   Wenonah 
+   271585094 -73.96328 40.80499     330 apartments   The Arlington 
+    r3659972 -73.96752 40.80499    1836 apartments   The Hendrik Hudson *1
+   271585139 -73.96400 40.80493     507 apartments   Campolyn 
+   271291969 -73.95329 40.80492     955 yes          Saint Thomas the Apostle Roman Catholic Church (historical) 
+   271585093 -73.96311 40.80492     331 apartments   The Stamford 
+   271581152 -73.96500 40.80488     690 commercial   U.S. Post Office - Columbia Station 
+   271585097 -73.96379 40.80486     423 apartments   St John 
+   271585092 -73.96299 40.80485     229 fire_station FDNY Engine 47 
+   271581148 -73.96479 40.80481     315 apartments   The Hueguenot 
+   723008689 -73.96364 40.80479     236 apartments   San Marino 
+   271581142 -73.96463 40.80474     318 apartments   De Boulogne 
+   271581130 -73.96552 40.80474    1573 apartments   The Rockfall 
+   271585084 -73.96298 40.80463     450 apartments   Amsterdam Nursing Home 
+  1271066583 -73.96615 40.80462      11 yes          Newsstand 
+    r3625561 -73.96504 40.80455     465 apartments   The Mumford *1
+   271581156 -73.96424 40.80455     633 apartments   The Lionsgate 
+   271461235 -73.96056 40.80447    1266 apartments   30 Morningside 
+    r3625559 -73.96476 40.80444     640 apartments   The DePeyster *1
+  1037001758 -73.95590 40.80443     102 yes          Silvana 
+    r3625481 -73.96573 40.80440     536 apartments   Amele Hall *1
+   438314990 -73.96176 40.80439    1708 apartments   Enclave 1 
+   271581124 -73.96445 40.80430     630 apartments   Kendal Court 
+    r3625480 -73.96548 40.80429     527 apartments   The Charlemagne *1
+   271581161 -73.96340 40.80427     674 apartments   Echo Apartments 
+   271290745 -73.95530 40.80419      38 yes          Texas Chicken & Burgers 
+   271292982 -73.95603 40.80414    1716 apartments   The Livmor 
+   271581128 -73.96398 40.80411     401 apartments   The Blennerhasset 
+   271571454 -73.96490 40.80406     642 apartments   Criterion Arms 
+    r3625562 -73.96380 40.80401     431 apartments   Clara Court *1
+   560851637 -73.96090 40.80400     518 apartments   Enclave 
+   r10230921 -73.97133 40.80393    7977 pitch        Neville Colman Field 
+   271571443 -73.96456 40.80392     640 apartments   Trinity Court 
+   271205073 -73.96861 40.80386    1048 dormitory    Carlton Arms 
+   271571440 -73.96511 40.80379     615 apartments   The Britannia 
+   271571445 -73.96421 40.80377     645 apartments   The Ardnaree 
+    r3624833 -73.96175 40.80377    8827 cathedral    Cathedral of Saint John the Divine *1
+   271203237 -73.96609 40.80365     449 yes          Congregation Ramath Orah 
+   271571452 -73.96478 40.80363     632 apartments   The St. Albans 
+   271203235 -73.96589 40.80359     213 dormitory    Harmony Hall 
+   278367776 -73.96385 40.80358     831 apartments   St. John Court 
+   271571449 -73.96444 40.80349     635 apartments   The Dartmouth 
+   271205025 -73.96825 40.80342     131 yes          Bloomingdale School Of Music 
+   271461233 -73.96183 40.80339     882 yes          Town Building 
+    r3623713 -73.95176 40.80337    2369 yes          Graham Court *1
+   271203230 -73.96524 40.80333     412 apartments   Cathedral Tower 
+   271203228 -73.96492 40.80320     394 apartments   The Cortlandt 
+   271205090 -73.97051 40.80315      80 yes          Peter Jay Sharp Volunteer House 
+   271203225 -73.96461 40.80306     393 apartments   The Amherst 
+   271203193 -73.96524 40.80299     184 yes          Iglesia Pentecostal Juan 8:32 
+   271290752 -73.95353 40.80298     366 yes          Harry Belafonte Library 
+    r3623082 -73.96706 40.80296     902 apartments   The Manchester *1
+   271205008 -73.96900 40.80293     142 yes          Nicholas Roerich Museum 
+   271461223 -73.96309 40.80293     888 church       Synod House 
+   271292813 -73.95688 40.80288     291 yes          Parc Standard 
+   271461234 -73.96114 40.80286     782 yes          The Cathedral School 
+   271461237 -73.96172 40.80285     974 yes          Cathedral House 
+   271461229 -73.96243 40.80268     594 yes          Diocesan House 
+   271290364 -73.95194 40.80268     703 yes          EM Moore Houses 
+   271202447 -73.96595 40.80265    2822 yes          P.S. 165 - Robert E. Simon School 
+   271201816 -73.96728 40.80257     349 apartments   Broadway Overlook 
+   271199175 -73.96360 40.80246    2961 yes          West 110th Street Substation 
+  1498878042 -73.95908 40.80242      59 yes          Morningside Cafe 
+   271461232 -73.96163 40.80240    1666 apartments   Avalon Morningside Park 
+   271201805 -73.96683 40.80236     233 apartments   The Columbia House 
+   271289381 -73.95725 40.80233     627 yes          Antlers Apartments 
+   271289281 -73.95737 40.80213     143 yes          Gloria's Garden 
+   271201793 -73.96614 40.80212     635 school       West Prep Academy 
+   271188062 -73.96999 40.80205     169 apartments   River Mansion 
+   271201800 -73.96659 40.80192     322 yes          Stephan Russo Residence 
+   271188035 -73.97005 40.80190     145 yes          West River 
+   271200544 -73.96737 40.80180     931 apartments   Straus Park 
+   271199179 -73.96215 40.80164     483 apartments   Morningside Apartments 
+   271197927 -73.96369 40.80150    1995 apartments   Valley Lodge 
+   271185589 -73.97042 40.80135     521 apartments   The Sherwood 
+   392387442 -73.95919 40.80128     663 residential  One Morningside Park 
+   271189778 -73.96841 40.80117     577 apartments   The Westbourne 
+   271289536 -73.95848 40.80111    1594 yes          Towers on the Park 
+   271195720 -73.96436 40.80101     415 yes          Kingdom Hall of Jehovah's Witnesses 
+   271199196 -73.96027 40.80100     901 apartments   Cathedral Gardens 
+   271189779 -73.96851 40.80095    1204 apartments   The Clebourne 
+   r17563990 -73.96417 40.80092     229 yes          Iglesia Pentecostal el Sinai 
+   727942766 -73.95745 40.80080    1083 apartments   Circa Central Park 
+   271196319 -73.95929 40.80056    2358 apartments   Towers on the Park 
+   271924316 -73.95794 40.82060     566 warehouse    Lee Brothers Inc. 
+   r19698141 -73.95086 40.81985   14330 yes          North Academic Center 
+   271910049 -73.95148 40.81839     643 yes          135th Street Gatehouse 
+   271923862 -73.95785 40.81835    3208 university   Studebaker Building 
+   271911037 -73.95582 40.81827    2861 university   Nash Building 
+  1025959314 -73.95952 40.81824    2361 university   Henry R. Kravis Hall 
+   108239587 -73.95004 40.81815  164119 university   The City College of New York 
+  1025959316 -73.95825 40.81772    2584 university   David Geffen Hall 
+   137318990 -73.95772 40.81770  104164 university   Columbia University, Manhattanville Campus 
+   271910072 -73.95249 40.81769    2850 school       P.S. / M.S. 161 - Don Pedro Albizu Campos School 
+   271923842 -73.96028 40.81759     202 yes          Cotton Club 
+   271892481 -73.95142 40.81753    2710 yes          Aaron Davis Hall 
+   664903764 -73.95870 40.81723     802 yes          Lenfest Center for the Arts 
+  1148067064 -73.96037 40.81694    1402 university   Columbia Residential 
+   271922203 -73.96037 40.81694    1020 university   560 Riverside Dr 
+  1049736135 -73.95788 40.81690     576 food_court   Mm - Manhatanville Market 
+   664547666 -73.95822 40.81687    3686 university   Jerome L. Greene Science Center 
+   271922205 -73.95955 40.81650    2449 university   Prentis Hall 
+   271911005 -73.95338 40.81637     417 school       Success Academy - Hamilton Heights Middle School 
+   664903766 -73.95850 40.81633    1592 university   The Forum 
+   271911027 -73.95320 40.81627    1086 church       Church of the Annunciation 
+   271892482 -73.95217 40.81615    2785 university   New York Structural Biology Center 
+   271892499 -73.95101 40.81583    2725 university   City College Center for Discovery and Innovation 
+   271892491 -73.95264 40.81574     710 school       Sisulu-Walker Charter School of Harlem 
+   271912642 -73.95650 40.81549     728 yes          Manhattanville Health Center 
+   398632274 -73.96069 40.81501    7906 university   Columbia Residential 
+   271912608 -73.95608 40.81489     306 yes          St. Mary's Episcopal Church Harlem 
+   352179157 -73.95567 40.81483     408 swimming_pool Sheltering Arms Pool 
+   271912609 -73.95654 40.81468     746 public       NYPD 26 PCT 
+   271892494 -73.95098 40.81460    1432 university   The Towers 
+   271912600 -73.95572 40.81453     197 yes          Templo Biblico 
+   271893770 -73.95449 40.81449    6755 transportation MTA Amsterdam Depot 
+   271912606 -73.95653 40.81417     749 yes          Antioch Baptist Church 
+   271893775 -73.95528 40.81413    1086 yes          Mink Building 
+  1148064270 -73.96037 40.81379     150 university   Columbia Residential 
+   271921825 -73.96154 40.81378    2010 yes          International House 
+   271912753 -73.95708 40.81378     563 yes          George Bruce Library 
+  1338789721 -73.95495 40.81374    1863 yes          The Malt House 
+   271922197 -73.96305 40.81345     719 yes          General Grant National Memorial 
+   271893715 -73.95419 40.81333     380 yes          Sweets Building 
+  1148064911 -73.96101 40.81325     968 university   Columbia Residential 
+  1512659563 -73.95495 40.81287    2291 yes          Taystee Lab Building 
+   271893693 -73.95362 40.81257     621 yes          Teachers College Community School - Upper School 
+   137341003 -73.96133 40.81252    5570 university   Manhattan School of Music 
+  1512659564 -73.95440 40.81226    1469 hotel        The George 
+   271893713 -73.95472 40.81205     168 yes          Key Food 
+   274986253 -73.96303 40.81200    2953 church       Riverside Church 
+   271893710 -73.95461 40.81197     537 fire_station FDNY Engine 37/Ladder 40 
+   271917008 -73.96184 40.81195     628 yes          Knox Hall 
+   137339450 -73.96026 40.81191    4307 university   Jewish Theological Seminary 
+   271891686 -73.95212 40.81186    1523 apartments   P.S. 157 Lofts 
+   271893758 -73.95405 40.81176     567 church       Saint Joseph of the Holy Family Catholic Church 
+  1231195078 -73.96210 40.81172    1322 apartments   Claremont Hall 
+   271812720 -73.95098 40.81158     812 apartments   The Hannigan 
+  1234233473 -73.95973 40.81156    1026 apartments   Vandewater 
+   271891704 -73.95312 40.81146    1822 yes          USPS Manhattanville Station 
+   137338868 -73.96212 40.81144    6735 university   Union Theological Seminary 
+   732228095 -73.96243 40.80782  482081 university   Columbia University 
+   275063040 -73.93514 40.84612    1705 school       P.S. 115 - The Alexander Humboldt School 
+   275060277 -73.93739 40.84552     474 yes          Beth Medrash Hagadol 
+   275060278 -73.93786 40.84536     848 yes          Fort Washington Presbyterian Church 
+   713843683 -73.93852 40.84520     228 roof         Shell 
+   275059306 -73.93635 40.84505     891 church       Church of the Incarnation 
+   275059307 -73.93653 40.84498     148 yes          Church of the Incarnation Rectory 
+   275059305 -73.93606 40.84491     618 yes          Vargas Brokerage Insurance Consultant 
+   730156337 -73.94269 40.84476     582 yes          Roy and Diana Vagelos Education Center 
+   275057961 -73.93854 40.84430    1055 retail       Deals and Discounts 
+   275057958 -73.93716 40.84419     255 yes          Rivera Funeral Home 
+   275038429 -73.94325 40.84341    1840 university   Bard Hall 
+   275056762 -73.93660 40.84333     383 hospital     Incarnation Children's Center 
+   275038489 -73.94336 40.84298     913 university   New York State Psychiatric Institute - Kolb Research Building 
+   275004345 -73.93420 40.84278    1852 yes          Highbridge Recreation Center 
+   275038431 -73.94260 40.84275    2386 university   Hammer Health Sciences Center 
+   577577405 -73.93538 40.84266     271 yes          FDNY EMS Station 13 
+   104672329 -73.93388 40.84264    1854 swimming_pool Highbridge Pool 
+   275038485 -73.94454 40.84253    4520 university   New York State Psychiatric Institute - Herbert Pardes Building 
+   104672331 -73.93337 40.84243    3272 swimming_pool Highbridge Recreation Center 
+   275038470 -73.94357 40.84242    2842 university   Mailman School of Public Health 
+   275054959 -73.94127 40.84215    7462 yes          The Armory 
+   275038482 -73.94286 40.84210    1590 university   Neurological Institute of New York 
+   275054105 -73.93849 40.84182     435 service      Washington Heights Substation 
+   275054957 -73.94040 40.84175    1325 university   Georgian Building 
+   275048197 -73.94182 40.84161    2924 university   William Black Building 
+   275038475 -73.94348 40.84149    7642 hospital     Milstein Hospital Building 
+   275038430 -73.94146 40.84138     821 university   College of Physicians and Surgeons 
+   275054087 -73.93717 40.84129     185 fire_station FDNY Engine 67 
+   275038432 -73.94214 40.84120    2516 university   Harkness Pavilion 
+   275038497 -73.94344 40.84108    2528 yes          Vivian & Seymour Milstein Family Heart Center 
+   275048184 -73.94025 40.84105     453 university   New York City Department of Health 
+    r3660704 -73.94074 40.84097    3953 university   Vanderbilt Clinic / College of Dental Medicine *1
+   812664109 -73.93989 40.84091    6837 train_station 168th Street 
+   275038494 -73.94146 40.84087    5156 hospital     Presbyterian Hospital Building 
+   275038435 -73.94332 40.84080    1710 yes          Herbert Irving Pavilion 
+   275054047 -73.93581 40.84058    1574 yes          NYPD 33rd Precinct 
+   275038492 -73.94163 40.84058     379 chapel       Pauline A. Hartford Memorial Chapel 
+   275048187 -73.93921 40.84046    1692 university   Russ Berrie Medical Science Pavilion 
+   275048011 -73.94072 40.84044     941 hospital     Children's Hospital North 
+   959895119 -73.93884 40.84042    1003 university   Columbia University School of Nursing 
+   275054040 -73.93695 40.84029     153 yes          Destin Auto Locksmith 
+   275048193 -73.94116 40.84011    1936 hospital     Sloane Hospital for Women 
+   275048191 -73.94199 40.84000    2049 yes          Service Building 
+   275048172 -73.93934 40.83976    1585 university   Irving Cancer Research Center 
+   275048181 -73.94145 40.83975    2411 hospital     Morgan Stanley Children's Hospital 
+   275048178 -73.94036 40.83947    1352 university   Lasker Biomedical Research Center 
+   275052793 -73.93660 40.83932    2366 yes          P.S. 8M - The Luis Belliard School 
+   275048008 -73.94062 40.83924     803 yes          Audubon 
+    r3660727 -73.94026 40.83843     748 apartments   The Abercrombie *2
+   275048080 -73.93856 40.83839    1487 school       Gregorio Luperon High School for Science and Mathematics 
+   275050240 -73.93922 40.83795    1039 church       Saint Rose of Lima Catholic Church 
+   275017891 -73.94140 40.83642     919 school       WHIN Music Community Charter School 
+   275017880 -73.94094 40.83592     460 fire_station FDNY Engine 84/Ladder 34 
+   276420114 -73.90906 40.87692     580 yes          Saint Stephens English Methodist Church 
+   275129256 -73.91400 40.87555    4475 apartments   Promenade Apartments 
+   275129257 -73.91408 40.87532    1646 roof         Promenade Apartments 
+   276503031 -73.91009 40.87473     178 yes          Dunkin' 
+   275121108 -73.91680 40.87407    4434 yes          Dick Savitt Tennis Center 
+   275121138 -73.92011 40.87400     282 yes          Inwood Hill Nature Center 
+   276499335 -73.90903 40.87378     693 commercial   Chick-fil-A 
+   275121131 -73.91775 40.87364     558 yes          Columbia Boat House 
+   118529211 -73.91646 40.87324    5473 pitch        Robert K. Kraft Field 
+   275121103 -73.91526 40.87213    1283 yes          Chrystie Field House 
+   245848829 -73.91436 40.87160    1340 yes          Campbell Sports Center 
+   275123511 -73.91220 40.87082    1532 school       Zeta Inwood Elementary School and Zeta Manhattan Middle School 
+   275123829 -73.91531 40.87067     468 yes          Food Universe Marketplace 
+  1394104503 -73.91541 40.87054      90 triumphal_arch Seaman-Drake Arch 
+   275123373 -73.91759 40.87037     977 school       Amber Charter School Inwood 
+   275123549 -73.91327 40.87035    9820 yes          Kingsbridge Bus Depot 
+   727863063 -73.91584 40.87024     483 apartments   The Sophia 
+   275123558 -73.91196 40.86969    8486 yes          Kingsbridge Bus Depot Storage Building 
+   275123557 -73.91352 40.86936    3671 yes          NYC Department of Sanitation Manhattan 8 District Garage 
+   275123152 -73.92102 40.86903     563 school       School in the Square - Bilingual Elementary Campus 
+   275123547 -73.91238 40.86885    6252 yes          NYC Department of Sanitation Manhattan 12 District Garage 
+   275123370 -73.92048 40.86879     204 convent      Good Shepherd Fraternity 
+   226010199 -73.92041 40.86843    1458 church       Church of the Good Shepherd 
+  1114949652 -73.91410 40.86837     304 yes          Relay Building B 
+   275123504 -73.91315 40.86832    1872 yes          NYC Transit Maintenance of Way & Signal Reburbishment Shop 
+   275123364 -73.92083 40.86812     464 yes          Dichter Pharmacy & Soda Shoppe 
+  1095508125 -73.92278 40.86762      17 hut          The Hessian Military Hut 
+   275123509 -73.91593 40.86731   41391 yes          207th Street Yard Maintenance Facility 
