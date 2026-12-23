@@ -1,0 +1,125 @@
+Total buildings: 4460, campus polygons: 2, sports pitches: 46
+  CAMPUS R2437023 area=1,932,134.1 m2 (193.21 ha) name='University of Warwick' cx=-1.562886 cy=52.381537
+  CAMPUS R2437030 area=72,662.1 m2 (7.27 ha) name='University of Warwick, Gibbet Hill Campus' cx=-1.551178 cy=52.374921
+Named/uni buildings: 261
+Top 120 named/uni buildings:
+  1. W1317428795    15249 m2 | lv=1  | (-1.55474, 52.38769) | 'Cannon Park Shopping Centre' [yes] ref=
+  2. W55390955      15069 m2 | lv=   | (-1.58796, 52.39352) | 'Parkwood House' [industrial] ref=
+  3. W629241208     13572 m2 | lv=   | (-1.56257, 52.38451) | 'Lord Bhattacharyya Building' [university] ref=
+  4. R611075        10996 m2 | lv=2  | (-1.55144, 52.37488) | '' [university] ref=
+  5. R16785150       9104 m2 | lv=   | (-1.55290, 52.38678) | 'Vita Student Cannon Park' [yes] ref=
+  6. W45841793       8941 m2 | lv=   | (-1.56147, 52.37996) | 'Warwick Arts Centre' [yes] ref=
+  7. W679435143      8620 m2 | lv=   | (-1.57085, 52.37736) | 'Sports and Wellness Hub' [public] ref=
+  8. W56068070       8108 m2 | lv=   | (-1.58548, 52.38860) | 'E.ON UK' [yes] ref=
+  9. R571586         7074 m2 | lv=   | (-1.56503, 52.38052) | 'Radcliffe House' [hotel] ref=
+ 10. W50037905       6007 m2 | lv=3  | (-1.56912, 52.37926) | 'Heronbank' [apartments] ref=
+ 11. W28480072       5362 m2 | lv=4  | (-1.56097, 52.38324) | 'International Manufacturing Centre' [university] ref=
+ 12. W38619246       4877 m2 | lv=3  | (-1.56460, 52.38562) | 'University House' [university] ref=
+ 13. W28480128       4414 m2 | lv=4  | (-1.55965, 52.38418) | 'Zeeman Building' [university] ref=
+ 14. W55386412       4413 m2 | lv=   | (-1.56186, 52.38686) | 'Millburn House' [university] ref=
+ 15. R571626         3994 m2 | lv=   | (-1.57844, 52.38700) | 'Progress House' [yes] ref=
+ 16. R1318438        3890 m2 | lv=3  | (-1.56254, 52.38093) | 'Social Sciences' [university] ref=
+ 17. W45778986       3779 m2 | lv=3  | (-1.55834, 52.38151) | 'Junction' [university] ref=
+ 18. W50041343       3756 m2 | lv=3  | (-1.57097, 52.38053) | 'Lakeside' [apartments] ref=
+ 19. W56200709       3708 m2 | lv=   | (-1.54997, 52.39305) | 'Travis Perkins' [retail] ref=
+ 20. W56066280       3638 m2 | lv=2  | (-1.56730, 52.38263) | 'Scarman House' [hotel] ref=
+ 21. W56066268       3552 m2 | lv=3  | (-1.56535, 52.38216) | 'Warwick Business School' [university] ref=
+ 22. W55386427       3523 m2 | lv=   | (-1.55767, 52.38538) | 'Venture Centre' [commercial] ref=
+ 23. W50099742       3410 m2 | lv=   | (-1.56491, 52.38832) | 'Tennis Centre' [university] ref=
+ 24. R555162         3396 m2 | lv=   | (-1.55706, 52.38882) | 'Schneider Electric' [commercial] ref=
+ 25. W50041885       3217 m2 | lv=3  | (-1.56925, 52.38085) | 'Lakeside' [apartments] ref=
+ 26. W56066273       3190 m2 | lv=   | (-1.57950, 52.38904) | 'Barclays' [yes] ref=
+ 27. W324040688      3132 m2 | lv=3  | (-1.56180, 52.38426) | 'Car Park 15' [parking] ref=
+ 28. W44631918       3112 m2 | lv=   | (-1.57113, 52.39102) | 'The Xcel Leisure Centre' [yes] ref=
+ 29. W45842213       3106 m2 | lv=2  | (-1.56042, 52.37889) | 'Warwick Students Union' [student_union] ref=
+ 30. W55390932       3052 m2 | lv=2  | (-1.58854, 52.39471) | 'TeamSport Coventry' [warehouse] ref=
+ 31. R555163         3022 m2 | lv=   | (-1.55759, 52.38644) | 'Herald Court (ATU-I)' [commercial] ref=
+ 32. W92244798       2876 m2 | lv=   | (-1.56119, 52.37832) | 'Rootes' [university] ref=
+ 33. W466732250      2697 m2 | lv=   | (-1.55884, 52.38003) | 'The Oculus' [university] ref=
+ 34. W45779368       2661 m2 | lv=3  | (-1.55907, 52.38240) | 'Car Park 8' [parking] ref=
+ 35. W56068079       2596 m2 | lv=   | (-1.58136, 52.38722) | 'ITCM' [yes] ref=
+ 36. W50102918       2570 m2 | lv=   | (-1.55636, 52.38384) | 'Claycroft 1' [dormitory] ref=
+ 37. W45801664       2508 m2 | lv=5  | (-1.56259, 52.38211) | 'Chemistry' [university] ref=
+ 38. W50041342       2433 m2 | lv=4  | (-1.57157, 52.37930) | 'Heronbank' [apartments] ref=
+ 39. W1136023541     2428 m2 | lv=   | (-1.55953, 52.38073) | 'Faculty of Arts' [university] ref=
+ 40. W56068066       2424 m2 | lv=   | (-1.58225, 52.38822) | 'Shell Energy House' [yes] ref=
+ 41. W614202134      2414 m2 | lv=   | (-1.55744, 52.38434) | 'Lynchgate Car Park' [parking] ref=
+ 42. W50102917       2393 m2 | lv=   | (-1.55520, 52.38274) | 'Claycroft 2' [dormitory] ref=
+ 43. W102849129      2346 m2 | lv=2  | (-1.57408, 52.39365) | 'Willowbrook' [apartments] ref=
+ 44. W56447519       2337 m2 | lv=2  | (-1.55161, 52.37568) | 'Biomedical Research' [university] ref=
+ 45. R571625         2301 m2 | lv=   | (-1.58003, 52.38731) | 'Rowan House' [yes] ref=
+ 46. W50041345       2293 m2 | lv=3  | (-1.57207, 52.37982) | 'Heronbank' [apartments] ref=
+ 47. W385693312      2290 m2 | lv=5  | (-1.56478, 52.38152) | '' [university] ref=
+ 48. R571587         2252 m2 | lv=   | (-1.57426, 52.38770) | 'Westwood House' [yes] ref=
+ 49. W56673548       2193 m2 | lv=3  | (-1.56815, 52.38226) | 'Scarman House' [yes] ref=
+ 50. W50041884       2162 m2 | lv=2  | (-1.57021, 52.38164) | 'Lakeside Apartments' [dormitory] ref=
+ 51. W56068075       2136 m2 | lv=   | (-1.58449, 52.38771) | 'Greenfields House' [yes] ref=
+ 52. W45841794       2090 m2 | lv=   | (-1.56089, 52.38054) | 'Senate House' [university] ref=
+ 53. W55386389       2086 m2 | lv=2  | (-1.55738, 52.38781) | 'Argent Court' [university] ref=
+ 54. W50102916       2040 m2 | lv=   | (-1.55655, 52.38298) | 'Claycroft 3' [dormitory] ref=
+ 55. W145179863      1988 m2 | lv=5  | (-1.55933, 52.38317) | 'International Digital Laboratory' [university] ref=
+ 56. R555161         1915 m2 | lv=   | (-1.55817, 52.38714) | 'Vanguard Center (ATU-II)' [commercial] ref=
+ 57. W56673545       1909 m2 | lv=2  | (-1.56231, 52.38238) | '' [university] ref=
+ 58. W55386394       1901 m2 | lv=3  | (-1.55966, 52.38510) | 'Riley Court' [commercial] ref=
+ 59. W442965757      1844 m2 | lv=   | (-1.55428, 52.38932) | 'Aldi' [yes] ref=
+ 60. W56673547       1830 m2 | lv=1  | (-1.56089, 52.38198) | 'Humanities Building' [university] ref=
+ 61. W31117369       1829 m2 | lv=6  | (-1.56172, 52.38152) | 'Warwick University Library' [university] ref=
+ 62. W46038982       1793 m2 | lv=3  | (-1.55592, 52.38040) | 'Arthur Vick 1' [dormitory] ref=
+ 63. W50099747       1736 m2 | lv=2  | (-1.56387, 52.38791) | 'Arden' [dormitory] ref=
+ 64. W46038981       1734 m2 | lv=3  | (-1.55514, 52.38102) | 'Arthur Vick 3' [apartments] ref=
+ 65. W55386417       1729 m2 | lv=4  | (-1.56097, 52.37742) | 'Rootes D-H' [apartments] ref=
+ 66. W654991379      1707 m2 | lv=3  | (-1.55806, 52.38383) | 'MEC' [university] ref=
+ 67. W897894243      1682 m2 | lv=4  | (-1.55290, 52.37542) | 'Interdisciplinary Biomedical Research Building' [university] ref=
+ 68. W55386426       1624 m2 | lv=   | (-1.56340, 52.38594) | 'Cafcass' [commercial] ref=
+ 69. W31117529       1502 m2 | lv=5  | (-1.56341, 52.38254) | 'Physics' [university] ref=
+ 70. W28480405       1500 m2 | lv=4  | (-1.56132, 52.38128) | 'Warwick University Library' [university] ref=
+ 71. W559087799      1473 m2 | lv=1  | (-1.56655, 52.38131) | 'The Slate' [hotel] ref=
+ 72. W31722414       1470 m2 | lv=4  | (-1.56376, 52.38142) | 'Ramphal Building' [university] ref=
+ 73. W55386420       1432 m2 | lv=   | (-1.56257, 52.38628) | 'Bosch Warwick Technology Centre' [commercial] ref=
+ 74. W55144359       1414 m2 | lv=5  | (-1.56369, 52.38220) | 'Materials and Analytical Sciences' [university] ref=
+ 75. W679435144      1386 m2 | lv=   | (-1.57217, 52.37761) | 'Cryfield Energy Centre' [service] ref=
+ 76. W50099733       1372 m2 | lv=   | (-1.55999, 52.38923) | 'Avon Building' [university] ref=
+ 77. W45842212       1367 m2 | lv=   | (-1.56037, 52.37937) | 'SUHQ' [yes] ref=
+ 78. W56066272       1327 m2 | lv=   | (-1.57543, 52.38750) | 'Ensign Business Centre' [yes] ref=
+ 79. W352640899      1316 m2 | lv=   | (-1.55017, 52.38904) | 'Canley Crematorium' [yes] ref=
+ 80. W28480368       1312 m2 | lv=6  | (-1.56045, 52.38197) | 'Humanities Building' [university] ref=
+ 81. W145179870      1307 m2 | lv=3  | (-1.56305, 52.38028) | 'WBS Social Sciences' [university] ref=
+ 82. W56066259       1302 m2 | lv=3  | (-1.57593, 52.38902) | 'PCMS House' [office] ref=
+ 83. W45841399       1293 m2 | lv=3  | (-1.56342, 52.38073) | 'Social Sciences' [university] ref=
+ 84. W56673550       1236 m2 | lv=3  | (-1.56316, 52.38194) | '' [university] ref=
+ 85. W45801663       1236 m2 | lv=5  | (-1.56154, 52.38260) | 'Engineering' [university] ref=
+ 86. W31138503       1227 m2 | lv=2  | (-1.56318, 52.38287) | 'Physical Sciences' [university] ref=
+ 87. W56066256       1224 m2 | lv=   | (-1.57355, 52.38907) | 'The Oaks 2' [yes] ref=
+ 88. W46038985       1205 m2 | lv=3  | (-1.55509, 52.38003) | 'Arthur Vick 2' [dormitory] ref=
+ 89. W145179860      1180 m2 | lv=3  | (-1.56037, 52.38378) | 'Department of Computer Science' [university] ref=
+ 90. W505075579      1180 m2 | lv=   | (-1.55865, 52.38304) | 'Advanced Materials Manufacturing Centre (AMMC)' [yes] ref=
+ 91. W55384134       1162 m2 | lv=5  | (-1.56211, 52.38294) | '' [university] ref=
+ 92. W50099805       1144 m2 | lv=   | (-1.55944, 52.38990) | 'Westwood Teaching and Westwood Lecture Theatre' [yes] ref=
+ 93. W56068074       1142 m2 | lv=   | (-1.58303, 52.38766) | 'West Oak House' [yes] ref=
+ 94. W152869626      1130 m2 | lv=4  | (-1.55878, 52.38392) | 'IIPSI' [university] ref=
+ 95. W50099745       1120 m2 | lv=   | (-1.56268, 52.38791) | 'Engineering Management Building' [university] ref=
+ 96. W50099769       1108 m2 | lv=   | (-1.56090, 52.38930) | 'Dining & Social Building Westwood' [university] ref=
+ 97. W243106698      1107 m2 | lv=4  | (-1.55850, 52.37823) | 'Rootes M-P' [dormitory] ref=
+ 98. W46038805       1084 m2 | lv=3  | (-1.55668, 52.37909) | 'Jack Martin 4' [dormitory] ref=
+ 99. W92237300       1082 m2 | lv=   | (-1.54941, 52.39321) | 'Pets at Home' [retail] ref=
+100. W135664160      1071 m2 | lv=1  | (-1.56787, 52.38124) | 'Nursery / Grad Deck' [kindergarten] ref=
+101. W38619248       1067 m2 | lv=1  | (-1.56474, 52.38707) | 'Westwood Games Hall' [university] ref=
+102. W46038807       1063 m2 | lv=3  | (-1.55807, 52.37960) | 'Jack Martin 1' [dormitory] ref=
+103. W46038803       1059 m2 | lv=3  | (-1.55615, 52.37953) | 'Jack Martin 3' [dormitory] ref=
+104. W243010222      1052 m2 | lv=4  | (-1.55916, 52.37860) | 'Rootes I-L' [dormitory] ref=
+105. W1023456111     1044 m2 | lv=   | (-1.55824, 52.38486) | 'Degree Apprenticeship Centre' [university] ref=
+106. W50099739       1042 m2 | lv=   | (-1.56344, 52.38856) | 'Feldon House' [dormitory] ref=
+107. W629240090      1036 m2 | lv=6  | (-1.56074, 52.38397) | 'Mathematical Sciences Building' [university] ref=
+108. W55386391       1034 m2 | lv=4  | (-1.56170, 52.37756) | 'Rootes A-C' [apartments] ref=
+109. W46038804       1026 m2 | lv=3  | (-1.55699, 52.37986) | 'Jack Martin 2' [dormitory] ref=
+110. W50099791       1011 m2 | lv=2  | (-1.55855, 52.38962) | 'Institute of Education' [university] ref=
+111. W56068077       1007 m2 | lv=   | (-1.58332, 52.38730) | 'Shillingwood House' [yes] ref=
+112. W55144357        972 m2 | lv=   | (-1.56595, 52.37569) | 'Cryfield Pavilion' [pavilion] ref=
+113. W210074998       970 m2 | lv=5  | (-1.55916, 52.37736) | 'Bluebell 2' [apartments] ref=
+114. W210074994       970 m2 | lv=4  | (-1.55823, 52.37776) | 'Bluebell 3' [apartments] ref=
+115. W210074999       969 m2 | lv=4  | (-1.55755, 52.37814) | 'Bluebell 4' [apartments] ref=
+116. W210075002       969 m2 | lv=5  | (-1.56035, 52.37675) | 'Bluebell 1' [dormitory] ref=
+117. W50099781        959 m2 | lv=   | (-1.56089, 52.39016) | 'IT Services' [university] ref=
+118. W56068064        872 m2 | lv=   | (-1.58196, 52.38760) | 'Octavia House' [yes] ref=
+119. W55386421        862 m2 | lv=   | (-1.55975, 52.38785) | 'one' [commercial] ref=
+120. W46039741        858 m2 | lv=1  | (-1.56453, 52.37759) | 'Cryfield 3' [residential] ref=

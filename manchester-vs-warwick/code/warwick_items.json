@@ -1,0 +1,3666 @@
+[
+  {
+    "id": "W01",
+    "school": "华威大学",
+    "name": "Warwick University Library",
+    "name_cn": "华威大学主图书馆",
+    "short": "Warwick University Library",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "全校核心综合图书馆、Modern Records Centre 现代历史档案馆与 24 小时自习中枢",
+    "cat": "文博",
+    "sub": "图书",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "F5/6-G5/6",
+    "floors": 5,
+    "high": 23.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 3330,
+    "fbasis": "开放图估算",
+    "gfa": 14500,
+    "gfabasis": "估算建面（6层主馆+4层扩建翼折算）",
+    "notes": "由 Library Road 主馆（1,829 ㎡，6 层）与扩建翼（1,500 ㎡，4 层）组成",
+    "oids": [
+      "W31117369",
+      "W28480405"
+    ],
+    "shape": "W31117369 v · ; W28480405 v · ",
+    "cx": -1.561538,
+    "cy": 52.381411,
+    "anchor": [
+      17.9,
+      65.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/31117369",
+      "https://www.openstreetmap.org/way/28480405"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/31117369",
+      "https://www.openstreetmap.org/way/28480405"
+    ]
+  },
+  {
+    "id": "W02",
+    "school": "华威大学",
+    "name": "Warwick Arts Centre",
+    "name_cn": "华威艺术中心",
+    "short": "Warwick Arts Centre",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "英国伦敦以外规模最大的大学综合艺术中心，含 Butterworth 音乐厅、剧场、三厅影院与 Mead 画廊",
+    "cat": "文博",
+    "sub": "文化",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "F5/6",
+    "floors": 2,
+    "high": 9.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 8940,
+    "fbasis": "开放图估算",
+    "gfa": 18000,
+    "gfabasis": "估算建面（大跨度音乐厅/剧场/画廊/影院综合体）",
+    "notes": "2021 年完成重大扩建，含 584 ㎡ Mead 展厅与 1,500 座音乐大厅，校园文化核心地标",
+    "oids": [
+      "W45841793"
+    ],
+    "shape": "W45841793 v · ",
+    "cx": -1.561467,
+    "cy": 52.379962,
+    "anchor": [
+      22.7,
+      226.8
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/45841793"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/45841793"
+    ]
+  },
+  {
+    "id": "W03",
+    "school": "华威大学",
+    "name": "Faculty of Arts Building (FAB)",
+    "name_cn": "人文艺术学部大楼",
+    "short": "Faculty of Arts Building",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "人文艺术学部旗舰教学大楼，整合英语、历史、电影、语言文化与艺术史等院系及实验剧场",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "F6/G6",
+    "floors": 6,
+    "high": 21.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 2430,
+    "fbasis": "开放图估算",
+    "gfa": 13260,
+    "gfabasis": "官方/设计院公开 GIA（Feilden Clegg Bradley）",
+    "notes": "2022 年正式启用，官方公开总内部面积 13,260 ㎡（入围英国皇家建筑师协会斯特林奖）",
+    "oids": [
+      "W1136023541"
+    ],
+    "shape": "W1136023541 v · ",
+    "cx": -1.559527,
+    "cy": 52.38073,
+    "anchor": [
+      154.8,
+      141.3
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/1136023541"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/1136023541"
+    ]
+  },
+  {
+    "id": "W04",
+    "school": "华威大学",
+    "name": "The Oculus",
+    "name_cn": "奥库勒斯公共教学中心",
+    "short": "The Oculus",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "华威首座全校共享跨学科教学旗舰楼，设 500 座及 250 座大型阶梯讲堂与互动研讨教室",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "F6",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 2700,
+    "fbasis": "开放图估算",
+    "gfa": 8488,
+    "gfabasis": "官方/建筑师公开总建面（含地下设备层；地上约 4,750 ㎡）",
+    "notes": "2016 年启用，标志性曲线木结构天花板与挑高中庭，位于人文核心广场",
+    "oids": [
+      "W466732250"
+    ],
+    "shape": "W466732250 v · ",
+    "cx": -1.558838,
+    "cy": 52.380034,
+    "anchor": [
+      201.7,
+      218.8
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/466732250"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/466732250"
+    ]
+  },
+  {
+    "id": "W05",
+    "school": "华威大学",
+    "name": "Social Sciences Building",
+    "name_cn": "社会科学大楼",
+    "short": "Social Sciences Building",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "经济系、法学院、政治与国际研究系及社会学系核心教学办公综合体",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C4",
+    "num": "F5",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 5180,
+    "fbasis": "开放图估算",
+    "gfa": 13200,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "由主合院楼体（3,890 ㎡）与西翼（1,293 ㎡）组成，围合中心绿化庭院",
+    "oids": [
+      "R1318438",
+      "W45841399"
+    ],
+    "shape": "R1318438 v · ; W45841399 v · ",
+    "cx": -1.562758,
+    "cy": 52.380877,
+    "anchor": [
+      -65.2,
+      125.0
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/relation/1318438",
+      "https://www.openstreetmap.org/way/45841399"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/1318438",
+      "https://www.openstreetmap.org/way/45841399"
+    ]
+  },
+  {
+    "id": "W06",
+    "school": "华威大学",
+    "name": "Humanities Building & Psychology Wing",
+    "name_cn": "人文大楼与心理学翼",
+    "short": "Humanities Building & Psychology Wing",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "人文学科与心理学系教学办公楼群，含心理学行为实验室、人文演播室与多媒体教室",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "G5/6",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 3950,
+    "fbasis": "开放图估算",
+    "gfa": 10800,
+    "gfabasis": "估算建面（1–6层错落翼楼分层折算）",
+    "notes": "合并主体楼、6 层塔翼、5 层心理学东翼及工作室共 5 处相连楼体",
+    "oids": [
+      "W56673547",
+      "W28480368",
+      "W1318978088",
+      "W56673544",
+      "W56673549"
+    ],
+    "shape": "W56673547 v · ; W28480368 v · ; W1318978088 v · ; W56673544 v · ; W56673549 v · ",
+    "cx": -1.560582,
+    "cy": 52.381891,
+    "anchor": [
+      82.9,
+      12.1
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/56673547",
+      "https://www.openstreetmap.org/way/28480368"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/56673547",
+      "https://www.openstreetmap.org/way/28480368",
+      "https://www.openstreetmap.org/way/1318978088",
+      "https://www.openstreetmap.org/way/56673544",
+      "https://www.openstreetmap.org/way/56673549"
+    ]
+  },
+  {
+    "id": "W07",
+    "school": "华威大学",
+    "name": "Ramphal Building",
+    "name_cn": "兰帕尔大楼",
+    "short": "Ramphal Building",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "跨学科教学办公与会议楼，设 400 座大型阶梯报告厅及全球可持续发展学院空间",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C4",
+    "num": "F5/G5",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1470,
+    "fbasis": "开放图估算",
+    "gfa": 5000,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "位于社会科学楼与化学楼之间，紧邻中心广场主步行轴",
+    "oids": [
+      "W31722414"
+    ],
+    "shape": "W31722414 v · ",
+    "cx": -1.563761,
+    "cy": 52.381417,
+    "anchor": [
+      -133.5,
+      64.9
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/31722414"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/31722414"
+    ]
+  },
+  {
+    "id": "W08",
+    "school": "华威大学",
+    "name": "Warwick Business School (Scarman Road)",
+    "name_cn": "华威商学院主楼（斯卡曼路）",
+    "short": "Warwick Business School",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "华威商学院（WBS）本部旗舰教学楼，含阶梯讲堂、行为科学实验室、金融交易室与四层中庭",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C4",
+    "num": "F4/5-G4/5",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 5840,
+    "fbasis": "开放图估算",
+    "gfa": 18500,
+    "gfabasis": "估算建面（3层原楼+4–5层扩建翼折算）",
+    "notes": "合并北侧主楼（3,552 ㎡，3 层）及南侧 4–5 层扩建翼（2,290 ㎡），另在伦敦碎片大厦设分部",
+    "oids": [
+      "W56066268",
+      "W385693312"
+    ],
+    "shape": "W56066268 v · ; W385693312 v · ",
+    "cx": -1.565127,
+    "cy": 52.381907,
+    "anchor": [
+      -226.5,
+      10.3
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/56066268",
+      "https://www.openstreetmap.org/way/385693312"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/56066268",
+      "https://www.openstreetmap.org/way/385693312"
+    ]
+  },
+  {
+    "id": "W09",
+    "school": "华威大学",
+    "name": "WBS Teaching Centre & Social Sciences Annexe",
+    "name_cn": "商学院教学中心与社科副楼",
+    "short": "WBS Teaching Centre & Social Sciences Annexe",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "华威商学院与社会科学学部共享阶梯教室、MBA 案例讨论室及本科授课中心",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C4",
+    "num": "F5",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1310,
+    "fbasis": "开放图估算",
+    "gfa": 3350,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "紧邻社科大楼南侧及拉德克利夫会议中心东侧",
+    "oids": [
+      "W145179870"
+    ],
+    "shape": "W145179870 v · ",
+    "cx": -1.563051,
+    "cy": 52.380276,
+    "anchor": [
+      -85.2,
+      191.8
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/145179870"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/145179870"
+    ]
+  },
+  {
+    "id": "W10",
+    "school": "华威大学",
+    "name": "Science Concourse & Lecture Theatres",
+    "name_cn": "科学连廊与公共阶梯讲堂",
+    "short": "Science Concourse & Lecture Theatres",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "串联物理、化学、工程与主图书馆的架空科学中轴廊，内置 L3/L4/L5 大型公共阶梯讲堂与实验空间",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C3",
+    "num": "G5",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 3980,
+    "fbasis": "开放图估算",
+    "gfa": 8200,
+    "gfabasis": "估算建面（2–3层连廊与挑高讲堂折算）",
+    "notes": "现代主义架空步行走廊体系，连接图书馆天桥至理工核心区",
+    "oids": [
+      "W56673545",
+      "W56673550",
+      "W56066264"
+    ],
+    "shape": "W56673545 v · ; W56673550 v · ; W56066264 v · ",
+    "cx": -1.562511,
+    "cy": 52.382087,
+    "anchor": [
+      -48.4,
+      -9.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/56673545",
+      "https://www.openstreetmap.org/way/56673550"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/56673545",
+      "https://www.openstreetmap.org/way/56673550",
+      "https://www.openstreetmap.org/way/56066264"
+    ]
+  },
+  {
+    "id": "W11",
+    "school": "华威大学",
+    "name": "Chemistry Building",
+    "name_cn": "化学系大楼",
+    "short": "Chemistry Building",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "化学系合成化学、高分子科学、电化学与化学生物学核心教学科研实验楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C3",
+    "num": "G5",
+    "floors": 5,
+    "high": 19.5,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 2510,
+    "fbasis": "开放图估算",
+    "gfa": 10650,
+    "gfabasis": "估算建面（基底×5层折算）",
+    "notes": "5 层密集通风实验室楼体，面向科学广场连廊",
+    "oids": [
+      "W45801664"
+    ],
+    "shape": "W45801664 v · ",
+    "cx": -1.562588,
+    "cy": 52.38211,
+    "anchor": [
+      -53.7,
+      -12.2
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/45801664"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/45801664"
+    ]
+  },
+  {
+    "id": "W12",
+    "school": "华威大学",
+    "name": "Physics & Physical Sciences Building",
+    "name_cn": "物理与物质科学楼",
+    "short": "Physics & Physical Sciences Building",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "物理学系凝聚态物理、天体物理、超导与量子材料科研及教学实验楼群",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C3",
+    "num": "G5",
+    "floors": 4,
+    "high": 15.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 2730,
+    "fbasis": "开放图估算",
+    "gfa": 8450,
+    "gfabasis": "估算建面（物理5层+物质科学2层折算）",
+    "notes": "合并物理主楼（1,502 ㎡，5 层）与物质科学北楼（1,227 ㎡，2 层）",
+    "oids": [
+      "W31117529",
+      "W31138503"
+    ],
+    "shape": "W31117529 v · ; W31138503 v · ",
+    "cx": -1.563305,
+    "cy": 52.382688,
+    "anchor": [
+      -102.5,
+      -76.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/31117529",
+      "https://www.openstreetmap.org/way/31138503"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/31117529",
+      "https://www.openstreetmap.org/way/31138503"
+    ]
+  },
+  {
+    "id": "W13",
+    "school": "华威大学",
+    "name": "Materials and Analytical Sciences (MAS)",
+    "name_cn": "材料与分析科学大楼",
+    "short": "Materials and Analytical Sciences",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "物理与化学跨学科先进材料表征、高分辨电镜、光谱及纳米科学联合实验大楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C3",
+    "num": "G5",
+    "floors": 5,
+    "high": 19.5,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1410,
+    "fbasis": "开放图估算",
+    "gfa": 6000,
+    "gfabasis": "估算建面（基底×5层折算）",
+    "notes": "连接物理系与化学系西端的 5 层现代化科研大楼",
+    "oids": [
+      "W55144359"
+    ],
+    "shape": "W55144359 v · ",
+    "cx": -1.563688,
+    "cy": 52.382195,
+    "anchor": [
+      -128.6,
+      -21.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/55144359"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/55144359"
+    ]
+  },
+  {
+    "id": "W14",
+    "school": "华威大学",
+    "name": "School of Engineering",
+    "name_cn": "工程学院主楼",
+    "short": "School of Engineering",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "工程学院土木、机械、电子电气与系统工程核心教学、设计工坊及学院行政总部",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "G5",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1930,
+    "fbasis": "开放图估算",
+    "gfa": 6450,
+    "gfabasis": "估算建面（5层主楼+2层实验翼折算）",
+    "notes": "合并 5 层工程教学主楼（1,236 ㎡）与 2 层实验工坊翼（698 ㎡）",
+    "oids": [
+      "W45801663",
+      "W56673551"
+    ],
+    "shape": "W45801663 v · ; W56673551 v · ",
+    "cx": -1.561636,
+    "cy": 52.382589,
+    "anchor": [
+      11.2,
+      -65.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/45801663",
+      "https://www.openstreetmap.org/way/56673551"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/45801663",
+      "https://www.openstreetmap.org/way/56673551"
+    ]
+  },
+  {
+    "id": "W15",
+    "school": "华威大学",
+    "name": "Energy Innovation Centre (WMG)",
+    "name_cn": "能源创新中心",
+    "short": "Energy Innovation Centre",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "WMG 国家级动力电池研发、电芯中试产线、电动化总成测试与可持续储能实验平台",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C3",
+    "num": "G5",
+    "floors": 5,
+    "high": 19.5,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1160,
+    "fbasis": "开放图估算",
+    "gfa": 4100,
+    "gfabasis": "公开资料总建面（3,250 ㎡ 科研楼 + 850 ㎡ 工程大厅）",
+    "notes": "紧邻工程学院北侧，面向 Lord Bhattacharyya Way",
+    "oids": [
+      "W55384134"
+    ],
+    "shape": "W55384134 v · ",
+    "cx": -1.56211,
+    "cy": 52.382935,
+    "anchor": [
+      -21.1,
+      -104.0
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/55384134"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/55384134"
+    ]
+  },
+  {
+    "id": "W16",
+    "school": "华威大学",
+    "name": "Prof. Lord Bhattacharyya Building (NAIC)",
+    "name_cn": "巴塔查亚勋爵楼（国家汽车创新中心）",
+    "short": "Prof. Lord Bhattacharyya Building",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "华威大学最大单体建筑，WMG 与捷豹路虎、塔塔汽车共建的国家汽车研发、智造与工程设计旗舰中心",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C3",
+    "num": "H5",
+    "floors": 4,
+    "high": 15.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 13570,
+    "fbasis": "开放图估算",
+    "gfa": 33000,
+    "gfabasis": "官方/承建商公开总建面（约 33,000 ㎡ GIA）",
+    "notes": "2020 年投用，占地约 13,570 ㎡，集重型工程大厅、设计工作室与跨学科研发办公于一体",
+    "oids": [
+      "W629241208"
+    ],
+    "shape": "W629241208 v · ",
+    "cx": -1.562572,
+    "cy": 52.384511,
+    "anchor": [
+      -52.6,
+      -279.4
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/629241208"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/629241208"
+    ]
+  },
+  {
+    "id": "W17",
+    "school": "华威大学",
+    "name": "International Manufacturing Centre (IMC)",
+    "name_cn": "国际制造中心",
+    "short": "International Manufacturing Centre",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "华威制造集团（WMG）总部大楼，涵盖先进制造、机器人装配、供应链与工业工程研究教学",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "G5/6-H5/6",
+    "floors": 4,
+    "high": 15.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 5360,
+    "fbasis": "开放图估算",
+    "gfa": 18200,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "大型 4 层科研综合体（基底 5,360 ㎡），WMG 学术与产学研中枢",
+    "oids": [
+      "W28480072"
+    ],
+    "shape": "W28480072 v · ",
+    "cx": -1.560969,
+    "cy": 52.383244,
+    "anchor": [
+      56.6,
+      -138.4
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/28480072"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/28480072"
+    ]
+  },
+  {
+    "id": "W18",
+    "school": "华威大学",
+    "name": "Zeeman Building (Mathematics & Statistics)",
+    "name_cn": "塞曼楼（数学与统计学院）",
+    "short": "Zeeman Building",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "数学研究所与统计系核心教学科研主楼，设大型数学报告厅、公共中庭及研究讨论区",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "H6",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 4410,
+    "fbasis": "开放图估算",
+    "gfa": 15000,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "以华威数学研究所奠基人 Christopher Zeeman 命名，毗邻计算机系与 MSB",
+    "oids": [
+      "W28480128"
+    ],
+    "shape": "W28480128 v · ",
+    "cx": -1.559651,
+    "cy": 52.384176,
+    "anchor": [
+      146.3,
+      -242.1
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/28480128"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/28480128"
+    ]
+  },
+  {
+    "id": "W19",
+    "school": "华威大学",
+    "name": "Mathematical Sciences Building (MSB)",
+    "name_cn": "数学科学大楼",
+    "short": "Mathematical Sciences Building",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "6 层现代化数理交叉科研楼，容纳数据科学、统计学与跨学科数学研究中心",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "H6",
+    "floors": 6,
+    "high": 23.4,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1040,
+    "fbasis": "开放图估算",
+    "gfa": 6000,
+    "gfabasis": "官方/建筑师公开建面（Associated Architects）",
+    "notes": "2018 年落成，官方公布建筑面积 6,000 ㎡，通过空中连廊衔接塞曼楼与计算机系",
+    "oids": [
+      "W629240090"
+    ],
+    "shape": "W629240090 v · ",
+    "cx": -1.560743,
+    "cy": 52.383965,
+    "anchor": [
+      72.0,
+      -218.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/629240090"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/629240090"
+    ]
+  },
+  {
+    "id": "W20",
+    "school": "华威大学",
+    "name": "Department of Computer Science",
+    "name_cn": "计算机科学系大楼",
+    "short": "Department of Computer Science",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "计算机科学本科与研究生教学、计算实验室、人工智能与系统安全科研楼",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "H6",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1180,
+    "fbasis": "开放图估算",
+    "gfa": 3000,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "位于塞曼楼南侧、国际制造中心东北侧",
+    "oids": [
+      "W145179860"
+    ],
+    "shape": "W145179860 v · ",
+    "cx": -1.560368,
+    "cy": 52.38378,
+    "anchor": [
+      97.5,
+      -198.1
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/145179860"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/145179860"
+    ]
+  },
+  {
+    "id": "W21",
+    "school": "华威大学",
+    "name": "International Digital Laboratory (IDL)",
+    "name_cn": "国际数字实验室",
+    "short": "International Digital Laboratory",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "WMG 数字健康、网络安全、智能网联汽车与数字制造跨学科创新实验楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "G6/H6",
+    "floors": 5,
+    "high": 19.5,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1990,
+    "fbasis": "开放图估算",
+    "gfa": 8450,
+    "gfabasis": "估算建面（基底×5层折算）",
+    "notes": "5 层玻璃幕墙科研大楼，含洁净室及大型数字仿真中心",
+    "oids": [
+      "W145179863"
+    ],
+    "shape": "W145179863 v · ",
+    "cx": -1.559332,
+    "cy": 52.383167,
+    "anchor": [
+      168.1,
+      -129.9
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/145179863"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/145179863"
+    ]
+  },
+  {
+    "id": "W22",
+    "school": "华威大学",
+    "name": "IIPSI (Product & Service Innovation)",
+    "name_cn": "国际产品与服务创新研究所",
+    "short": "IIPSI",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "WMG 面向区域工业企业的数字化设计、快速原型验证与产学研协同创新基地",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "H6",
+    "floors": 4,
+    "high": 15.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1130,
+    "fbasis": "开放图估算",
+    "gfa": 3850,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "紧邻塞曼楼东侧，4 层科研转化大楼",
+    "oids": [
+      "W152869626"
+    ],
+    "shape": "W152869626 v · ",
+    "cx": -1.558782,
+    "cy": 52.383922,
+    "anchor": [
+      205.5,
+      -213.9
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/152869626"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/152869626"
+    ]
+  },
+  {
+    "id": "W23",
+    "school": "华威大学",
+    "name": "Advanced Materials & Manufacturing Centre (AMMC)",
+    "name_cn": "先进材料与制造中心",
+    "short": "Advanced Materials & Manufacturing Centre",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "WMG 轻量化金属合金、先进复合材料成型与精密制造工程试验中心",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "G6",
+    "floors": 2,
+    "high": 7.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1180,
+    "fbasis": "开放图估算",
+    "gfa": 2000,
+    "gfabasis": "估算建面（2层大跨度工坊折算）",
+    "notes": "紧邻国际数字实验室东南侧",
+    "oids": [
+      "W505075579"
+    ],
+    "shape": "W505075579 v · ",
+    "cx": -1.558654,
+    "cy": 52.383039,
+    "anchor": [
+      214.2,
+      -115.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/505075579"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/505075579"
+    ]
+  },
+  {
+    "id": "W24",
+    "school": "华威大学",
+    "name": "Mechanical Engineering Centre (MEC)",
+    "name_cn": "机械工程中心",
+    "short": "Mechanical Engineering Centre",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "WMG 机械传动、结构疲劳测试、热力学与高端装备制造重型实验楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "H6",
+    "floors": 3,
+    "high": 11.7,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1710,
+    "fbasis": "开放图估算",
+    "gfa": 4350,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "WMG 东区 3 层重型试验中心，基底约 1,710 ㎡",
+    "oids": [
+      "W654991379"
+    ],
+    "shape": "W654991379 v · ",
+    "cx": -1.558058,
+    "cy": 52.383831,
+    "anchor": [
+      254.8,
+      -203.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/654991379"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/654991379"
+    ]
+  },
+  {
+    "id": "W25",
+    "school": "华威大学",
+    "name": "IINM (Nanocomposites Manufacturing)",
+    "name_cn": "国际纳米复合材料制造研究所",
+    "short": "IINM",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "高分子纳米复合材料制备、表面工程与绿色加工实验室",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "H6",
+    "floors": 2,
+    "high": 7.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 720,
+    "fbasis": "开放图估算",
+    "gfa": 1250,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "紧邻机械工程中心北侧",
+    "oids": [
+      "W654991376"
+    ],
+    "shape": "W654991376 v · ",
+    "cx": -1.558398,
+    "cy": 52.384211,
+    "anchor": [
+      231.6,
+      -246.0
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/654991376"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/654991376"
+    ]
+  },
+  {
+    "id": "W26",
+    "school": "华威大学",
+    "name": "Degree Apprenticeship Centre (DAC)",
+    "name_cn": "学位学徒教学中心",
+    "short": "Degree Apprenticeship Centre",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "WMG 产教融合工程学位学徒专用教学楼，配备工程实训室、研讨教室与企业合作空间",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "H6",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1040,
+    "fbasis": "开放图估算",
+    "gfa": 2400,
+    "gfabasis": "公开资料总建面（约 2,400 ㎡ GIA）",
+    "notes": "2020 年投用，3 层产学研专用教学设施",
+    "oids": [
+      "W1023456111"
+    ],
+    "shape": "W1023456111 v · ",
+    "cx": -1.558235,
+    "cy": 52.384863,
+    "anchor": [
+      242.7,
+      -318.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/1023456111"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/1023456111"
+    ]
+  },
+  {
+    "id": "W27",
+    "school": "华威大学",
+    "name": "Phytobiology Facility",
+    "name_cn": "植物生物学温室中心",
+    "short": "Phytobiology Facility",
+    "area": "中心校区·WMG",
+    "type": "主楼",
+    "uses": "生命科学学院温控玻璃温室、作物生理与农业生态研究配套实验站",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "G6/7",
+    "floors": 1,
+    "high": 3.9,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 840,
+    "fbasis": "开放图估算",
+    "gfa": 850,
+    "gfabasis": "估算建面（单层可控温室及实验用房）",
+    "notes": "位于 WMG 东缘与托西尔林地交界处",
+    "oids": [
+      "W206444012"
+    ],
+    "shape": "W206444012 v · ",
+    "cx": -1.558141,
+    "cy": 52.383321,
+    "anchor": [
+      249.1,
+      -147.0
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/206444012"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/206444012"
+    ]
+  },
+  {
+    "id": "W28",
+    "school": "华威大学",
+    "name": "The Junction",
+    "name_cn": "交汇楼（教学与考试综合楼）",
+    "short": "The Junction",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "中心校区东侧多功能教学支持大楼，设全校集中考场、大型工作坊、会议及跨学科空间",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "G6",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 3780,
+    "fbasis": "开放图估算",
+    "gfa": 9650,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "大型 3 层长条形教学与活动综合体，基底约 3,780 ㎡",
+    "oids": [
+      "W45778986"
+    ],
+    "shape": "W45778986 v · ",
+    "cx": -1.558343,
+    "cy": 52.381512,
+    "anchor": [
+      235.4,
+      54.3
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/45778986"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/45778986"
+    ]
+  },
+  {
+    "id": "W29",
+    "school": "华威大学",
+    "name": "Senate House",
+    "name_cn": "评议会大楼（校级行政中心）",
+    "short": "Senate House",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "大学校务治理与高层行政核心，设评议会厅、学术注册处、学生福祉与心理咨询支持中心",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "F5/6",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 2090,
+    "fbasis": "开放图估算",
+    "gfa": 5350,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "紧邻华威艺术中心与主图书馆，俯瞰中心广场",
+    "oids": [
+      "W45841794"
+    ],
+    "shape": "W45841794 v · ",
+    "cx": -1.560894,
+    "cy": 52.380544,
+    "anchor": [
+      61.7,
+      162.0
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/45841794"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/45841794"
+    ]
+  },
+  {
+    "id": "W30",
+    "school": "华威大学",
+    "name": "University House & Annexe",
+    "name_cn": "大学行政大厦（含副楼）",
+    "short": "University House & Annexe",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "全校最大集中式行政与职能办公总部，容纳财务、人事、科研与对外合作部门及 Learning Grid 学习中心",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C2",
+    "num": "H4/5-I4/5",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 5870,
+    "fbasis": "开放图估算",
+    "gfa": 14950,
+    "gfabasis": "估算建面（3层总部+副楼折算；内含 1,350 ㎡ Learning Grid）",
+    "notes": "位于中心校区西北门户（Kirby Corner Road），合并主楼（4,877 ㎡）及两处副楼",
+    "oids": [
+      "W38619246",
+      "W55094107",
+      "W55094108"
+    ],
+    "shape": "W38619246 v · ; W55094107 v · ; W55094108 v · ",
+    "cx": -1.564466,
+    "cy": 52.385582,
+    "anchor": [
+      -181.5,
+      -398.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/38619246",
+      "https://www.openstreetmap.org/way/55094107"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/38619246",
+      "https://www.openstreetmap.org/way/55094107",
+      "https://www.openstreetmap.org/way/55094108"
+    ]
+  },
+  {
+    "id": "W31",
+    "school": "华威大学",
+    "name": "Gatehouse & Campus Pump House",
+    "name_cn": "校园安防门房与能源泵站",
+    "short": "Gatehouse & Campus Pump House",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "中心校区西入口交通管理、校园安防值守及区域热网循环泵站",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C3",
+    "num": "G4/H4",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 540,
+    "fbasis": "开放图估算",
+    "gfa": 950,
+    "gfabasis": "估算建面（2–3层配套设施折算）",
+    "notes": "合并 Gatehouse（178 ㎡）与 Pump House（363 ㎡）",
+    "oids": [
+      "W48111603",
+      "W55144377"
+    ],
+    "shape": "W48111603 v · ; W55144377 v · ",
+    "cx": -1.564537,
+    "cy": 52.383813,
+    "anchor": [
+      -186.4,
+      -201.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/48111603",
+      "https://www.openstreetmap.org/way/55144377"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/48111603",
+      "https://www.openstreetmap.org/way/55144377"
+    ]
+  },
+  {
+    "id": "W32",
+    "school": "华威大学",
+    "name": "Warwick Students' Union & SUHQ",
+    "name_cn": "华威学生会大楼与总部",
+    "short": "Warwick Students' Union & SUHQ",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "全校学生会核心综合体，含 Copper Rooms 演艺厅、250+ 学生社团办公空间、酒吧餐厅与校内超市",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "E5/F5",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 4470,
+    "fbasis": "开放图估算",
+    "gfa": 7600,
+    "gfabasis": "估算建面（2层学生会综合体折算）",
+    "notes": "由学生会主楼（3,106 ㎡）与 SUHQ 总部（1,367 ㎡）组成，紧邻中心巴士枢纽",
+    "oids": [
+      "W45842213",
+      "W45842212"
+    ],
+    "shape": "W45842213 v · ; W45842212 v · ",
+    "cx": -1.560405,
+    "cy": 52.379039,
+    "anchor": [
+      95.0,
+      329.5
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/45842213",
+      "https://www.openstreetmap.org/way/45842212"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/45842213",
+      "https://www.openstreetmap.org/way/45842212"
+    ]
+  },
+  {
+    "id": "W33",
+    "school": "华威大学",
+    "name": "Rootes Building (Social & Catering Hub)",
+    "name_cn": "鲁茨公共社交与餐饮主楼",
+    "short": "Rootes Building",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "中心校区核心学生食堂、咖啡厅、社交大厅及大型会议宴会空间",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D5",
+    "num": "E5/6",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 2880,
+    "fbasis": "开放图估算",
+    "gfa": 4900,
+    "gfabasis": "估算建面（2层大型公共餐饮与社交厅折算）",
+    "notes": "紧邻学生会南侧，服务中心教学区与鲁茨宿舍群日常就餐",
+    "oids": [
+      "W92244798"
+    ],
+    "shape": "W92244798 v · ",
+    "cx": -1.561185,
+    "cy": 52.378323,
+    "anchor": [
+      41.9,
+      409.2
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/92244798"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/92244798"
+    ]
+  },
+  {
+    "id": "W34",
+    "school": "华威大学",
+    "name": "The Chaplaincy",
+    "name_cn": "校园多元信仰中心",
+    "short": "The Chaplaincy",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "多宗教信仰礼拜堂、静修室、跨文化社群与师生心灵关怀空间",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "F5",
+    "floors": 1,
+    "high": 3.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 410,
+    "fbasis": "开放图估算",
+    "gfa": 420,
+    "gfabasis": "估算建面（单层挑高礼拜与社群空间）",
+    "notes": "位于中心广场评议会楼与艺术中心之间",
+    "oids": [
+      "W45841824"
+    ],
+    "shape": "W45841824 v · ",
+    "cx": -1.56156,
+    "cy": 52.380553,
+    "anchor": [
+      16.3,
+      161.0
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/45841824"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/45841824"
+    ]
+  },
+  {
+    "id": "W35",
+    "school": "华威大学",
+    "name": "University Health Centre",
+    "name_cn": "校医院全科诊所",
+    "short": "University Health Centre",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "校园 NHS 全科（GP）基层医疗门诊、疫苗接种与师生健康保健站",
+    "cat": "医疗",
+    "sub": "医疗",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "E6/7",
+    "floors": 1,
+    "high": 3.9,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 310,
+    "fbasis": "开放图估算",
+    "gfa": 310,
+    "gfabasis": "估算建面（单层社区医疗诊所）",
+    "notes": "位于 Health Centre Road 东侧，紧邻宿舍群",
+    "oids": [
+      "W45842223"
+    ],
+    "shape": "W45842223 v · ",
+    "cx": -1.557881,
+    "cy": 52.379055,
+    "anchor": [
+      266.9,
+      327.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/45842223"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/45842223"
+    ]
+  },
+  {
+    "id": "W36",
+    "school": "华威大学",
+    "name": "University Nursery & Grad Deck",
+    "name_cn": "大学托儿所与研究生甲板",
+    "short": "University Nursery & Grad Deck",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "面向教职工与学生家庭的校内全日制托儿所及户外活动空间",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "B4",
+    "num": "F4",
+    "floors": 1,
+    "high": 3.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1070,
+    "fbasis": "开放图估算",
+    "gfa": 1070,
+    "gfabasis": "估算建面（单层幼教设施）",
+    "notes": "位于 Scarman Road 西侧湖畔绿带旁",
+    "oids": [
+      "W135664160"
+    ],
+    "shape": "W135664160 v · ",
+    "cx": -1.56787,
+    "cy": 52.381245,
+    "anchor": [
+      -413.3,
+      84.0
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/135664160"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/135664160"
+    ]
+  },
+  {
+    "id": "W37",
+    "school": "华威大学",
+    "name": "Radcliffe House & Conference Centre",
+    "name_cn": "拉德克利夫会议酒店中心",
+    "short": "Radcliffe House & Conference Centre",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "华威会议中心（Warwick Conferences）旗舰培训酒店与大型学术会务综合体，含逾 150 间套房及报告厅",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C4",
+    "num": "F4/5",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 7070,
+    "fbasis": "开放图估算",
+    "gfa": 16500,
+    "gfabasis": "估算建面（合院式3层会议酒店折算）",
+    "notes": "紧邻商学院南侧，兼承高管培训与国际会议接待，基底达 7,070 ㎡",
+    "oids": [
+      "R571586"
+    ],
+    "shape": "R571586 v · ",
+    "cx": -1.565035,
+    "cy": 52.38052,
+    "anchor": [
+      -220.3,
+      164.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/relation/571586"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/571586"
+    ]
+  },
+  {
+    "id": "W38",
+    "school": "华威大学",
+    "name": "Scarman House",
+    "name_cn": "斯卡曼会议与培训中心",
+    "short": "Scarman House",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "高管教育与学术会议专用酒店综合体，设逾 200 间独立卫浴客房、研讨厅及 180 座阶梯讲堂",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "B3",
+    "num": "G3/4",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 5830,
+    "fbasis": "开放图估算",
+    "gfa": 12500,
+    "gfabasis": "估算建面（2–3层酒店与阶梯礼堂折算）",
+    "notes": "由主会议楼（3,638 ㎡）与西侧客房翼（2,193 ㎡）组成，坐落湖畔林园旁",
+    "oids": [
+      "W56066280",
+      "W56673548"
+    ],
+    "shape": "W56066280 v · ; W56673548 v · ",
+    "cx": -1.567622,
+    "cy": 52.38249,
+    "anchor": [
+      -396.4,
+      -54.5
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/56066280",
+      "https://www.openstreetmap.org/way/56673548"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/56066280",
+      "https://www.openstreetmap.org/way/56673548"
+    ]
+  },
+  {
+    "id": "W39",
+    "school": "华威大学",
+    "name": "The Slate",
+    "name_cn": "石板湖畔会展中心",
+    "short": "The Slate",
+    "area": "中心校区",
+    "type": "主楼",
+    "uses": "湖畔现代无柱玻璃幕墙多功能会展中心，承办大型学术峰会、展览与校级庆典",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C4",
+    "num": "F4",
+    "floors": 1,
+    "high": 3.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1470,
+    "fbasis": "开放图估算",
+    "gfa": 1500,
+    "gfabasis": "估算建面（单层无柱挑高玻璃会展大厅）",
+    "notes": "2016 年启用，毗邻拉德克利夫与斯卡曼湖景带",
+    "oids": [
+      "W559087799"
+    ],
+    "shape": "W559087799 v · ",
+    "cx": -1.566546,
+    "cy": 52.381312,
+    "anchor": [
+      -323.2,
+      76.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/559087799"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/559087799"
+    ]
+  },
+  {
+    "id": "W40",
+    "school": "华威大学",
+    "name": "Rootes Residences (Blocks A–P)",
+    "name_cn": "鲁茨本科生公寓群（A–P 栋）",
+    "short": "Rootes Residences",
+    "area": "中心校区·住宿",
+    "type": "主楼",
+    "uses": "中心校区规模最大、位置最核心的本科自炊宿舍群，共享厨房与社交长廊，紧邻学生会",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D5",
+    "num": "D5/E5-6",
+    "floors": 4,
+    "high": 12.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 4920,
+    "fbasis": "开放图估算",
+    "gfa": 16750,
+    "gfabasis": "估算建面（4栋×4层折算；约 927 床位）",
+    "notes": "原白田（Whitefields）旧低层宿舍已于 2026 年拆除复绿，鲁茨构成中心南侧主力本科住区",
+    "oids": [
+      "W55386391",
+      "W55386417",
+      "W243010222",
+      "W243106698"
+    ],
+    "shape": "W55386391 v · ; W55386417 v · ; W243010222 v · ; W243106698 v · ",
+    "cx": -1.56018,
+    "cy": 52.377883,
+    "anchor": [
+      110.3,
+      458.2
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/55386391",
+      "https://www.openstreetmap.org/way/55386417"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/55386391",
+      "https://www.openstreetmap.org/way/55386417",
+      "https://www.openstreetmap.org/way/243010222",
+      "https://www.openstreetmap.org/way/243106698"
+    ]
+  },
+  {
+    "id": "W41",
+    "school": "华威大学",
+    "name": "Bluebell Residences (Blocks 1–4)",
+    "name_cn": "蓝铃花本科生公寓群（1–4 栋）",
+    "short": "Bluebell Residences",
+    "area": "中心校区·住宿",
+    "type": "主楼",
+    "uses": "4 栋 4–5 层蝶形平面高标准独立卫浴本科宿舍群，背靠南侧自然林带与湿地",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D5",
+    "num": "D6/E6-7",
+    "floors": 5,
+    "high": 15.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 3880,
+    "fbasis": "开放图估算",
+    "gfa": 16727,
+    "gfabasis": "公开建筑资料总建面（约 16,727 ㎡ GIA）",
+    "notes": "现代高配学生公寓标杆，每栋基底约 970 ㎡",
+    "oids": [
+      "W210075002",
+      "W210074998",
+      "W210074994",
+      "W210074999"
+    ],
+    "shape": "W210075002 v · ; W210074998 v · ; W210074994 v · ; W210074999 v · ",
+    "cx": -1.558821,
+    "cy": 52.3775,
+    "anchor": [
+      202.8,
+      500.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/210075002",
+      "https://www.openstreetmap.org/way/210074998"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/210075002",
+      "https://www.openstreetmap.org/way/210074998",
+      "https://www.openstreetmap.org/way/210074994",
+      "https://www.openstreetmap.org/way/210074999"
+    ]
+  },
+  {
+    "id": "W42",
+    "school": "华威大学",
+    "name": "Benefactors, International House & Nightline",
+    "name_cn": "恩人楼与国际学生社区楼群",
+    "short": "Benefactors, International House & Nightline",
+    "area": "中心校区·住宿",
+    "type": "主楼",
+    "uses": "中心南缘本科生公寓（Benefactors）、国际学生社区中心与学生夜间倾听支持站",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D5",
+    "num": "E5/E6",
+    "floors": 3,
+    "high": 9.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1470,
+    "fbasis": "开放图估算",
+    "gfa": 3750,
+    "gfabasis": "估算建面（3栋综合折算）",
+    "notes": "合并 Benefactors（762）、International House（496）与 Nightline（211 ㎡）",
+    "oids": [
+      "W55386429",
+      "R1312487",
+      "W88716510"
+    ],
+    "shape": "W55386429 v · ; R1312487 v · ; W88716510 v · ",
+    "cx": -1.56094,
+    "cy": 52.377926,
+    "anchor": [
+      58.6,
+      453.3
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/55386429",
+      "https://www.openstreetmap.org/relation/1312487"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/55386429",
+      "https://www.openstreetmap.org/relation/1312487",
+      "https://www.openstreetmap.org/way/88716510"
+    ]
+  },
+  {
+    "id": "W43",
+    "school": "华威大学",
+    "name": "Jack Martin Residences (Blocks 1–4)",
+    "name_cn": "杰克·马丁公寓群（1–4 栋）",
+    "short": "Jack Martin Residences",
+    "area": "中心校区·住宿",
+    "type": "主楼",
+    "uses": "东区庭院式独立卫浴本科公寓群，步行 3 分钟可达奥库勒斯与人文艺术楼",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "F6-7/E7",
+    "floors": 3,
+    "high": 9.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 4230,
+    "fbasis": "开放图估算",
+    "gfa": 10800,
+    "gfabasis": "估算建面（4栋×3层折算）",
+    "notes": "4 栋规整折线庭院楼体，合计基底约 4,230 ㎡",
+    "oids": [
+      "W46038807",
+      "W46038804",
+      "W46038803",
+      "W46038805"
+    ],
+    "shape": "W46038807 v · ; W46038804 v · ; W46038803 v · ; W46038805 v · ",
+    "cx": -1.556971,
+    "cy": 52.379513,
+    "anchor": [
+      328.8,
+      276.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/46038807",
+      "https://www.openstreetmap.org/way/46038804"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/46038807",
+      "https://www.openstreetmap.org/way/46038804",
+      "https://www.openstreetmap.org/way/46038803",
+      "https://www.openstreetmap.org/way/46038805"
+    ]
+  },
+  {
+    "id": "W44",
+    "school": "华威大学",
+    "name": "Arthur Vick Residences (Blocks 1–3)",
+    "name_cn": "亚瑟·维克公寓群（1–3 栋）",
+    "short": "Arthur Vick Residences",
+    "area": "中心校区·住宿",
+    "type": "主楼",
+    "uses": "中心校区东侧宽敞型独立卫浴本科生公寓群，毗邻托西尔林地自然保护区",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "E4",
+    "num": "F7",
+    "floors": 3,
+    "high": 9.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 4730,
+    "fbasis": "开放图估算",
+    "gfa": 12050,
+    "gfabasis": "估算建面（3栋×3层折算）",
+    "notes": "3 栋大型组团楼宇，合计基底约 4,730 ㎡",
+    "oids": [
+      "W46038982",
+      "W46038985",
+      "W46038981"
+    ],
+    "shape": "W46038982 v · ; W46038985 v · ; W46038981 v · ",
+    "cx": -1.555421,
+    "cy": 52.380534,
+    "anchor": [
+      434.3,
+      163.1
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/46038982",
+      "https://www.openstreetmap.org/way/46038985"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/46038982",
+      "https://www.openstreetmap.org/way/46038985",
+      "https://www.openstreetmap.org/way/46038981"
+    ]
+  },
+  {
+    "id": "W45",
+    "school": "华威大学",
+    "name": "Tocil Residences (Flats 1–60)",
+    "name_cn": "托西尔学生公寓群（1–60 号）",
+    "short": "Tocil Residences",
+    "area": "中心校区·住宿",
+    "type": "主楼",
+    "uses": "10 栋围绕林地花园布置的低密自炊式本科公寓群，距交汇楼与图书馆仅数分钟步程",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D4",
+    "num": "F7/G7",
+    "floors": 3,
+    "high": 9.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 4990,
+    "fbasis": "开放图估算",
+    "gfa": 12700,
+    "gfabasis": "估算建面（10栋×3层折算）",
+    "notes": "合计基底约 4,990 ㎡，兼具中心可达性与林地静谧环境",
+    "oids": [
+      "W45801665",
+      "W45801761",
+      "W45801767",
+      "W45801769",
+      "W45801763",
+      "W45801764",
+      "W90032960",
+      "W45801765",
+      "W59468104",
+      "W45801762"
+    ],
+    "shape": "W45801665 v · ; W45801761 v · ; W45801767 v · ; W45801769 v · ; W45801763 v · ; W45801764 v · ; W90032960 v · ; W45801765 v · ; W59468104 v · ; W45801762 v · ",
+    "cx": -1.556794,
+    "cy": 52.381386,
+    "anchor": [
+      340.9,
+      68.4
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/45801665",
+      "https://www.openstreetmap.org/way/45801761"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/45801665",
+      "https://www.openstreetmap.org/way/45801761",
+      "https://www.openstreetmap.org/way/45801767",
+      "https://www.openstreetmap.org/way/45801769",
+      "https://www.openstreetmap.org/way/45801763",
+      "https://www.openstreetmap.org/way/45801764",
+      "https://www.openstreetmap.org/way/90032960",
+      "https://www.openstreetmap.org/way/45801765",
+      "https://www.openstreetmap.org/way/59468104",
+      "https://www.openstreetmap.org/way/45801762"
+    ]
+  },
+  {
+    "id": "W46",
+    "school": "华威大学",
+    "name": "Claycroft Residences (Blocks 1–3)",
+    "name_cn": "克莱克罗夫特公寓群（1–3 栋）",
+    "short": "Claycroft Residences",
+    "area": "中心校区·住宿",
+    "type": "主楼",
+    "uses": "中心校区东北缘三座大型庭院式本科公寓（每两人合用卫浴），毗邻 WMG 与加农公园商圈",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "E3",
+    "num": "G7/H7",
+    "floors": 3,
+    "high": 9.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 7000,
+    "fbasis": "开放图估算",
+    "gfa": 17850,
+    "gfabasis": "估算建面（3座围合院落×3层折算）",
+    "notes": "3 座大型 C/U 形围合楼体，合计基底达 7,000 ㎡",
+    "oids": [
+      "W50102918",
+      "W50102917",
+      "W50102916"
+    ],
+    "shape": "W50102918 v · ; W50102917 v · ; W50102916 v · ",
+    "cx": -1.556021,
+    "cy": 52.383215,
+    "anchor": [
+      393.5,
+      -135.2
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50102918",
+      "https://www.openstreetmap.org/way/50102917"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50102918",
+      "https://www.openstreetmap.org/way/50102917",
+      "https://www.openstreetmap.org/way/50102916"
+    ]
+  },
+  {
+    "id": "W47",
+    "school": "华威大学",
+    "name": "Heronbank Residences",
+    "name_cn": "苍鹭岸湖畔公寓群",
+    "short": "Heronbank Residences",
+    "area": "湖畔宿舍区",
+    "type": "主楼",
+    "uses": "环抱校园生态湖泊的高品质本科/研究生独立卫浴公寓村，景观水系与步道环绕",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "B4",
+    "num": "E3/F3-4",
+    "floors": 3,
+    "high": 9.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 10730,
+    "fbasis": "开放图估算",
+    "gfa": 29500,
+    "gfabasis": "估算建面（3–4层大型临湖组团；官方约 701 套间）",
+    "notes": "由东侧主弧形楼（6,007 ㎡）及西侧两翼（2,433 + 2,293 ㎡）组成，合计基底 10,730 ㎡",
+    "oids": [
+      "W50037905",
+      "W50041342",
+      "W50041345"
+    ],
+    "shape": "W50037905 v · ; W50041342 v · ; W50041345 v · ",
+    "cx": -1.570305,
+    "cy": 52.379386,
+    "anchor": [
+      -579.1,
+      290.8
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50037905",
+      "https://www.openstreetmap.org/way/50041342"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50037905",
+      "https://www.openstreetmap.org/way/50041342",
+      "https://www.openstreetmap.org/way/50041345"
+    ]
+  },
+  {
+    "id": "W48",
+    "school": "华威大学",
+    "name": "Lakeside Residences & Apartments",
+    "name_cn": "湖畔公寓楼群",
+    "short": "Lakeside Residences & Apartments",
+    "area": "湖畔宿舍区",
+    "type": "主楼",
+    "uses": "湖畔村北翼本科与研究生套间公寓群（含 Lakeside 1–4 栋及 Lakeside Apartments），享独立水景绿化带",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "B4",
+    "num": "F2-3/G3",
+    "floors": 3,
+    "high": 9.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 9130,
+    "fbasis": "开放图估算",
+    "gfa": 21500,
+    "gfabasis": "估算建面（2–3层环湖公寓组团折算）",
+    "notes": "3 处大型围合建筑，合计基底 9,140 ㎡",
+    "oids": [
+      "W50041343",
+      "W50041885",
+      "W50041884"
+    ],
+    "shape": "W50041343 v · ; W50041885 v · ; W50041884 v · ",
+    "cx": -1.570184,
+    "cy": 52.380907,
+    "anchor": [
+      -570.9,
+      121.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50041343",
+      "https://www.openstreetmap.org/way/50041885"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50041343",
+      "https://www.openstreetmap.org/way/50041885",
+      "https://www.openstreetmap.org/way/50041884"
+    ]
+  },
+  {
+    "id": "W49",
+    "school": "华威大学",
+    "name": "Sherbourne Residences (Blocks 1–9)",
+    "name_cn": "舍伯恩学生公寓群（1–9 栋）",
+    "short": "Sherbourne Residences",
+    "area": "湖畔宿舍区",
+    "type": "主楼",
+    "uses": "华威规模最大的现代化独立卫浴本科生公寓组团，9 栋红砖 4 层楼宇掩映于西侧树林中",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "A4",
+    "num": "F2/G2",
+    "floors": 4,
+    "high": 12.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 6740,
+    "fbasis": "开放图估算",
+    "gfa": 22900,
+    "gfabasis": "估算建面（9栋×4层折算）",
+    "notes": "分两期建成（1–6 栋与 7–9 栋），合计基底 6,740 ㎡",
+    "oids": [
+      "W186300613",
+      "W210075005",
+      "W210075012",
+      "W210075010",
+      "W210075008",
+      "W186300612",
+      "W679434148",
+      "W679434146",
+      "W679434143"
+    ],
+    "shape": "W186300613 v · ; W210075005 v · ; W210075012 v · ; W210075010 v · ; W210075008 v · ; W186300612 v · ; W679434148 v · ; W679434146 v · ; W679434143 v · ",
+    "cx": -1.572746,
+    "cy": 52.381383,
+    "anchor": [
+      -745.4,
+      68.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/186300613",
+      "https://www.openstreetmap.org/way/210075005"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/186300613",
+      "https://www.openstreetmap.org/way/210075005",
+      "https://www.openstreetmap.org/way/210075012",
+      "https://www.openstreetmap.org/way/210075010",
+      "https://www.openstreetmap.org/way/210075008",
+      "https://www.openstreetmap.org/way/186300612",
+      "https://www.openstreetmap.org/way/679434148",
+      "https://www.openstreetmap.org/way/679434146",
+      "https://www.openstreetmap.org/way/679434143"
+    ]
+  },
+  {
+    "id": "W50",
+    "school": "华威大学",
+    "name": "Sports and Wellness Hub",
+    "name_cn": "体育与健康旗舰中心",
+    "short": "Sports and Wellness Hub",
+    "area": "克莱菲尔德区",
+    "type": "主楼",
+    "uses": "2019 年启用的全校旗舰室内体育综合体，含 25 米 12 道游泳馆、12 片球场、高空攀岩馆与 1,550 ㎡ 健身房",
+    "cat": "体育",
+    "sub": "体育",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "B5",
+    "num": "E3",
+    "floors": 2,
+    "high": 9.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 8620,
+    "fbasis": "开放图估算",
+    "gfa": 13650,
+    "gfabasis": "官方/承建商公开总建面（约 13,650 ㎡ GIA）",
+    "notes": "由 Willmott Dixon 承建，占地约 8,620 ㎡，衔接西侧湖畔宿舍与南侧户外球场",
+    "oids": [
+      "W679435143"
+    ],
+    "shape": "W679435143 v · ",
+    "cx": -1.570849,
+    "cy": 52.37736,
+    "anchor": [
+      -616.2,
+      516.3
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/679435143"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/679435143"
+    ]
+  },
+  {
+    "id": "W51",
+    "school": "华威大学",
+    "name": "Cryfield Sports Pavilion",
+    "name_cn": "克莱菲尔德运动看台馆",
+    "short": "Cryfield Sports Pavilion",
+    "area": "克莱菲尔德区",
+    "type": "主楼",
+    "uses": "服务南翼逾 33 公顷天然/人造草足球、橄榄球、板球及曲棍球场群的专业更衣看台与俱乐部会所",
+    "cat": "体育",
+    "sub": "体育",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C5",
+    "num": "D4",
+    "floors": 2,
+    "high": 9.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 970,
+    "fbasis": "开放图估算",
+    "gfa": 1650,
+    "gfabasis": "估算建面（2层体育看台与更衣俱乐部折算）",
+    "notes": "位于 Leighfield Road 南侧户外球场核心节点",
+    "oids": [
+      "W55144357"
+    ],
+    "shape": "W55144357 v · ",
+    "cx": -1.565952,
+    "cy": 52.375693,
+    "anchor": [
+      -282.7,
+      701.8
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/55144357"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/55144357"
+    ]
+  },
+  {
+    "id": "W52",
+    "school": "华威大学",
+    "name": "Cryfield Village (Townhouses, Apts & Hall)",
+    "name_cn": "克莱菲尔德学生新村（联排、公寓与会堂）",
+    "short": "Cryfield Village",
+    "area": "克莱菲尔德区",
+    "type": "主楼",
+    "uses": "近年新建的低能耗花园式现代学生村，融合 648 床联排别墅、独立卫浴公寓、标准宿舍及村落社交会堂",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C5",
+    "num": "E4-5",
+    "floors": 4,
+    "high": 12.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 8680,
+    "fbasis": "开放图估算",
+    "gfa": 26500,
+    "gfabasis": "估算建面（16栋联排/公寓/会堂分层折算；逾 1,000 床位）",
+    "notes": "分期开发的大型居住新村，合计基底约 9,070 ㎡，步行 5 分钟可达中心巴士站",
+    "oids": [
+      "W46039736",
+      "W46039737",
+      "W46039741",
+      "W714791751",
+      "W714791753",
+      "W714791754",
+      "W714791755",
+      "W824871509",
+      "W46039731",
+      "W46039730",
+      "W715448968",
+      "W715448969",
+      "W715448971",
+      "W715448970",
+      "W714791752",
+      "W825172359"
+    ],
+    "shape": "W46039736 v · ; W46039737 v · ; W46039741 v · ; W714791751 v · ; W714791753 v · ; W714791754 v · ; W714791755 v · ; W824871509 v · ; W46039731 v · ; W46039730 v · ; W715448968 v · ; W715448969 v · ; W715448971 v · ; W715448970 v · ; W714791752 v · ; W825172359 v · ",
+    "cx": -1.564286,
+    "cy": 52.37735,
+    "anchor": [
+      -169.3,
+      517.4
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/46039736",
+      "https://www.openstreetmap.org/way/46039737"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/46039736",
+      "https://www.openstreetmap.org/way/46039737",
+      "https://www.openstreetmap.org/way/46039741",
+      "https://www.openstreetmap.org/way/714791751",
+      "https://www.openstreetmap.org/way/714791753",
+      "https://www.openstreetmap.org/way/714791754",
+      "https://www.openstreetmap.org/way/714791755",
+      "https://www.openstreetmap.org/way/824871509",
+      "https://www.openstreetmap.org/way/46039731",
+      "https://www.openstreetmap.org/way/46039730",
+      "https://www.openstreetmap.org/way/715448968",
+      "https://www.openstreetmap.org/way/715448969",
+      "https://www.openstreetmap.org/way/715448971",
+      "https://www.openstreetmap.org/way/715448970",
+      "https://www.openstreetmap.org/way/714791752",
+      "https://www.openstreetmap.org/way/825172359"
+    ]
+  },
+  {
+    "id": "W53",
+    "school": "华威大学",
+    "name": "Cryfield Cottages",
+    "name_cn": "克莱菲尔德历史农舍群",
+    "short": "Cryfield Cottages",
+    "area": "克莱菲尔德区",
+    "type": "主楼",
+    "uses": "校园保留的历史红砖乡村农舍组团，现作研究生及访问学者住宅设施",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C4",
+    "num": "E4/F4",
+    "floors": 2,
+    "high": 6.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 720,
+    "fbasis": "开放图估算",
+    "gfa": 1120,
+    "gfabasis": "估算建面（9栋低层历史农舍折算）",
+    "notes": "紧邻风车山丘（Windmill Hill）与克莱菲尔德村北缘",
+    "oids": [
+      "W1154506977",
+      "W1154506983",
+      "W1154506985",
+      "W1154506984",
+      "W1154506982",
+      "W1154506978",
+      "W1154506979",
+      "W1154506981",
+      "W1154506980"
+    ],
+    "shape": "W1154506977 v · ; W1154506983 v · ; W1154506985 v · ; W1154506984 v · ; W1154506982 v · ; W1154506978 v · ; W1154506979 v · ; W1154506981 v · ; W1154506980 v · ",
+    "cx": -1.564757,
+    "cy": 52.379353,
+    "anchor": [
+      -201.3,
+      294.5
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/1154506977",
+      "https://www.openstreetmap.org/way/1154506983"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/1154506977",
+      "https://www.openstreetmap.org/way/1154506983",
+      "https://www.openstreetmap.org/way/1154506985",
+      "https://www.openstreetmap.org/way/1154506984",
+      "https://www.openstreetmap.org/way/1154506982",
+      "https://www.openstreetmap.org/way/1154506978",
+      "https://www.openstreetmap.org/way/1154506979",
+      "https://www.openstreetmap.org/way/1154506981",
+      "https://www.openstreetmap.org/way/1154506980"
+    ]
+  },
+  {
+    "id": "W54",
+    "school": "华威大学",
+    "name": "Cryfield Energy Centre",
+    "name_cn": "克莱菲尔德区域能源中心",
+    "short": "Cryfield Energy Centre",
+    "area": "克莱菲尔德区",
+    "type": "主楼",
+    "uses": "全校集中低碳热电联产（CHP）供热供电与可持续能源管网核心中枢",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "B5",
+    "num": "E3",
+    "floors": 1,
+    "high": 3.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1390,
+    "fbasis": "开放图估算",
+    "gfa": 1800,
+    "gfabasis": "估算建面（高大工业机房折算）",
+    "notes": "位于体育与健康中心西侧",
+    "oids": [
+      "W679435144"
+    ],
+    "shape": "W679435144 v · ",
+    "cx": -1.572173,
+    "cy": 52.377605,
+    "anchor": [
+      -706.3,
+      489.1
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/679435144"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/679435144"
+    ]
+  },
+  {
+    "id": "W55",
+    "school": "华威大学",
+    "name": "The Marsh Observatory",
+    "name_cn": "马什天文观测台",
+    "short": "The Marsh Observatory",
+    "area": "克莱菲尔德区",
+    "type": "主楼",
+    "uses": "物理系天体物理观测穹顶与天文学本科实践观测站（2021 年投用）",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "B5",
+    "num": "D4",
+    "floors": 1,
+    "high": 3.9,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 100,
+    "fbasis": "开放图估算",
+    "gfa": 110,
+    "gfabasis": "估算建面（单层穹顶天文台）",
+    "notes": "坐落于南侧低光污染开阔绿地边缘",
+    "oids": [
+      "W1287378741"
+    ],
+    "shape": "W1287378741 v · ",
+    "cx": -1.567212,
+    "cy": 52.376801,
+    "anchor": [
+      -368.5,
+      578.5
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/1287378741"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/1287378741"
+    ]
+  },
+  {
+    "id": "W56",
+    "school": "华威大学",
+    "name": "Warwick Medical School & Life Sciences Main Complex",
+    "name_cn": "华威医学院与生命科学主楼群",
+    "short": "Warwick Medical School & Life Sciences Main Complex",
+    "area": "吉比特山校区",
+    "type": "主楼",
+    "uses": "华威医学院（WMS）临床前教学总部（Medical Teaching Centre）与生命科学学院核心实验教学综合体",
+    "cat": "医疗",
+    "sub": "医学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "E6",
+    "num": "C8/9",
+    "floors": 2,
+    "high": 7.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 11000,
+    "fbasis": "开放图估算",
+    "gfa": 22500,
+    "gfabasis": "估算建面（2–3层大型合院综合体折算）",
+    "notes": "吉比特山校区主体合院建筑群，扣减中庭后净基底达 11,000 ㎡，距中心广场约 950 米",
+    "oids": [
+      "R611075"
+    ],
+    "shape": "R611075 v · ",
+    "cx": -1.551443,
+    "cy": 52.374879,
+    "anchor": [
+      705.2,
+      792.4
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/relation/611075"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/611075"
+    ]
+  },
+  {
+    "id": "W57",
+    "school": "华威大学",
+    "name": "Life Sciences Teaching & Biomedical Research Labs",
+    "name_cn": "生命科学教学与生物医学实验楼",
+    "short": "Life Sciences Teaching & Biomedical Research Labs",
+    "area": "吉比特山校区",
+    "type": "主楼",
+    "uses": "生命科学学院分子生物学、微生物学与生物医学核心教学及科研实验室群",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "E5",
+    "num": "C8/D8",
+    "floors": 2,
+    "high": 7.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 3030,
+    "fbasis": "开放图估算",
+    "gfa": 5150,
+    "gfabasis": "估算建面（2层专业实验楼折算）",
+    "notes": "位于吉比特山北侧，合并两处相连实验室楼体（合计基底 3,030 ㎡）",
+    "oids": [
+      "W56447519",
+      "W175936680"
+    ],
+    "shape": "W56447519 v · ; W175936680 v · ",
+    "cx": -1.551461,
+    "cy": 52.375657,
+    "anchor": [
+      704.0,
+      705.8
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/56447519",
+      "https://www.openstreetmap.org/way/175936680"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/56447519",
+      "https://www.openstreetmap.org/way/175936680"
+    ]
+  },
+  {
+    "id": "W58",
+    "school": "华威大学",
+    "name": "Interdisciplinary Biomedical Research Building (IBRB)",
+    "name_cn": "跨学科生物医学研究大楼",
+    "short": "Interdisciplinary Biomedical Research Building",
+    "area": "吉比特山校区",
+    "type": "主楼",
+    "uses": "2021 年启用的旗舰生物医学转化研究大楼，集神经科学、感染免疫与分子医学实验室及 400 座讲堂于一体",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "E6",
+    "num": "D8",
+    "floors": 4,
+    "high": 15.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1680,
+    "fbasis": "开放图估算",
+    "gfa": 7000,
+    "gfabasis": "官方/设计院公开总建面（Stantec 公开 7,000 ㎡）",
+    "notes": "吉比特山片区最新现代 4 层科研地标，基底 1,680 ㎡",
+    "oids": [
+      "W897894243"
+    ],
+    "shape": "W897894243 v · ",
+    "cx": -1.552903,
+    "cy": 52.375416,
+    "anchor": [
+      605.8,
+      732.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/897894243"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/897894243"
+    ]
+  },
+  {
+    "id": "W59",
+    "school": "华威大学",
+    "name": "Warwick Clinical Trials Unit (WCTU)",
+    "name_cn": "华威临床试验中心",
+    "short": "Warwick Clinical Trials Unit",
+    "area": "吉比特山校区",
+    "type": "主楼",
+    "uses": "国家级多中心临床试验方法学、循证医学统计与肿瘤/急重症临床转化研究中心",
+    "cat": "医疗",
+    "sub": "医学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "E6",
+    "num": "C8",
+    "floors": 2,
+    "high": 7.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 550,
+    "fbasis": "开放图估算",
+    "gfa": 950,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "毗邻医学院南侧及细胞生物学楼",
+    "oids": [
+      "W330410128"
+    ],
+    "shape": "W330410128 v · ",
+    "cx": -1.552283,
+    "cy": 52.374145,
+    "anchor": [
+      648.0,
+      874.1
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/330410128"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/330410128"
+    ]
+  },
+  {
+    "id": "W60",
+    "school": "华威大学",
+    "name": "Mechanochemical Cell Biology Building (CMCB)",
+    "name_cn": "力学化学细胞生物学大楼",
+    "short": "Mechanochemical Cell Biology Building",
+    "area": "吉比特山校区",
+    "type": "主楼",
+    "uses": "医学院细胞分裂动力学、显微成像与生物物理交叉学科专题实验室",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "E6",
+    "num": "C8",
+    "floors": 2,
+    "high": 7.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 580,
+    "fbasis": "开放图估算",
+    "gfa": 1000,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "位于吉比特山校区最南端，与临床试验中心相邻",
+    "oids": [
+      "W330410129"
+    ],
+    "shape": "W330410129 v · ",
+    "cx": -1.552104,
+    "cy": 52.373825,
+    "anchor": [
+      660.2,
+      909.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/330410129"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/330410129"
+    ]
+  },
+  {
+    "id": "W61",
+    "school": "华威大学",
+    "name": "Plant Growth Facility (Gibbet Hill)",
+    "name_cn": "吉比特山植物培养温室",
+    "short": "Plant Growth Facility",
+    "area": "吉比特山校区",
+    "type": "主楼",
+    "uses": "生命科学学院作物遗传、植物病理与生态实验高精度气候温室",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "F5",
+    "num": "D8",
+    "floors": 1,
+    "high": 3.9,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 370,
+    "fbasis": "开放图估算",
+    "gfa": 370,
+    "gfabasis": "估算建面（单层气候可控温室）",
+    "notes": "位于生物医学研究楼北缘",
+    "oids": [
+      "W175936681"
+    ],
+    "shape": "W175936681 v · ",
+    "cx": -1.55088,
+    "cy": 52.375959,
+    "anchor": [
+      743.6,
+      672.2
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/175936681"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/175936681"
+    ]
+  },
+  {
+    "id": "W62",
+    "school": "华威大学",
+    "name": "Gibbet Hill Farmhouse",
+    "name_cn": "吉比特山农庄办公楼",
+    "short": "Gibbet Hill Farmhouse",
+    "area": "吉比特山校区",
+    "type": "主楼",
+    "uses": "吉比特山片区保留历史建筑，现作医学院及校区行政办公支持用房",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "E6",
+    "num": "C8",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 630,
+    "fbasis": "开放图估算",
+    "gfa": 1050,
+    "gfabasis": "估算建面（历史农庄2层折算）",
+    "notes": "毗邻 IBRB 与吉比特山停车楼",
+    "oids": [
+      "W56447503"
+    ],
+    "shape": "W56447503 v · ",
+    "cx": -1.553368,
+    "cy": 52.374364,
+    "anchor": [
+      574.2,
+      849.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/56447503"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/56447503"
+    ]
+  },
+  {
+    "id": "W63",
+    "school": "华威大学",
+    "name": "Maths Houses (1–6)",
+    "name_cn": "吉比特山数学学者公寓（1–6 栋）",
+    "short": "Maths Houses",
+    "area": "吉比特山校区",
+    "type": "主楼",
+    "uses": "吉比特山校区东缘 6 栋小型研究生与访问学者住宿楼群",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "F5",
+    "num": "D9",
+    "floors": 2,
+    "high": 6.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 450,
+    "fbasis": "开放图估算",
+    "gfa": 760,
+    "gfabasis": "估算建面（6栋×2层联排学者住宅折算）",
+    "notes": "总基底约 450 ㎡，紧邻吉比特山主楼群",
+    "oids": [
+      "W176072207",
+      "W176072208",
+      "W176072209",
+      "W176072210",
+      "W176072211",
+      "W176072213"
+    ],
+    "shape": "W176072207 v · ; W176072208 v · ; W176072209 v · ; W176072210 v · ; W176072211 v · ; W176072213 v · ",
+    "cx": -1.550282,
+    "cy": 52.375533,
+    "anchor": [
+      784.3,
+      719.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/176072207",
+      "https://www.openstreetmap.org/way/176072208"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/176072207",
+      "https://www.openstreetmap.org/way/176072208",
+      "https://www.openstreetmap.org/way/176072209",
+      "https://www.openstreetmap.org/way/176072210",
+      "https://www.openstreetmap.org/way/176072211",
+      "https://www.openstreetmap.org/way/176072213"
+    ]
+  },
+  {
+    "id": "W64",
+    "school": "华威大学",
+    "name": "Millburn House",
+    "name_cn": "米尔本科研大楼",
+    "short": "Millburn House",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "英国国家高场固体核磁共振（NMR）中心、高端质谱分析与物理化学大型仪器科研基地",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C2",
+    "num": "I5",
+    "floors": 2,
+    "high": 7.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 4410,
+    "fbasis": "开放图估算",
+    "gfa": 7500,
+    "gfabasis": "估算建面（2层大跨度精密仪器实验楼折算）",
+    "notes": "坐落中心校区与韦斯特伍德过渡带，基底达 4,410 ㎡",
+    "oids": [
+      "W55386412"
+    ],
+    "shape": "W55386412 v · ",
+    "cx": -1.561862,
+    "cy": 52.386863,
+    "anchor": [
+      -4.2,
+      -541.1
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/55386412"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/55386412"
+    ]
+  },
+  {
+    "id": "W65",
+    "school": "华威大学",
+    "name": "Warwick Tennis Centre",
+    "name_cn": "华威网球中心",
+    "short": "Warwick Tennis Centre",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "全天候室内 4 片标准丙烯酸网球馆（外接 6 片室外网球场），承担大学赛事与教学培训",
+    "cat": "体育",
+    "sub": "体育",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C2",
+    "num": "J4",
+    "floors": 1,
+    "high": 4.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 3410,
+    "fbasis": "开放图估算",
+    "gfa": 3450,
+    "gfabasis": "估算建面（单层大跨度 4 片室内网球馆）",
+    "notes": "紧邻韦斯特伍德 400 米标准田径场与足球场北侧",
+    "oids": [
+      "W50099742"
+    ],
+    "shape": "W50099742 v · ",
+    "cx": -1.564906,
+    "cy": 52.388319,
+    "anchor": [
+      -211.5,
+      -703.1
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099742"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099742"
+    ]
+  },
+  {
+    "id": "W66",
+    "school": "华威大学",
+    "name": "Westwood Games Hall",
+    "name_cn": "韦斯特伍德室内运动馆",
+    "short": "Westwood Games Hall",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "羽毛球、篮球及体能训练室内运动馆，配套韦斯特伍德田径场与室外人工草球场群",
+    "cat": "体育",
+    "sub": "体育",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C2",
+    "num": "I4/5",
+    "floors": 1,
+    "high": 4.6,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1070,
+    "fbasis": "开放图估算",
+    "gfa": 1070,
+    "gfabasis": "估算建面（单层大跨度综合球馆）",
+    "notes": "紧邻标准田径跑道东侧",
+    "oids": [
+      "W38619248"
+    ],
+    "shape": "W38619248 v · ",
+    "cx": -1.564741,
+    "cy": 52.387072,
+    "anchor": [
+      -200.3,
+      -564.4
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/38619248"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/38619248"
+    ]
+  },
+  {
+    "id": "W67",
+    "school": "华威大学",
+    "name": "Engineering Management Building (EMB)",
+    "name_cn": "工程管理大楼",
+    "short": "Engineering Management Building",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "WMG 工程管理研究生教学、企业培训与院系行政办公楼",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C2",
+    "num": "I5",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1120,
+    "fbasis": "开放图估算",
+    "gfa": 1900,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "韦斯特伍德校园南入口核心教学楼",
+    "oids": [
+      "W50099745"
+    ],
+    "shape": "W50099745 v · ",
+    "cx": -1.562676,
+    "cy": 52.387905,
+    "anchor": [
+      -59.6,
+      -657.1
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099745"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099745"
+    ]
+  },
+  {
+    "id": "W68",
+    "school": "华威大学",
+    "name": "Westwood Teaching & Lecture Theatre",
+    "name_cn": "韦斯特伍德教学与讲堂楼",
+    "short": "Westwood Teaching & Lecture Theatre",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "韦斯特伍德校区公共阶梯讲堂、教师教育（PGCE）及应用语言学教学楼",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D1",
+    "num": "J6/K6",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1140,
+    "fbasis": "开放图估算",
+    "gfa": 1950,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "位于韦斯特伍德东北部教学组团",
+    "oids": [
+      "W50099805"
+    ],
+    "shape": "W50099805 v · ",
+    "cx": -1.559445,
+    "cy": 52.389897,
+    "anchor": [
+      160.4,
+      -878.7
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099805"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099805"
+    ]
+  },
+  {
+    "id": "W69",
+    "school": "华威大学",
+    "name": "Centre for Education Studies & Institute House",
+    "name_cn": "教育研究中心与学院楼",
+    "short": "Centre for Education Studies & Institute House",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "教育研究中心（CES）、教师培训（CTE）及教育政策研究教学办公楼群",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D1",
+    "num": "J6",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1690,
+    "fbasis": "开放图估算",
+    "gfa": 2850,
+    "gfabasis": "估算建面（两栋2层教学楼折算）",
+    "notes": "合并东侧主楼（1,011 ㎡）与南翼（677 ㎡）",
+    "oids": [
+      "W50099791",
+      "W50099799"
+    ],
+    "shape": "W50099791 v · ; W50099799 v · ",
+    "cx": -1.55857,
+    "cy": 52.389428,
+    "anchor": [
+      219.9,
+      -826.5
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099791",
+      "https://www.openstreetmap.org/way/50099799"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099791",
+      "https://www.openstreetmap.org/way/50099799"
+    ]
+  },
+  {
+    "id": "W70",
+    "school": "华威大学",
+    "name": "Avon Building",
+    "name_cn": "埃文教学楼",
+    "short": "Avon Building",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "韦斯特伍德校区学科教室、教育与跨学科项目教学及办公楼",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D1",
+    "num": "J6",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1370,
+    "fbasis": "开放图估算",
+    "gfa": 2350,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "紧邻韦斯特伍德餐饮社交中心东侧",
+    "oids": [
+      "W50099733"
+    ],
+    "shape": "W50099733 v · ",
+    "cx": -1.55999,
+    "cy": 52.389231,
+    "anchor": [
+      123.2,
+      -804.6
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099733"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099733"
+    ]
+  },
+  {
+    "id": "W71",
+    "school": "华威大学",
+    "name": "Centre for Lifelong Learning (CLL)",
+    "name_cn": "终身学习中心",
+    "short": "Centre for Lifelong Learning",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "继续教育、成人本科学位、职业咨询师培养与社区终身学习学院",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D1",
+    "num": "K5",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 740,
+    "fbasis": "开放图估算",
+    "gfa": 1250,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "位于韦斯特伍德校区北侧",
+    "oids": [
+      "W50099783"
+    ],
+    "shape": "W50099783 v · ",
+    "cx": -1.561388,
+    "cy": 52.389953,
+    "anchor": [
+      28.1,
+      -885.0
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099783"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099783"
+    ]
+  },
+  {
+    "id": "W72",
+    "school": "华威大学",
+    "name": "Westwood Music Centre",
+    "name_cn": "韦斯特伍德音乐排练中心",
+    "short": "Westwood Music Centre",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "校学生交响乐团、合唱团排练大厅及专业器乐练习房",
+    "cat": "文博",
+    "sub": "文化",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D1",
+    "num": "J6",
+    "floors": 2,
+    "high": 9.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 580,
+    "fbasis": "开放图估算",
+    "gfa": 850,
+    "gfabasis": "估算建面（隔声排练厅折算）",
+    "notes": "位于韦斯特伍德教学区核心位置",
+    "oids": [
+      "W50099793"
+    ],
+    "shape": "W50099793 v · ",
+    "cx": -1.559148,
+    "cy": 52.389535,
+    "anchor": [
+      180.6,
+      -838.5
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099793"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099793"
+    ]
+  },
+  {
+    "id": "W73",
+    "school": "华威大学",
+    "name": "IT Services, WarwickPrint & Postroom",
+    "name_cn": "信息中心、校印刷厂与收发后勤群",
+    "short": "IT Services, WarwickPrint & Postroom",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "大学信息服务部（IDG）、校园出版印刷厂、统一邮件物流收发与洗衣后勤中心",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D1",
+    "num": "K6",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 2440,
+    "fbasis": "开放图估算",
+    "gfa": 4150,
+    "gfabasis": "估算建面（4栋校级支撑楼宇折算）",
+    "notes": "合计基底 2,440 ㎡，集中承载全校后台技术与物流运维",
+    "oids": [
+      "W50099781",
+      "W50099731",
+      "W50099785",
+      "W50099787"
+    ],
+    "shape": "W50099781 v · ; W50099731 v · ; W50099785 v · ; W50099787 v · ",
+    "cx": -1.560819,
+    "cy": 52.390117,
+    "anchor": [
+      66.8,
+      -903.2
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099781",
+      "https://www.openstreetmap.org/way/50099731"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099781",
+      "https://www.openstreetmap.org/way/50099731",
+      "https://www.openstreetmap.org/way/50099785",
+      "https://www.openstreetmap.org/way/50099787"
+    ]
+  },
+  {
+    "id": "W74",
+    "school": "华威大学",
+    "name": "Westwood House & Dining / Social Hub",
+    "name_cn": "韦斯特伍德公馆与餐饮社交中心",
+    "short": "Westwood House & Dining / Social Hub",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "韦斯特伍德校区食堂（Café Westwood）、社交公馆及住校生活动服务枢纽",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D1",
+    "num": "J5-K5/6",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1750,
+    "fbasis": "开放图估算",
+    "gfa": 2950,
+    "gfabasis": "估算建面（两栋2层社交餐饮楼折算）",
+    "notes": "合并 Westwood House（637 ㎡）与 Dining & Social（1,108 ㎡）",
+    "oids": [
+      "W50099743",
+      "W50099769"
+    ],
+    "shape": "W50099743 v · ; W50099769 v · ",
+    "cx": -1.561499,
+    "cy": 52.388883,
+    "anchor": [
+      20.5,
+      -765.9
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099743",
+      "https://www.openstreetmap.org/way/50099769"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099743",
+      "https://www.openstreetmap.org/way/50099769"
+    ]
+  },
+  {
+    "id": "W75",
+    "school": "华威大学",
+    "name": "Arden Conference & Residential Centre",
+    "name_cn": "阿登会议与住宿中心",
+    "short": "Arden Conference & Residential Centre",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "韦斯特伍德南缘培训会议及住宿综合楼，服务高管研修与校园接待",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C2",
+    "num": "J5/I5",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1740,
+    "fbasis": "开放图估算",
+    "gfa": 2950,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "毗邻网球中心与工程管理大楼",
+    "oids": [
+      "W50099747"
+    ],
+    "shape": "W50099747 v · ",
+    "cx": -1.563868,
+    "cy": 52.387908,
+    "anchor": [
+      -140.8,
+      -657.4
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099747"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099747"
+    ]
+  },
+  {
+    "id": "W76",
+    "school": "华威大学",
+    "name": "Westwood Residences (9 Blocks)",
+    "name_cn": "韦斯特伍德学生公寓群（9 栋）",
+    "short": "Westwood Residences",
+    "area": "韦斯特伍德校区",
+    "type": "主楼",
+    "uses": "北部韦斯特伍德 9 栋低密园林本科/研究生宿舍群（Feldon/Dunmore/Compton/Bericote/Emscote/Loxley/Knightcote/Gosford/Hampton）",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "C1",
+    "num": "J5/K5",
+    "floors": 3,
+    "high": 9.0,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 6890,
+    "fbasis": "开放图估算",
+    "gfa": 17600,
+    "gfabasis": "估算建面（9栋×3层折算）",
+    "notes": "沿田径场东侧林带排布，合计基底 6,900 ㎡",
+    "oids": [
+      "W50099739",
+      "W50099752",
+      "W50099758",
+      "W50099760",
+      "W50099754",
+      "W50099763",
+      "W50099767",
+      "W50099735",
+      "W50099762"
+    ],
+    "shape": "W50099739 v · ; W50099752 v · ; W50099758 v · ; W50099760 v · ; W50099754 v · ; W50099763 v · ; W50099767 v · ; W50099735 v · ; W50099762 v · ",
+    "cx": -1.562553,
+    "cy": 52.389209,
+    "anchor": [
+      -51.3,
+      -802.2
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/50099739",
+      "https://www.openstreetmap.org/way/50099752"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/50099739",
+      "https://www.openstreetmap.org/way/50099752",
+      "https://www.openstreetmap.org/way/50099758",
+      "https://www.openstreetmap.org/way/50099760",
+      "https://www.openstreetmap.org/way/50099754",
+      "https://www.openstreetmap.org/way/50099763",
+      "https://www.openstreetmap.org/way/50099767",
+      "https://www.openstreetmap.org/way/50099735",
+      "https://www.openstreetmap.org/way/50099762"
+    ]
+  },
+  {
+    "id": "W77",
+    "school": "华威大学",
+    "name": "Argent Court",
+    "name_cn": "阿金特校属行政楼",
+    "short": "Argent Court",
+    "area": "科技园·校属",
+    "type": "主楼",
+    "uses": "位于华威科技园东缘的校属行政办公楼，容纳专业支持服务与财务运营部门",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D2",
+    "num": "J7/I7",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 2090,
+    "fbasis": "开放图估算",
+    "gfa": 3550,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "虽毗邻科技园，但由校方直接运营并列于官方校园总图",
+    "oids": [
+      "W55386389"
+    ],
+    "shape": "W55386389 v · ",
+    "cx": -1.557383,
+    "cy": 52.387809,
+    "anchor": [
+      300.8,
+      -646.4
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/55386389"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/55386389"
+    ]
+  },
+  {
+    "id": "W78",
+    "school": "华威大学",
+    "name": "Riley Court",
+    "name_cn": "莱利产学研楼",
+    "short": "Riley Court",
+    "area": "科技园·校属",
+    "type": "主楼",
+    "uses": "紧邻 WMG 北缘的大学产学研创新与孵化办公空间，承接高校衍生企业与研究团队",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "W",
+    "cell": "D3",
+    "num": "H6",
+    "floors": 3,
+    "high": 11.7,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 1900,
+    "fbasis": "开放图估算",
+    "gfa": 4850,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "与 Degree Apprenticeship Centre 隔路相望",
+    "oids": [
+      "W55386394"
+    ],
+    "shape": "W55386394 v · ",
+    "cx": -1.559661,
+    "cy": 52.385103,
+    "anchor": [
+      145.6,
+      -345.3
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/55386394"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/55386394"
+    ]
+  },
+  {
+    "id": "W79",
+    "school": "华威大学",
+    "name": "University of Warwick Science Park Core (Partner)",
+    "name_cn": "华威大学科技园核心孵化集群（合作园区）",
+    "short": "University of Warwick Science Park Core",
+    "area": "科技园（合作园区）",
+    "type": "合作机构",
+    "uses": "华威大学与地方政府合办的高科技孵化园区（Venture Centre / Vanguard / Herald Court / Technology House）",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": true,
+    "site": "W",
+    "cell": "D2",
+    "num": "H6/I6-7",
+    "floors": 2,
+    "high": 7.8,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 9070,
+    "fbasis": "开放图估算",
+    "gfa": 15400,
+    "gfabasis": "估算参考（科技园商业孵化体，不计入校有主体核算）",
+    "notes": "同曼大 Sister/MRI 与爱大合作医院口径：图面以白色斜线标示，独立核算",
+    "oids": [
+      "W55386427",
+      "R555161",
+      "R555163",
+      "W55386384"
+    ],
+    "shape": "W55386427 v · ; R555161 v · ; R555163 v · ; W55386384 v · ",
+    "cx": -1.557826,
+    "cy": 52.386133,
+    "anchor": [
+      270.6,
+      -459.9
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/55386427",
+      "https://www.openstreetmap.org/relation/555161"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/55386427",
+      "https://www.openstreetmap.org/relation/555161",
+      "https://www.openstreetmap.org/relation/555163",
+      "https://www.openstreetmap.org/way/55386384"
+    ]
+  },
+  {
+    "id": "W80",
+    "school": "华威大学",
+    "name": "WMG Academy for Young Engineers (Partner UTC)",
+    "name_cn": "WMG 青年工程师学院（合作大学技术中学）",
+    "short": "WMG Academy for Young Engineers",
+    "area": "韦斯特伍德西（合作校）",
+    "type": "合作机构",
+    "uses": "由 WMG 发起共建的 14–19 岁工程技术中学（UTC），毗邻韦斯特伍德校园西缘",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": true,
+    "site": "W",
+    "cell": "B1",
+    "num": "J3",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性、建筑公开资料与规划图纸校准估算。",
+    "val": 2220,
+    "fbasis": "开放图估算",
+    "gfa": 3800,
+    "gfabasis": "估算参考（合作 UTC 中学，不计入校有主体核算）",
+    "notes": "独立法人合作院校，列于华威官方校园地图（J3 格），图面以白色斜线标示",
+    "oids": [
+      "W881720274"
+    ],
+    "shape": "W881720274 v · ",
+    "cx": -1.571266,
+    "cy": 52.389103,
+    "anchor": [
+      -644.6,
+      -790.4
+    ],
+    "sources": [
+      "https://warwick.ac.uk/about/visiting/maps/mastercampusmap_brandcolours_jun24_webv1.pdf",
+      "https://campus.warwick.ac.uk/",
+      "https://www.openstreetmap.org/way/881720274"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/881720274"
+    ]
+  }
+]
