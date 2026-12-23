@@ -25,7 +25,7 @@
       line-height: 1.6;
     }
     .wrap {
-      max-width: 1080px;
+      max-width: 1120px;
       margin: 0 auto;
       padding: 48px 24px 72px;
     }
@@ -56,11 +56,11 @@
       margin: 0;
       color: var(--muted);
       font-size: 15px;
-      max-width: 720px;
+      max-width: 780px;
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
       gap: 24px;
     }
     .card {
@@ -84,13 +84,14 @@
     }
     .card h2 {
       margin: 0 0 8px;
-      font-size: 21px;
+      font-size: 20px;
       line-height: 1.35;
     }
     .card p {
       margin: 0 0 18px;
       color: var(--muted);
       font-size: 14px;
+      flex-grow: 1;
     }
     .primary-btn {
       display: inline-flex;
@@ -165,10 +166,10 @@
 <body>
   <div class="wrap">
     <header>
-      <span class="eyebrow">Campus Map Comparison</span>
+      <span class="eyebrow">Campus Map Comparison · 4 Projects</span>
       <h1>高校校园平面地图同比例尺对比</h1>
       <p class="subtitle">
-        收录宁波大学 vs 曼彻斯特大学（终版）与曼彻斯特大学 vs 哥伦比亚大学（精修版 / 标准版）两套校园平面矢量对照图、互动地图、PDF 图册、用地与容积率估算报告及制图源码。
+        收录四组高校校园平面矢量同比例尺对照图、交互式 HTML 地图、A2 图册 PDF、建筑清单与容积率估算报告及完整制图源码。
       </p>
     </header>
 
@@ -186,7 +187,6 @@
           <li><a href="./ningbo-vs-manchester/两校校园平面对比_主图.png">高分辨率主图 <span class="badge">PNG</span></a></li>
           <li><a href="./ningbo-vs-manchester/两校校园平面对比_分图与索引.png">分图与建筑索引 <span class="badge">PNG</span></a></li>
           <li><a href="./ningbo-vs-manchester/docs/两校建筑检索与对照.html">两校建筑检索与对照 <span class="badge">HTML</span></a></li>
-          <li><a href="./ningbo-vs-manchester/docs/campus-footprints.html">校园建筑基底投影对照 <span class="badge">HTML</span></a></li>
           <li><a href="https://github.com/zhang-nagato/campus-map-comparison/tree/main/ningbo-vs-manchester">查看全部文档、Excel 与源码 <span class="badge">GitHub</span></a></li>
         </ul>
       </section>
@@ -204,8 +204,41 @@
           <li><a href="./manchester-vs-columbia/曼大与哥大校园平面对比_主图.png">高分辨率主图 <span class="badge">PNG</span></a></li>
           <li><a href="./manchester-vs-columbia/曼大与哥大校园平面对比_分图与索引.png">分图与建筑索引 <span class="badge">PNG</span></a></li>
           <li><a href="./manchester-vs-columbia/standard/两校校园平面互动图.html">标准版平面互动图 <span class="badge">HTML</span></a></li>
-          <li><a href="https://github.com/zhang-nagato/campus-map-comparison/blob/main/manchester-vs-columbia/曼大与哥大校园面积与容积率估算.md">校园面积与容积率估算报告 <span class="badge">MD</span></a></li>
           <li><a href="https://github.com/zhang-nagato/campus-map-comparison/tree/main/manchester-vs-columbia">查看全部文档、Excel 与源码 <span class="badge">GitHub</span></a></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <span class="card-tag">Project 03 · 终版</span>
+        <h2>宁波大学 vs 南京审计大学</h2>
+        <p>
+          同比例尺对照宁波大学（主校区、梅山校区）与南京审计大学（浦口校区、莫愁校区），附主要建筑清单、空间布局对比报告与面积测算表。
+        </p>
+        <a class="primary-btn" href="./ningbo-vs-nau/">打开终版互动地图 →</a>
+        <div class="links-title">配套文档与扩展视图</div>
+        <ul class="links">
+          <li><a href="./ningbo-vs-nau/宁大与南审校园平面地图对比_终版.pdf">终版平面地图对照图册 <span class="badge">PDF</span></a></li>
+          <li><a href="./ningbo-vs-nau/宁大与南审校园平面对比_主图.png">高分辨率主图 <span class="badge">PNG</span></a></li>
+          <li><a href="./ningbo-vs-nau/宁大与南审校园平面对比_分图与索引.png">分图与建筑索引 <span class="badge">PNG</span></a></li>
+          <li><a href="https://github.com/zhang-nagato/campus-map-comparison/blob/main/ningbo-vs-nau/宁大与南审主要建筑清单与空间对比.md">主要建筑清单与空间对比报告 <span class="badge">MD</span></a></li>
+          <li><a href="https://github.com/zhang-nagato/campus-map-comparison/tree/main/ningbo-vs-nau">查看全部文档、Excel 与源码 <span class="badge">GitHub</span></a></li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <span class="card-tag">Project 04 · 终版</span>
+        <h2>曼彻斯特大学 vs 爱丁堡大学</h2>
+        <p>
+          同比例尺对照曼彻斯特大学与英国爱丁堡大学主要校区（Central Area、King's Buildings、BioQuarter 等），附校园建筑清单与空间布局对比报告。
+        </p>
+        <a class="primary-btn" href="./manchester-vs-edinburgh/">打开终版互动地图 →</a>
+        <div class="links-title">配套文档与扩展视图</div>
+        <ul class="links">
+          <li><a href="./manchester-vs-edinburgh/曼大与爱大校园平面地图对比_终版.pdf">终版平面地图对照图册 <span class="badge">PDF</span></a></li>
+          <li><a href="./manchester-vs-edinburgh/曼大与爱大校园平面对比_主图.png">高分辨率主图 <span class="badge">PNG</span></a></li>
+          <li><a href="./manchester-vs-edinburgh/曼大与爱大校园平面对比_分图与索引.png">分图与建筑索引 <span class="badge">PNG</span></a></li>
+          <li><a href="https://github.com/zhang-nagato/campus-map-comparison/blob/main/manchester-vs-edinburgh/曼大与爱大校园建筑清单与空间布局对比报告.md">建筑清单与空间布局对比报告 <span class="badge">MD</span></a></li>
+          <li><a href="https://github.com/zhang-nagato/campus-map-comparison/tree/main/manchester-vs-edinburgh">查看全部文档、Excel 与源码 <span class="badge">GitHub</span></a></li>
         </ul>
       </section>
     </main>

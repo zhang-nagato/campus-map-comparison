@@ -1,0 +1,4008 @@
+[
+  {
+    "id": "E01",
+    "school": "爱丁堡大学",
+    "name": "Main Library",
+    "name_cn": "主图书馆",
+    "short": "Main Library",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "全校核心综合图书馆与职业服务中心，8 层现代主义建筑，藏书及自习枢纽",
+    "cat": "文博",
+    "sub": "图书",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "20",
+    "floors": 8,
+    "high": 33.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 4290,
+    "fbasis": "开放图估算",
+    "gfa": 20000,
+    "gfabasis": "约，校方/规划报道总建面",
+    "notes": "乔治广场 30 号，8 层结构",
+    "oids": [
+      "W4308724"
+    ],
+    "shape": "W4308724 v · ",
+    "cx": -3.188988,
+    "cy": 55.942601,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/4308724"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/4308724"
+    ]
+  },
+  {
+    "id": "E02",
+    "school": "爱丁堡大学",
+    "name": "Informatics Forum",
+    "name_cn": "信息学论坛",
+    "short": "Informatics Forum",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "信息学院核心科研楼，汇集人工智能、计算机科学与跨学科研究团队",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "32",
+    "floors": 5,
+    "high": 19.0,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2020,
+    "fbasis": "开放图估算",
+    "gfa": 11800,
+    "gfabasis": "约，设计团队 Potterrow 组团分摊参考",
+    "notes": "Crichton St 10 号，与 Dugald Stewart 同属 Potterrow 一期",
+    "oids": [
+      "W23046723"
+    ],
+    "shape": "W23046723 v · ",
+    "cx": -3.187276,
+    "cy": 55.944878,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23046723"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23046723"
+    ]
+  },
+  {
+    "id": "E03",
+    "school": "爱丁堡大学",
+    "name": "Bayes Centre",
+    "name_cn": "贝叶斯中心",
+    "short": "Bayes Centre",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "数据科学、人工智能与数学创新中心，产学研转化与初创孵化基地",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "72",
+    "floors": 6,
+    "high": 22.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2080,
+    "fbasis": "开放图估算",
+    "gfa": 9400,
+    "gfabasis": "官方/承建商公开总建面",
+    "notes": "Potterrow 47 号，官方披露约 9,400 ㎡（约 10.1 万 ft²）",
+    "oids": [
+      "W494883143"
+    ],
+    "shape": "W494883143 v · ",
+    "cx": -3.187062,
+    "cy": 55.945204,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/494883143"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/494883143"
+    ]
+  },
+  {
+    "id": "E04",
+    "school": "爱丁堡大学",
+    "name": "Appleton Tower",
+    "name_cn": "阿普尔顿塔楼",
+    "short": "Appleton Tower",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "信息学院及理工基础课核心教学楼，含大型阶梯教室与高层计算机实验室",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "31",
+    "floors": 9,
+    "high": 32.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2360,
+    "fbasis": "开放图估算",
+    "gfa": 11500,
+    "gfabasis": "估算建面（裙房+9层塔楼折算）",
+    "notes": "基座轮廓 2,360 ㎡，上部为 9 层塔楼，2017 年整修新增约 3,700 ㎡ 教学空间",
+    "oids": [
+      "W514395905"
+    ],
+    "shape": "W514395905 v · ",
+    "cx": -3.186637,
+    "cy": 55.944355,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/514395905"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/514395905"
+    ]
+  },
+  {
+    "id": "E05",
+    "school": "爱丁堡大学",
+    "name": "Dugald Stewart Building",
+    "name_cn": "杜格尔德·斯图尔特楼",
+    "short": "Dugald Stewart Building",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "哲学、心理学与语言科学学院（PPLS）教学与研究大楼",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "34",
+    "floors": 6,
+    "high": 21.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 910,
+    "fbasis": "开放图估算",
+    "gfa": 4700,
+    "gfabasis": "约，Potterrow 一期参考分摊",
+    "notes": "Charles St 3 号，与信息学论坛相邻，合建约 16,528 ㎡ 组团",
+    "oids": [
+      "W26242651"
+    ],
+    "shape": "W26242651 v · ",
+    "cx": -3.187811,
+    "cy": 55.945177,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/26242651"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/26242651"
+    ]
+  },
+  {
+    "id": "E06",
+    "school": "爱丁堡大学",
+    "name": "40 George Square (Tower & Podium)",
+    "name_cn": "乔治广场 40 号（原大卫·休谟塔）",
+    "short": "40 George Square",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "艺术、人文与社会科学学院高层教学办公主楼，高 43 米共 14 层",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "27",
+    "floors": 14,
+    "high": 50.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 3020,
+    "fbasis": "开放图估算",
+    "gfa": 12500,
+    "gfabasis": "估算建面（14层塔楼+1层裙房）",
+    "notes": "塔楼基底 475 ㎡（14 层）+ 独立外环裙房 2,542 ㎡（1 层，已扣中庭及塔楼）",
+    "oids": [
+      "W5325200",
+      "R9847176"
+    ],
+    "shape": "W5325200 v · ; R9847176 v · ",
+    "cx": -3.186554,
+    "cy": 55.94323,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/5325200",
+      "https://www.openstreetmap.org/relation/9847176"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/5325200",
+      "https://www.openstreetmap.org/relation/9847176"
+    ]
+  },
+  {
+    "id": "E07",
+    "school": "爱丁堡大学",
+    "name": "40 George Square Lecture Theatres",
+    "name_cn": "乔治广场 40 号阶梯教室群",
+    "short": "40 George Square Lecture Theatres",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "乔治广场东侧大型阶梯讲堂（Lecture Theatres A、B、C），承担全校公共大课",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "28",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 700,
+    "fbasis": "开放图估算",
+    "gfa": 1200,
+    "gfabasis": "估算建面（基底×层数折算）",
+    "notes": "紧邻乔治广场 40 号塔楼东侧",
+    "oids": [
+      "W5332985"
+    ],
+    "shape": "W5332985 v · ",
+    "cx": -3.186229,
+    "cy": 55.943508,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/5332985"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/5332985"
+    ]
+  },
+  {
+    "id": "E08",
+    "school": "爱丁堡大学",
+    "name": "50 George Square",
+    "name_cn": "乔治广场 50 号（文学院主楼）",
+    "short": "50 George Square",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "文学、语言与文化学院（LLC）核心教学楼，含放映厅及研讨教室",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "29",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1590,
+    "fbasis": "开放图估算",
+    "gfa": 5400,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "乔治广场东侧 4 层合院建筑",
+    "oids": [
+      "W5325199"
+    ],
+    "shape": "W5325199 v · ",
+    "cx": -3.186748,
+    "cy": 55.943746,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/5325199"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/5325199"
+    ]
+  },
+  {
+    "id": "E09",
+    "school": "爱丁堡大学",
+    "name": "55–60 George Square",
+    "name_cn": "乔治广场 55–60 号（人文社科学部楼）",
+    "short": "55–60 George Square",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "艺术、人文与社会科学学部（CAHSS）办公与研究生事务中心",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "30",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 750,
+    "fbasis": "开放图估算",
+    "gfa": 2550,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "18 世纪乔治亚风格联排历史建筑",
+    "oids": [
+      "W5325202"
+    ],
+    "shape": "W5325202 v · ",
+    "cx": -3.187287,
+    "cy": 55.944184,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/5325202"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/5325202"
+    ]
+  },
+  {
+    "id": "E10",
+    "school": "爱丁堡大学",
+    "name": "University of Edinburgh Business School",
+    "name_cn": "爱丁堡大学商学院",
+    "short": "University of Edinburgh Business School",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "商学院本科、MBA 与金融管理教学楼，含礼堂、交易实验室与中庭",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "23",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1540,
+    "fbasis": "开放图估算",
+    "gfa": 5250,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "Buccleuch Place 29 号，紧邻乔治广场南侧",
+    "oids": [
+      "W5325198"
+    ],
+    "shape": "W5325198 v · ",
+    "cx": -3.18735,
+    "cy": 55.94299,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/5325198"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/5325198"
+    ]
+  },
+  {
+    "id": "E11",
+    "school": "爱丁堡大学",
+    "name": "Gordon Aikman Lecture Theatre",
+    "name_cn": "戈登·艾克曼阶梯讲堂",
+    "short": "Gordon Aikman Lecture Theatre",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "乔治广场南侧大型阶梯报告厅与学术演讲场地（原乔治广场讲堂）",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "21",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 640,
+    "fbasis": "开放图估算",
+    "gfa": 1600,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "乔治广场 32 号，紧邻主图书馆东侧",
+    "oids": [
+      "W5325197"
+    ],
+    "shape": "W5325197 v · ",
+    "cx": -3.18813,
+    "cy": 55.942891,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/5325197"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/5325197"
+    ]
+  },
+  {
+    "id": "E12",
+    "school": "爱丁堡大学",
+    "name": "Chrystal Macmillan Building",
+    "name_cn": "克里斯托·麦克米伦楼",
+    "short": "Chrystal Macmillan Building",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "社会与政治科学学院（SPS）核心教学及科研大楼，含中庭与报告厅",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "B4",
+    "num": "17",
+    "floors": 6,
+    "high": 21.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1350,
+    "fbasis": "开放图估算",
+    "gfa": 7445,
+    "gfabasis": "公开文献实测建面 GIA",
+    "notes": "乔治广场 15A 号，文献记录 GIA 约 7,445 ㎡",
+    "oids": [
+      "R36492"
+    ],
+    "shape": "R36492 v · ",
+    "cx": -3.190681,
+    "cy": 55.944264,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/36492"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/36492"
+    ]
+  },
+  {
+    "id": "E13",
+    "school": "爱丁堡大学",
+    "name": "Hugh Robson Building",
+    "name_cn": "休·罗布森楼",
+    "short": "Hugh Robson Building",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "生物医学科学学院核心教学楼，设生理学、神经科学与生物医学实验室",
+    "cat": "医疗",
+    "sub": "医学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "16",
+    "floors": 5,
+    "high": 19.0,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1620,
+    "fbasis": "开放图估算",
+    "gfa": 6900,
+    "gfabasis": "估算建面（基底×5层折算）",
+    "notes": "乔治广场 15 号（北侧），紧邻老医学院",
+    "oids": [
+      "R2302"
+    ],
+    "shape": "R2302 v · ",
+    "cx": -3.190002,
+    "cy": 55.944384,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/2302"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/2302"
+    ]
+  },
+  {
+    "id": "E14",
+    "school": "爱丁堡大学",
+    "name": "7 George Square (Psychology)",
+    "name_cn": "乔治广场 7 号（心理学楼）",
+    "short": "7 George Square",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "心理学系教学、认知行为实验室及研究生工作区",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "15",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1750,
+    "fbasis": "开放图估算",
+    "gfa": 5950,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "乔治广场北侧 4 层楼体",
+    "oids": [
+      "W32827905"
+    ],
+    "shape": "W32827905 v · ",
+    "cx": -3.188839,
+    "cy": 55.944482,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/32827905"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/32827905"
+    ]
+  },
+  {
+    "id": "E15",
+    "school": "爱丁堡大学",
+    "name": "1 George Square (Neuroscience)",
+    "name_cn": "乔治广场 1 号（神经科学楼）",
+    "short": "1 George Square",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "发现脑科学中心与神经科学研究实验室",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "14",
+    "floors": 5,
+    "high": 19.0,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 570,
+    "fbasis": "开放图估算",
+    "gfa": 2400,
+    "gfabasis": "估算建面（基底×5层折算）",
+    "notes": "乔治广场东北角 5 层建筑",
+    "oids": [
+      "W32827918"
+    ],
+    "shape": "W32827918 v · ",
+    "cx": -3.188106,
+    "cy": 55.944598,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/32827918"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/32827918"
+    ]
+  },
+  {
+    "id": "E16",
+    "school": "爱丁堡大学",
+    "name": "27–29 George Square (Scottish Studies)",
+    "name_cn": "乔治广场 27–29 号（苏格兰研究中心）",
+    "short": "27–29 George Square",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "凯尔特与苏格兰研究教学办公及档案馆",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "19",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 400,
+    "fbasis": "开放图估算",
+    "gfa": 1350,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "乔治广场西侧历史联排建筑",
+    "oids": [
+      "W225981215"
+    ],
+    "shape": "W225981215 v · ",
+    "cx": -3.190171,
+    "cy": 55.94281,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/225981215"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/225981215"
+    ]
+  },
+  {
+    "id": "E17",
+    "school": "爱丁堡大学",
+    "name": "14–16 & 30–34 Buccleuch Place",
+    "name_cn": "巴克卢广场 14–16 及 30–34 号（经济学院）",
+    "short": "14–16 & 30–34 Buccleuch Place",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "经济学院、政治学及研究生教学办公联排建筑群",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "24/26",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1100,
+    "fbasis": "开放图估算",
+    "gfa": 3750,
+    "gfabasis": "估算建面（联排4层折算）",
+    "notes": "合并巴克卢广场南侧核心教学联排楼体",
+    "oids": [
+      "W53895729",
+      "W300650086",
+      "W53895732",
+      "W53895733"
+    ],
+    "shape": "W53895729 v · ; W300650086 v · ; W53895732 v · ; W53895733 v · ",
+    "cx": -3.186346,
+    "cy": 55.942745,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/53895729",
+      "https://www.openstreetmap.org/way/300650086"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/53895729",
+      "https://www.openstreetmap.org/way/300650086",
+      "https://www.openstreetmap.org/way/53895732",
+      "https://www.openstreetmap.org/way/53895733"
+    ]
+  },
+  {
+    "id": "E18",
+    "school": "爱丁堡大学",
+    "name": "17–25 Buccleuch Place",
+    "name_cn": "巴克卢广场 17–25 号",
+    "short": "17–25 Buccleuch Place",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "人文社科及语言学研讨室、博士生及教研办公楼群",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "22",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 950,
+    "fbasis": "开放图估算",
+    "gfa": 3250,
+    "gfabasis": "估算建面（联排4层折算）",
+    "notes": "紧邻主图书馆与商学院南侧",
+    "oids": [
+      "W300062116",
+      "W102976577",
+      "W300062121",
+      "W300062122"
+    ],
+    "shape": "W300062116 v · ; W102976577 v · ; W300062121 v · ; W300062122 v · ",
+    "cx": -3.187669,
+    "cy": 55.942491,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/300062116",
+      "https://www.openstreetmap.org/way/102976577"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/300062116",
+      "https://www.openstreetmap.org/way/102976577",
+      "https://www.openstreetmap.org/way/300062121",
+      "https://www.openstreetmap.org/way/300062122"
+    ]
+  },
+  {
+    "id": "E19",
+    "school": "爱丁堡大学",
+    "name": "Hope Park Square (IASH)",
+    "name_cn": "霍普公园广场（人文高等研究院）",
+    "short": "Hope Park Square",
+    "area": "中心校区·乔治广场",
+    "type": "主楼",
+    "uses": "人文高等研究院（IASH）访问学者研究与跨学科研讨基地",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "25",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 320,
+    "fbasis": "开放图估算",
+    "gfa": 850,
+    "gfabasis": "估算建面（3层联排折算）",
+    "notes": "毗邻草地公园（The Meadows）北缘",
+    "oids": [
+      "W301678769",
+      "W270171088",
+      "W301678767",
+      "W301678817"
+    ],
+    "shape": "W301678769 v · ; W270171088 v · ; W301678767 v · ; W301678817 v · ",
+    "cx": -3.186129,
+    "cy": 55.942116,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/301678769",
+      "https://www.openstreetmap.org/way/270171088"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/301678769",
+      "https://www.openstreetmap.org/way/270171088",
+      "https://www.openstreetmap.org/way/301678767",
+      "https://www.openstreetmap.org/way/301678817"
+    ]
+  },
+  {
+    "id": "E20",
+    "school": "爱丁堡大学",
+    "name": "Old Medical School & William Robertson Wing",
+    "name_cn": "老医学院（含威廉·罗伯逊翼）",
+    "short": "Old Medical School & William Robertson Wing",
+    "area": "中心校区·蒂维厄特广场",
+    "type": "主楼",
+    "uses": "历史医学与解剖学建筑群，现容纳历史、古典与考古学院及生物医学空间",
+    "cat": "医疗",
+    "sub": "医学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "8/10",
+    "floors": 4,
+    "high": 15.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 4330,
+    "fbasis": "开放图估算",
+    "gfa": 14700,
+    "gfabasis": "估算建面（历史合院4层折算）",
+    "notes": "蒂维厄特广场 A 级保护合院，含中庭扣减，净基底 4,330 ㎡",
+    "oids": [
+      "R4614"
+    ],
+    "shape": "R4614 v · ",
+    "cx": -3.190561,
+    "cy": 55.944992,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/4614"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/4614"
+    ]
+  },
+  {
+    "id": "E21",
+    "school": "爱丁堡大学",
+    "name": "McEwan Hall",
+    "name_cn": "麦克尤恩礼堂",
+    "short": "McEwan Hall",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "大学官方毕业典礼大厅、大型音乐会与国际学术峰会礼堂",
+    "cat": "文博",
+    "sub": "文化",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "9",
+    "floors": 3,
+    "high": 12.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1600,
+    "fbasis": "开放图估算",
+    "gfa": 3800,
+    "gfabasis": "估算建面（含地下演讲区及穹顶厅）",
+    "notes": "1897 年竣工，A 级保护圆穹顶礼堂，含布里斯托广场地下拓展厅",
+    "oids": [
+      "R15748434"
+    ],
+    "shape": "R15748434 v · ",
+    "cx": -3.189363,
+    "cy": 55.945345,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/15748434"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/15748434"
+    ]
+  },
+  {
+    "id": "E22",
+    "school": "爱丁堡大学",
+    "name": "Teviot Row House (Student Union)",
+    "name_cn": "蒂维厄特楼（学生会大楼）",
+    "short": "Teviot Row House",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "世界最古老的专用学生会建筑（1889 年），设咖啡厅、酒吧、社团及演出空间",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "13",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1160,
+    "fbasis": "开放图估算",
+    "gfa": 3950,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "布里斯托广场 13 号，爱丁堡学生会（EUSA）核心活动地标",
+    "oids": [
+      "W5326815"
+    ],
+    "shape": "W5326815 v · ",
+    "cx": -3.18855,
+    "cy": 55.944978,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/5326815"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/5326815"
+    ]
+  },
+  {
+    "id": "E23",
+    "school": "爱丁堡大学",
+    "name": "The Potterrow Student Centre",
+    "name_cn": "波特罗学生中心（EUSA 与牧师中心）",
+    "short": "The Potterrow Student Centre",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "爱丁堡大学学生会主活动中心、大型演艺厅、餐饮及学生牧师服务大厅",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "37",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2880,
+    "fbasis": "开放图估算",
+    "gfa": 4900,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "布里斯托广场东侧，现代圆顶中庭结构",
+    "oids": [
+      "W5320937"
+    ],
+    "shape": "W5320937 v · ",
+    "cx": -3.188087,
+    "cy": 55.946035,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/5320937"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/5320937"
+    ]
+  },
+  {
+    "id": "E24",
+    "school": "爱丁堡大学",
+    "name": "Health & Wellbeing Centre (incl. Verney)",
+    "name_cn": "学生健康与福祉中心（含校医诊所）",
+    "short": "Health & Wellbeing Centre",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "学生心理咨询、残障学习支持、全科校医诊所（Richard Verney）及药房综合体",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "35/74",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1640,
+    "fbasis": "开放图估算",
+    "gfa": 5550,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "布里斯托广场 7 号，整合学生身心支持与基层医疗服务",
+    "oids": [
+      "W1248251784"
+    ],
+    "shape": "W1248251784 v · ",
+    "cx": -3.187912,
+    "cy": 55.945694,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/1248251784"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/1248251784"
+    ]
+  },
+  {
+    "id": "E25",
+    "school": "爱丁堡大学",
+    "name": "Reid Concert Hall",
+    "name_cn": "里德音乐厅",
+    "short": "Reid Concert Hall",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "音乐学院历史音乐厅，承办室内乐演出、排练与音乐教学",
+    "cat": "文博",
+    "sub": "文化",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "11",
+    "floors": 2,
+    "high": 8.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 560,
+    "fbasis": "开放图估算",
+    "gfa": 950,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "1859 年建成，布里斯托广场南侧",
+    "oids": [
+      "W5325196"
+    ],
+    "shape": "W5325196 v · ",
+    "cx": -3.189392,
+    "cy": 55.944878,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/5325196"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/5325196"
+    ]
+  },
+  {
+    "id": "E26",
+    "school": "爱丁堡大学",
+    "name": "Wilkie Building",
+    "name_cn": "威尔基楼",
+    "short": "Wilkie Building",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "艺术学院戏剧、表演艺术与视觉工作室教学排练场所",
+    "cat": "文博",
+    "sub": "文化",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C4",
+    "num": "12",
+    "floors": 4,
+    "high": 16.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 510,
+    "fbasis": "开放图估算",
+    "gfa": 1750,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "蒂维厄特街 22–23 号，紧邻里德音乐厅",
+    "oids": [
+      "W222765178"
+    ],
+    "shape": "W222765178 v · ",
+    "cx": -3.189306,
+    "cy": 55.9447,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/222765178"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/222765178"
+    ]
+  },
+  {
+    "id": "E27",
+    "school": "爱丁堡大学",
+    "name": "5 Forrest Hill",
+    "name_cn": "福里斯特山 5 号",
+    "short": "5 Forrest Hill",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "学生服务、教学支持与跨院系综合教学办公大楼",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "B3",
+    "num": "6",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2050,
+    "fbasis": "开放图估算",
+    "gfa": 6950,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "毗邻灰衣修士墓园，大型 4 层合院建筑",
+    "oids": [
+      "W660060871"
+    ],
+    "shape": "W660060871 v · ",
+    "cx": -3.191867,
+    "cy": 55.94595,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/660060871"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/660060871"
+    ]
+  },
+  {
+    "id": "E28",
+    "school": "爱丁堡大学",
+    "name": "Bedlam Theatre",
+    "name_cn": "贝德兰学生剧场",
+    "short": "Bedlam Theatre",
+    "area": "中心校区·布里斯托广场",
+    "type": "主楼",
+    "uses": "英国最古老的学生自营实验剧场，全年承办戏剧社演出与艺穗节剧目",
+    "cat": "文博",
+    "sub": "文化",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "B3",
+    "num": "7",
+    "floors": 2,
+    "high": 8.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 450,
+    "fbasis": "开放图估算",
+    "gfa": 750,
+    "gfabasis": "估算建面（教堂改建剧场折算）",
+    "notes": "布里斯托广场西北角历史新哥特建筑",
+    "oids": [
+      "W42580755"
+    ],
+    "shape": "W42580755 v · ",
+    "cx": -3.190662,
+    "cy": 55.946239,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/42580755"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/42580755"
+    ]
+  },
+  {
+    "id": "E29",
+    "school": "爱丁堡大学",
+    "name": "Alison House (Reid School of Music)",
+    "name_cn": "艾莉森楼（里德音乐学院）",
+    "short": "Alison House",
+    "area": "中心校区·尼科尔森广场",
+    "type": "主楼",
+    "uses": "里德音乐学院本部，设琴房、录音棚、作曲教学及音乐学研究空间",
+    "cat": "文博",
+    "sub": "文化",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "38",
+    "floors": 4,
+    "high": 16.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 880,
+    "fbasis": "开放图估算",
+    "gfa": 2980,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "尼科尔森广场 12 号",
+    "oids": [
+      "W301564429"
+    ],
+    "shape": "W301564429 v · ",
+    "cx": -3.186704,
+    "cy": 55.94618,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/301564429"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/301564429"
+    ]
+  },
+  {
+    "id": "E30",
+    "school": "爱丁堡大学",
+    "name": "Old College & Talbot Rice Gallery",
+    "name_cn": "老学院与塔尔博特·赖斯美术馆",
+    "short": "Old College & Talbot Rice Gallery",
+    "area": "中心校区·老学院",
+    "type": "主楼",
+    "uses": "大学创始与行政象征核心，设校长室、法学院、普莱费尔古籍礼堂及校美术馆",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "41",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 5430,
+    "fbasis": "开放图估算",
+    "gfa": 18500,
+    "gfabasis": "估算建面（4层经典四方院折算）",
+    "notes": "南桥路 A 级保护四方院（罗伯特·亚当设计），扣中庭净基底 5,430 ㎡",
+    "oids": [
+      "R33710"
+    ],
+    "shape": "R33710 v · ",
+    "cx": -3.187253,
+    "cy": 55.947417,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/33710"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/33710"
+    ]
+  },
+  {
+    "id": "E31",
+    "school": "爱丁堡大学",
+    "name": "New College (School of Divinity)",
+    "name_cn": "新学院（神学院与图书馆）",
+    "short": "New College",
+    "area": "中心校区·山丘区",
+    "type": "主楼",
+    "uses": "神学院教学办公、新学院图书馆及著名的雷尼大厅（Rainy Hall）",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "B2",
+    "num": "65",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2200,
+    "fbasis": "开放图估算",
+    "gfa": 7500,
+    "gfabasis": "估算建面（合院4层折算）",
+    "notes": "俯瞰王子街花园的哥特复兴建筑群，扣中庭净基底 2,200 ㎡",
+    "oids": [
+      "R306239"
+    ],
+    "shape": "R306239 v · ",
+    "cx": -3.195192,
+    "cy": 55.949653,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/306239"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/306239"
+    ]
+  },
+  {
+    "id": "E32",
+    "school": "爱丁堡大学",
+    "name": "Minto House",
+    "name_cn": "明托楼（建筑与景观学院）",
+    "short": "Minto House",
+    "area": "中心校区·钱伯斯街",
+    "type": "主楼",
+    "uses": "爱丁堡建筑与景观建筑学院（ESALA）核心设计工作室与制图教学楼",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "42",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1920,
+    "fbasis": "开放图估算",
+    "gfa": 6500,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "钱伯斯街 20–22 号，面向苏格兰国家博物馆",
+    "oids": [
+      "W42920957"
+    ],
+    "shape": "W42920957 v · ",
+    "cx": -3.189322,
+    "cy": 55.947789,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/42920957"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/42920957"
+    ]
+  },
+  {
+    "id": "E33",
+    "school": "爱丁堡大学",
+    "name": "Charles Stewart House",
+    "name_cn": "查尔斯·斯图尔特楼（行政办公中心）",
+    "short": "Charles Stewart House",
+    "area": "中心校区·钱伯斯街",
+    "type": "主楼",
+    "uses": "校级核心行政办公楼，容纳教务、人事、财务及国际事务等职能部门",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C3",
+    "num": "43",
+    "floors": 5,
+    "high": 18.0,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1270,
+    "fbasis": "开放图估算",
+    "gfa": 5400,
+    "gfabasis": "估算建面（基底×5层折算）",
+    "notes": "钱伯斯街 9–16 号，5 层综合办公楼",
+    "oids": [
+      "W414633697"
+    ],
+    "shape": "W414633697 v · ",
+    "cx": -3.188031,
+    "cy": 55.948003,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/414633697"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/414633697"
+    ]
+  },
+  {
+    "id": "E34",
+    "school": "爱丁堡大学",
+    "name": "Adam House",
+    "name_cn": "亚当楼（考试与演艺厅）",
+    "short": "Adam House",
+    "area": "中心校区·钱伯斯街",
+    "type": "主楼",
+    "uses": "历史考试大厅、地下黑匣子剧场及艺术演出空间",
+    "cat": "文博",
+    "sub": "文化",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C2",
+    "num": "44",
+    "floors": 3,
+    "high": 12.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 510,
+    "fbasis": "开放图估算",
+    "gfa": 1300,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "钱伯斯街 3 号，毗邻老学院北侧",
+    "oids": [
+      "W42556519"
+    ],
+    "shape": "W42556519 v · ",
+    "cx": -3.187361,
+    "cy": 55.948132,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/42556519"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/42556519"
+    ]
+  },
+  {
+    "id": "E35",
+    "school": "爱丁堡大学",
+    "name": "St Cecilia's Hall",
+    "name_cn": "圣塞西莉亚音乐厅与乐器博物馆",
+    "short": "St Cecilia's Hall",
+    "area": "中心校区·老学院",
+    "type": "主楼",
+    "uses": "苏格兰最古老专用音乐厅（1763 年）与世界级历史乐器博物馆，向公众开放",
+    "cat": "文博",
+    "sub": "文化",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C2",
+    "num": "45",
+    "floors": 3,
+    "high": 12.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 540,
+    "fbasis": "开放图估算",
+    "gfa": 1400,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "Niddry St 与 Cowgate 交界处",
+    "oids": [
+      "W42261848"
+    ],
+    "shape": "W42261848 v · ",
+    "cx": -3.186465,
+    "cy": 55.949027,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/42261848"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/42261848"
+    ]
+  },
+  {
+    "id": "E36",
+    "school": "爱丁堡大学",
+    "name": "9–13 Infirmary Street (Estates Dept)",
+    "name_cn": "医院街 9–13 号（校园基建与地产部）",
+    "short": "9–13 Infirmary Street",
+    "area": "中心校区·高中学庭",
+    "type": "主楼",
+    "uses": "大学地产与校园基建管理部（Estates Department）总部办公楼",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "C2",
+    "num": "46/47",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1080,
+    "fbasis": "开放图估算",
+    "gfa": 2750,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "合并 9–11 号（575 ㎡）与 13 号（502 ㎡）",
+    "oids": [
+      "W300857424",
+      "W300857438"
+    ],
+    "shape": "W300857424 v · ; W300857438 v · ",
+    "cx": -3.185408,
+    "cy": 55.948421,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/300857424",
+      "https://www.openstreetmap.org/way/300857438"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/300857424",
+      "https://www.openstreetmap.org/way/300857438"
+    ]
+  },
+  {
+    "id": "E37",
+    "school": "爱丁堡大学",
+    "name": "Old Infirmary Building (Geography)",
+    "name_cn": "老医院楼（地理与地球科学研究所）",
+    "short": "Old Infirmary Building",
+    "area": "中心校区·高中学庭",
+    "type": "主楼",
+    "uses": "地球科学学院地理学研究所，设 GIS 实验室、绘图室与研究办公空间",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "51",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1680,
+    "fbasis": "开放图估算",
+    "gfa": 4300,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "德拉蒙德街 1 号，19 世纪历史手术医院建筑改造",
+    "oids": [
+      "W26278668",
+      "W300857419"
+    ],
+    "shape": "W26278668 v · ; W300857419 v · ",
+    "cx": -3.184098,
+    "cy": 55.948255,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/26278668",
+      "https://www.openstreetmap.org/way/300857419"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/26278668",
+      "https://www.openstreetmap.org/way/300857419"
+    ]
+  },
+  {
+    "id": "E38",
+    "school": "爱丁堡大学",
+    "name": "Edinburgh Centre for Carbon Innovation (ECCI)",
+    "name_cn": "爱丁堡碳创新中心",
+    "short": "Edinburgh Centre for Carbon Innovation",
+    "area": "中心校区·高中学庭",
+    "type": "主楼",
+    "uses": "低碳政策研究、气候变化创新合作与可持续技术展示中心",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "48",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 550,
+    "fbasis": "开放图估算",
+    "gfa": 1400,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "高中学庭（High School Yards）低碳改造示范建筑",
+    "oids": [
+      "W25469774"
+    ],
+    "shape": "W25469774 v · ",
+    "cx": -3.184063,
+    "cy": 55.9486,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/25469774"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/25469774"
+    ]
+  },
+  {
+    "id": "E39",
+    "school": "爱丁堡大学",
+    "name": "High School Yards Teaching Centre",
+    "name_cn": "高中学庭教学中心",
+    "short": "High School Yards Teaching Centre",
+    "area": "中心校区·高中学庭",
+    "type": "主楼",
+    "uses": "地球科学与考古学科公共研讨教室、计算机室与教学支持空间",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "70",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 660,
+    "fbasis": "开放图估算",
+    "gfa": 1650,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "紧邻 ECCI 北侧高中学巷",
+    "oids": [
+      "W304509690"
+    ],
+    "shape": "W304509690 v · ",
+    "cx": -3.183987,
+    "cy": 55.948708,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/304509690"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/304509690"
+    ]
+  },
+  {
+    "id": "E40",
+    "school": "爱丁堡大学",
+    "name": "Old Surgeons' Hall",
+    "name_cn": "老外科医师大厅",
+    "short": "Old Surgeons' Hall",
+    "area": "中心校区·高中学庭",
+    "type": "主楼",
+    "uses": "校级职业发展、继续教育及学术办公用房",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "50",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 330,
+    "fbasis": "开放图估算",
+    "gfa": 850,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "1697 年建成的老城历史保护建筑",
+    "oids": [
+      "W25469742"
+    ],
+    "shape": "W25469742 v · ",
+    "cx": -3.183192,
+    "cy": 55.948455,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/25469742"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/25469742"
+    ]
+  },
+  {
+    "id": "E41",
+    "school": "爱丁堡大学",
+    "name": "Lister Learning and Teaching Centre",
+    "name_cn": "利斯特学习与教学中心",
+    "short": "Lister Learning and Teaching Centre",
+    "area": "中心校区·尼科尔森广场",
+    "type": "主楼",
+    "uses": "现代化全校共享本科教学中心，配备互动研讨室与录播教室",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D3",
+    "num": "40",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1110,
+    "fbasis": "开放图估算",
+    "gfa": 3750,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "Roxburgh Place 5 号，2018 年启用",
+    "oids": [
+      "W41978739"
+    ],
+    "shape": "W41978739 v · ",
+    "cx": -3.184322,
+    "cy": 55.946982,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/41978739"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/41978739"
+    ]
+  },
+  {
+    "id": "E42",
+    "school": "爱丁堡大学",
+    "name": "Edinburgh Futures Institute (EFI)",
+    "name_cn": "爱丁堡未来研究院（原皇家医院旧址）",
+    "short": "Edinburgh Futures Institute",
+    "area": "中心校区·劳里斯顿",
+    "type": "主楼",
+    "uses": "旗舰跨学科数据、人文与未来研究及教学综合体，含公共展览与创客空间",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "B4",
+    "num": "75",
+    "floors": 4,
+    "high": 15.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 5060,
+    "fbasis": "开放图估算",
+    "gfa": 21000,
+    "gfabasis": "官方公开总建面（约 2.0–2.13 万㎡）",
+    "notes": "原爱丁堡皇家医院 A 级保护主楼改扩建（2024 年启用），官方公布约 21,000 ㎡",
+    "oids": [
+      "W54477253"
+    ],
+    "shape": "W54477253 v · ",
+    "cx": -3.192827,
+    "cy": 55.944652,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/54477253"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/54477253"
+    ]
+  },
+  {
+    "id": "E43",
+    "school": "爱丁堡大学",
+    "name": "ECA Main Building & N-E Studio",
+    "name_cn": "爱丁堡艺术学院主楼与东北工作室",
+    "short": "ECA Main Building & N-E Studio",
+    "area": "劳里斯顿（艺术学院）",
+    "type": "主楼",
+    "uses": "爱丁堡艺术学院（ECA）核心绘画、雕塑、版画及设计工作室与雕塑庭院",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "A3",
+    "num": "2/3",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 6240,
+    "fbasis": "开放图估算",
+    "gfa": 15900,
+    "gfabasis": "估算建面（含挑高中庭3层折算）",
+    "notes": "劳里斯顿广场 74 号，1909 年美术学院主楼，大型玻璃天窗画室群",
+    "oids": [
+      "W27279873"
+    ],
+    "shape": "W27279873 v · ",
+    "cx": -3.198386,
+    "cy": 55.946015,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/27279873"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/27279873"
+    ]
+  },
+  {
+    "id": "E44",
+    "school": "爱丁堡大学",
+    "name": "Hunter Building (ECA)",
+    "name_cn": "亨特艺术教学楼",
+    "short": "Hunter Building",
+    "area": "劳里斯顿（艺术学院）",
+    "type": "主楼",
+    "uses": "艺术史、视觉文化、当代艺术实践及设计工作室教学楼",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "A3",
+    "num": "4",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1950,
+    "fbasis": "开放图估算",
+    "gfa": 6600,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "艺术学院南侧 4 层教学楼",
+    "oids": [
+      "W468032879"
+    ],
+    "shape": "W468032879 v · ",
+    "cx": -3.198095,
+    "cy": 55.945271,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/468032879"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/468032879"
+    ]
+  },
+  {
+    "id": "E45",
+    "school": "爱丁堡大学",
+    "name": "Evolution House",
+    "name_cn": "演化楼（设计与媒体学院）",
+    "short": "Evolution House",
+    "area": "劳里斯顿（艺术学院）",
+    "type": "主楼",
+    "uses": "平面设计、动画、插画、服装与电影教学工作室及艺术图书馆",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "A3",
+    "num": "1",
+    "floors": 6,
+    "high": 21.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1060,
+    "fbasis": "开放图估算",
+    "gfa": 5450,
+    "gfabasis": "估算建面（基底×6层折算）",
+    "notes": "West Port 78 号，6 层现代艺术设计楼",
+    "oids": [
+      "W253564810"
+    ],
+    "shape": "W253564810 v · ",
+    "cx": -3.200429,
+    "cy": 55.946072,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/253564810"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/253564810"
+    ]
+  },
+  {
+    "id": "E46",
+    "school": "爱丁堡大学",
+    "name": "Lauriston Fire Station",
+    "name_cn": "劳里斯顿消防站旧址（艺院工作室）",
+    "short": "Lauriston Fire Station",
+    "area": "劳里斯顿（艺术学院）",
+    "type": "主楼",
+    "uses": "由历史消防站改造而成的艺术创作、展览与跨学科工作室",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "A3",
+    "num": "68",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1110,
+    "fbasis": "开放图估算",
+    "gfa": 2800,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "劳里斯顿广场 78 号，紧邻 ECA 主楼",
+    "oids": [
+      "W631036952"
+    ],
+    "shape": "W631036952 v · ",
+    "cx": -3.199147,
+    "cy": 55.945262,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/631036952"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/631036952"
+    ]
+  },
+  {
+    "id": "E47",
+    "school": "爱丁堡大学",
+    "name": "Argyle House",
+    "name_cn": "阿盖尔大厦（校级信息与行政中心）",
+    "short": "Argyle House",
+    "area": "劳里斯顿（艺术学院）",
+    "type": "主楼",
+    "uses": "大学信息服务部（ISG）、IT 基础设施及校级专业行政办公总部",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "A3",
+    "num": "67",
+    "floors": 11,
+    "high": 39.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2230,
+    "fbasis": "开放图估算",
+    "gfa": 18500,
+    "gfabasis": "估算建面（11层写字楼折算）",
+    "notes": "Lady Lawson St 3 号，11 层高层办公楼（部分楼层为校方主力租用/办公）",
+    "oids": [
+      "W27279864"
+    ],
+    "shape": "W27279864 v · ",
+    "cx": -3.200971,
+    "cy": 55.946664,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/27279864"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/27279864"
+    ]
+  },
+  {
+    "id": "E48",
+    "school": "爱丁堡大学",
+    "name": "Edinburgh Dental Institute (Lauriston Bldg)",
+    "name_cn": "爱丁堡牙科研究所（劳里斯顿楼）",
+    "short": "Edinburgh Dental Institute",
+    "area": "劳里斯顿（艺术学院）",
+    "type": "主楼",
+    "uses": "研究生口腔医学临床教学、牙科诊所及 NHS 口腔卫生培训中心",
+    "cat": "医疗",
+    "sub": "医学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "A4",
+    "num": "5",
+    "floors": 6,
+    "high": 22.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 4070,
+    "fbasis": "开放图估算",
+    "gfa": 16500,
+    "gfabasis": "估算建面（6层医疗楼整体参考）",
+    "notes": "位于 NHS 劳里斯顿医疗大楼内，大学牙科研究所占核心教学临床楼层",
+    "oids": [
+      "R1162778"
+    ],
+    "shape": "R1162778 v · ",
+    "cx": -3.196904,
+    "cy": 55.944471,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/1162778"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/1162778"
+    ]
+  },
+  {
+    "id": "E49",
+    "school": "爱丁堡大学",
+    "name": "Centre for Sport and Exercise (Pleasance)",
+    "name_cn": "普莱森斯体育与健身中心",
+    "short": "Centre for Sport and Exercise",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "全校旗舰室内体育馆与健身综合体，含主体育馆、壁球馆、攀岩壁及大型体能中心",
+    "cat": "体育",
+    "sub": "体育",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D3",
+    "num": "54",
+    "floors": 3,
+    "high": 12.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 4830,
+    "fbasis": "开放图估算",
+    "gfa": 10500,
+    "gfabasis": "估算建面（含扩建约1,900㎡折算）",
+    "notes": "Pleasance 46 号，含主体馆（4,337 ㎡）及南侧扩建翼（496 ㎡）",
+    "oids": [
+      "W25469767",
+      "W297522547"
+    ],
+    "shape": "W25469767 v · ; W297522547 v · ",
+    "cx": -3.180758,
+    "cy": 55.947945,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/25469767",
+      "https://www.openstreetmap.org/way/297522547"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/25469767",
+      "https://www.openstreetmap.org/way/297522547"
+    ]
+  },
+  {
+    "id": "E50",
+    "school": "爱丁堡大学",
+    "name": "St Leonard's Land",
+    "name_cn": "圣伦纳德楼（体育学院与游泳馆）",
+    "short": "St Leonard's Land",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "莫雷教育与体育学院体育科学实验室、25 米室内游泳池、体操及舞蹈馆",
+    "cat": "体育",
+    "sub": "体育",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "55",
+    "floors": 3,
+    "high": 12.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 3870,
+    "fbasis": "开放图估算",
+    "gfa": 9850,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "荷里路德路，兼具体育教学科研与校内游泳场馆功能",
+    "oids": [
+      "W25946248"
+    ],
+    "shape": "W25946248 v · ",
+    "cx": -3.179487,
+    "cy": 55.949363,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/25946248"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/25946248"
+    ]
+  },
+  {
+    "id": "E51",
+    "school": "爱丁堡大学",
+    "name": "The Pleasance (Student Union & Theatre)",
+    "name_cn": "普莱森斯学生活动中心与剧场",
+    "short": "The Pleasance",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "学生社团总部、爱丁堡艺穗节著名剧场（Pleasance Courtyard）及餐饮社交庭院",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D3",
+    "num": "53",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1010,
+    "fbasis": "开放图估算",
+    "gfa": 2550,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "Pleasance 60 号，EUSA 重要学生活动与文化基地",
+    "oids": [
+      "W464761876"
+    ],
+    "shape": "W464761876 v · ",
+    "cx": -3.181517,
+    "cy": 55.947721,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/464761876"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/464761876"
+    ]
+  },
+  {
+    "id": "E52",
+    "school": "爱丁堡大学",
+    "name": "Paterson's Land",
+    "name_cn": "帕特森楼（教育学院主楼）",
+    "short": "Paterson's Land",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "莫雷教育与体育学院核心教学楼、教育图书馆分馆及大型多媒体教室",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "56",
+    "floors": 5,
+    "high": 18.0,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2650,
+    "fbasis": "开放图估算",
+    "gfa": 11250,
+    "gfabasis": "估算建面（基底×5层折算）",
+    "notes": "荷里路德校区东侧 5 层合院建筑",
+    "oids": [
+      "R280345"
+    ],
+    "shape": "R280345 v · ",
+    "cx": -3.179702,
+    "cy": 55.950103,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/280345"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/280345"
+    ]
+  },
+  {
+    "id": "E53",
+    "school": "爱丁堡大学",
+    "name": "Charteris Land",
+    "name_cn": "查特里斯楼",
+    "short": "Charteris Land",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "教育学、应用语言学与教师培训核心阶梯教室及研讨教学楼",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "62",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1310,
+    "fbasis": "开放图估算",
+    "gfa": 4450,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "荷里路德路北侧 4 层建筑",
+    "oids": [
+      "W26607437"
+    ],
+    "shape": "W26607437 v · ",
+    "cx": -3.180999,
+    "cy": 55.9501,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/26607437"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/26607437"
+    ]
+  },
+  {
+    "id": "E54",
+    "school": "爱丁堡大学",
+    "name": "Thomson's Land",
+    "name_cn": "汤姆森楼",
+    "short": "Thomson's Land",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "教育研究、运动科学办公及研究生教学楼",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "57",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1120,
+    "fbasis": "开放图估算",
+    "gfa": 2850,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "荷里路德校区东北部",
+    "oids": [
+      "W27247691"
+    ],
+    "shape": "W27247691 v · ",
+    "cx": -3.179993,
+    "cy": 55.950786,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/27247691"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/27247691"
+    ]
+  },
+  {
+    "id": "E55",
+    "school": "爱丁堡大学",
+    "name": "Dalhousie Land",
+    "name_cn": "达尔豪西楼",
+    "short": "Dalhousie Land",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "莫雷教育学院学科教室、语言培训与研讨空间",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "60",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 660,
+    "fbasis": "开放图估算",
+    "gfa": 1680,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "紧邻老莫雷屋南侧",
+    "oids": [
+      "W297589093"
+    ],
+    "shape": "W297589093 v · ",
+    "cx": -3.180912,
+    "cy": 55.950714,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/297589093"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/297589093"
+    ]
+  },
+  {
+    "id": "E56",
+    "school": "爱丁堡大学",
+    "name": "St John's Land",
+    "name_cn": "圣约翰楼",
+    "short": "St John's Land",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "莫雷教育与体育学院教学办公与研究生工作区",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "59",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 540,
+    "fbasis": "开放图估算",
+    "gfa": 1830,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "圣约翰街东侧 4 层建筑",
+    "oids": [
+      "W41969361"
+    ],
+    "shape": "W41969361 v · ",
+    "cx": -3.181338,
+    "cy": 55.95089,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/41969361"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/41969361"
+    ]
+  },
+  {
+    "id": "E57",
+    "school": "爱丁堡大学",
+    "name": "Old Moray House",
+    "name_cn": "老莫雷屋",
+    "short": "Old Moray House",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "17 世纪 A 级保护历史建筑，现作莫雷教育学院办公、礼仪与接待用房",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "58",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 530,
+    "fbasis": "开放图估算",
+    "gfa": 1350,
+    "gfabasis": "估算建面（历史宅邸3层折算）",
+    "notes": "1625 年建成，皇家英里旁珍贵历史遗产",
+    "oids": [
+      "W41969360"
+    ],
+    "shape": "W41969360 v · ",
+    "cx": -3.18061,
+    "cy": 55.95104,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/41969360"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/41969360"
+    ]
+  },
+  {
+    "id": "E58",
+    "school": "爱丁堡大学",
+    "name": "Simon Laurie House & Academic Dev.",
+    "name_cn": "西蒙·劳里楼（学术发展中心）",
+    "short": "Simon Laurie House & Academic Dev.",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "教师发展、教学质量支持及莫雷学院院级行政办公楼",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "61/66",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 380,
+    "fbasis": "开放图估算",
+    "gfa": 1300,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "荷里路德校区西端（186–198 Canongate）",
+    "oids": [
+      "W41973848",
+      "W297589097"
+    ],
+    "shape": "W41973848 v · ; W297589097 v · ",
+    "cx": -3.181796,
+    "cy": 55.950865,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/41973848",
+      "https://www.openstreetmap.org/way/297589097"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/41973848",
+      "https://www.openstreetmap.org/way/297589097"
+    ]
+  },
+  {
+    "id": "E59",
+    "school": "爱丁堡大学",
+    "name": "Old Kirk (Holyrood)",
+    "name_cn": "老教堂楼（荷里路德）",
+    "short": "Old Kirk",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "学生社团、校园音乐排练与跨文化社区活动空间",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "63",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 440,
+    "fbasis": "开放图估算",
+    "gfa": 750,
+    "gfabasis": "估算建面（历史教堂2层折算）",
+    "notes": "查特里斯楼南侧历史教堂建筑",
+    "oids": [
+      "W41969365"
+    ],
+    "shape": "W41969365 v · ",
+    "cx": -3.180459,
+    "cy": 55.94972,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/41969365"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/41969365"
+    ]
+  },
+  {
+    "id": "E60",
+    "school": "爱丁堡大学",
+    "name": "O'Shea Hall South (Holyrood)",
+    "name_cn": "奥谢南楼（荷里路德研究生公寓）",
+    "short": "O'Shea Hall South",
+    "area": "荷里路德与普莱森斯",
+    "type": "主楼",
+    "uses": "荷里路德核心研究生自炊式宿舍与公共学习休闲区",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "D2",
+    "num": "—",
+    "floors": 6,
+    "high": 18.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1520,
+    "fbasis": "开放图估算",
+    "gfa": 7750,
+    "gfabasis": "估算建面（基底×6层折算）",
+    "notes": "荷里路德路 96 号，毗邻圣伦纳德体育楼",
+    "oids": [
+      "R5989101"
+    ],
+    "shape": "R5989101 v · ",
+    "cx": -3.180573,
+    "cy": 55.949095,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/5989101"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/5989101"
+    ]
+  },
+  {
+    "id": "E61",
+    "school": "爱丁堡大学",
+    "name": "Chancellor's Court",
+    "name_cn": "校监庭院宿舍（波洛克）",
+    "short": "Chancellor's Court",
+    "area": "波洛克宿舍区",
+    "type": "主楼",
+    "uses": "波洛克宿舍区最大单体现代化本科生公寓群（套间配餐制）",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "F5",
+    "num": "PH",
+    "floors": 5,
+    "high": 15.5,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 3980,
+    "fbasis": "开放图估算",
+    "gfa": 16900,
+    "gfabasis": "估算建面（基底×5层折算）",
+    "notes": "荷里路德公园路 18 号，波洛克园区北端核心楼群",
+    "oids": [
+      "W27279505"
+    ],
+    "shape": "W27279505 v · ",
+    "cx": -3.170885,
+    "cy": 55.940669,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/27279505"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/27279505"
+    ]
+  },
+  {
+    "id": "E62",
+    "school": "爱丁堡大学",
+    "name": "John McIntyre Conference Centre",
+    "name_cn": "约翰·麦金泰尔会议与餐饮中心",
+    "short": "John McIntyre Conference Centre",
+    "area": "波洛克宿舍区",
+    "type": "主楼",
+    "uses": "波洛克宿舍区核心公共食堂（JMCC 餐厅）及大型国际会议会展中心",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "F5",
+    "num": "PH",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2760,
+    "fbasis": "开放图估算",
+    "gfa": 4700,
+    "gfabasis": "估算建面（2层会议餐饮中心）",
+    "notes": "服务波洛克逾 2,000 名住校生日常用餐与全校大型会议",
+    "oids": [
+      "W27279498"
+    ],
+    "shape": "W27279498 v · ",
+    "cx": -3.169695,
+    "cy": 55.939902,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/27279498"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/27279498"
+    ]
+  },
+  {
+    "id": "E63",
+    "school": "爱丁堡大学",
+    "name": "Holland House (Blocks A–D)",
+    "name_cn": "霍兰德公寓楼群（A–D 栋）",
+    "short": "Holland House",
+    "area": "波洛克宿舍区",
+    "type": "主楼",
+    "uses": "波洛克宿舍区四栋联排式本科生套间公寓（包餐制）",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "F6",
+    "num": "PH",
+    "floors": 4,
+    "high": 12.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 3740,
+    "fbasis": "开放图估算",
+    "gfa": 12700,
+    "gfabasis": "估算建面（4栋×3-4层折算）",
+    "notes": "合并 A（615）、B（1,224）、C（662）、D（1,236 ㎡）四栋基底",
+    "oids": [
+      "W27279503",
+      "W27279502",
+      "W223205948",
+      "W223205946"
+    ],
+    "shape": "W27279503 v · ; W27279502 v · ; W223205948 v · ; W223205946 v · ",
+    "cx": -3.169677,
+    "cy": 55.938332,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/27279503",
+      "https://www.openstreetmap.org/way/27279502"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/27279503",
+      "https://www.openstreetmap.org/way/27279502",
+      "https://www.openstreetmap.org/way/223205948",
+      "https://www.openstreetmap.org/way/223205946"
+    ]
+  },
+  {
+    "id": "E64",
+    "school": "爱丁堡大学",
+    "name": "Fraser Court",
+    "name_cn": "弗雷泽庭院公寓",
+    "short": "Fraser Court",
+    "area": "波洛克宿舍区",
+    "type": "主楼",
+    "uses": "波洛克宿舍区南侧自炊式本科生学生公寓",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "F6",
+    "num": "PH",
+    "floors": 3,
+    "high": 9.3,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1610,
+    "fbasis": "开放图估算",
+    "gfa": 4100,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "Dalkeith Road 侧 3 层学生公寓",
+    "oids": [
+      "W27279581"
+    ],
+    "shape": "W27279581 v · ",
+    "cx": -3.170352,
+    "cy": 55.937216,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/27279581"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/27279581"
+    ]
+  },
+  {
+    "id": "E65",
+    "school": "爱丁堡大学",
+    "name": "South Hall & Salisbury Green (The Scott)",
+    "name_cn": "南厅与斯科特校办酒店",
+    "short": "South Hall & Salisbury Green",
+    "area": "波洛克宿舍区",
+    "type": "主楼",
+    "uses": "波洛克南侧活动礼堂、校办学术酒店（The Scott & The Scholar）及接待设施",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "F6",
+    "num": "PH",
+    "floors": 3,
+    "high": 9.3,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 3080,
+    "fbasis": "开放图估算",
+    "gfa": 7850,
+    "gfabasis": "估算建面（3栋×3层折算）",
+    "notes": "合并 South Hall（1,232）、The Scott（1,014）及 The Scholar（838 ㎡）",
+    "oids": [
+      "W223205954",
+      "W27279524",
+      "W27279529"
+    ],
+    "shape": "W223205954 v · ; W27279524 v · ; W27279529 v · ",
+    "cx": -3.170855,
+    "cy": 55.938215,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/223205954",
+      "https://www.openstreetmap.org/way/27279524"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/223205954",
+      "https://www.openstreetmap.org/way/27279524",
+      "https://www.openstreetmap.org/way/27279529"
+    ]
+  },
+  {
+    "id": "E66",
+    "school": "爱丁堡大学",
+    "name": "Pollock Towers (Turner/Grant/Lee/Baird/Ewing)",
+    "name_cn": "波洛克五座塔楼宿舍群",
+    "short": "Pollock Towers",
+    "area": "波洛克宿舍区",
+    "type": "主楼",
+    "uses": "波洛克经典现代主义五栋高层本科宿舍（Turner 7层、Grant 6层、Lee/Baird/Ewing 各 5 层）",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "F5",
+    "num": "PH",
+    "floors": 6,
+    "high": 18.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 4330,
+    "fbasis": "开放图估算",
+    "gfa": 20600,
+    "gfabasis": "估算建面（5座5–7层宿舍折算）",
+    "notes": "五栋合计基底 4,330 ㎡，构成亚瑟王座山脚标志性宿舍天际线",
+    "oids": [
+      "W27595664",
+      "W27279541",
+      "W27595670",
+      "W27595673",
+      "W27595689"
+    ],
+    "shape": "W27595664 v · ; W27279541 v · ; W27595670 v · ; W27595673 v · ; W27595689 v · ",
+    "cx": -3.169597,
+    "cy": 55.939644,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/27595664",
+      "https://www.openstreetmap.org/way/27279541"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/27595664",
+      "https://www.openstreetmap.org/way/27279541",
+      "https://www.openstreetmap.org/way/27595670",
+      "https://www.openstreetmap.org/way/27595673",
+      "https://www.openstreetmap.org/way/27595689"
+    ]
+  },
+  {
+    "id": "E67",
+    "school": "爱丁堡大学",
+    "name": "John Burnett House & St Leonard's Hall",
+    "name_cn": "约翰·伯内特公寓与圣伦纳德楼",
+    "short": "John Burnett House & St Leonard's Hall",
+    "area": "波洛克宿舍区",
+    "type": "主楼",
+    "uses": "波洛克本科生公寓（John Burnett）与历史维多利亚庄园接待/会议楼（St Leonard's Hall）",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "E",
+    "cell": "F5",
+    "num": "PH",
+    "floors": 4,
+    "high": 12.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1480,
+    "fbasis": "开放图估算",
+    "gfa": 5000,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "两栋合计基底 1,476 ㎡",
+    "oids": [
+      "W88221971",
+      "W88370481"
+    ],
+    "shape": "W88221971 v · ; W88370481 v · ",
+    "cx": -3.171087,
+    "cy": 55.939633,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/88221971",
+      "https://www.openstreetmap.org/way/88370481"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/88221971",
+      "https://www.openstreetmap.org/way/88370481"
+    ]
+  },
+  {
+    "id": "E68",
+    "school": "爱丁堡大学",
+    "name": "James Clerk Maxwell Building (JCMB)",
+    "name_cn": "麦克斯韦大楼（数理主楼）",
+    "short": "James Clerk Maxwell Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "数学学院与物理天文学院总部，国王建筑群最大单体教学科研综合楼（最高 8 层）",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "19",
+    "floors": 6,
+    "high": 21.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 8270,
+    "fbasis": "开放图估算",
+    "gfa": 38000,
+    "gfabasis": "估算建面（阶梯式5–8层折算）",
+    "notes": "单层总基底 8,270 ㎡，呈高低错落 5–8 层结构，等效约 5.4 层",
+    "oids": [
+      "W23814926"
+    ],
+    "shape": "W23814926 v · ",
+    "cx": -3.174072,
+    "cy": 55.921787,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814926"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814926"
+    ]
+  },
+  {
+    "id": "E69",
+    "school": "爱丁堡大学",
+    "name": "Joseph Black Building",
+    "name_cn": "约瑟夫·布莱克大楼（化学学院）",
+    "short": "Joseph Black Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "化学学院主教学与实验大楼，1920 年奠基的国王建筑群首座历史建筑",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "33",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 7070,
+    "fbasis": "开放图估算",
+    "gfa": 18000,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "含多处通风实验翼与地下层，基底 7,080 ㎡",
+    "oids": [
+      "W23814932"
+    ],
+    "shape": "W23814932 v · ",
+    "cx": -3.176008,
+    "cy": 55.923707,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814932"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814932"
+    ]
+  },
+  {
+    "id": "E70",
+    "school": "爱丁堡大学",
+    "name": "The Nucleus",
+    "name_cn": "核芯教学与学生枢纽（Nucleus）",
+    "short": "The Nucleus",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "国王建筑群核心公共教学与社交中枢，含大型阶梯教室、化学教学实验室与咖啡中庭",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "38",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2620,
+    "fbasis": "开放图估算",
+    "gfa": 8130,
+    "gfabasis": "官方/建筑师公开总建面 GIA",
+    "notes": "Sheppard Robson 设计，2023 年启用，官方公布 8,130 ㎡，获苏格兰建筑大奖",
+    "oids": [
+      "W997035512"
+    ],
+    "shape": "W997035512 v · ",
+    "cx": -3.174358,
+    "cy": 55.92298,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/997035512"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/997035512"
+    ]
+  },
+  {
+    "id": "E71",
+    "school": "爱丁堡大学",
+    "name": "The Noreen and Kenneth Murray Library",
+    "name_cn": "默里理工图书馆",
+    "short": "The Noreen and Kenneth Murray Library",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "科学与工程学院（CSE）专属 4 层校园图书馆、自习与数字学习中心",
+    "cat": "文博",
+    "sub": "图书",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "35",
+    "floors": 4,
+    "high": 16.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 670,
+    "fbasis": "开放图估算",
+    "gfa": 1950,
+    "gfabasis": "官方/建筑师公开总建面",
+    "notes": "官方公布建筑面积 1,950 ㎡，紧邻 Nucleus 西侧",
+    "oids": [
+      "W220228444"
+    ],
+    "shape": "W220228444 v · ",
+    "cx": -3.174921,
+    "cy": 55.922909,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/220228444"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/220228444"
+    ]
+  },
+  {
+    "id": "E72",
+    "school": "爱丁堡大学",
+    "name": "KB House (EUSA)",
+    "name_cn": "国王建筑群学生中心（KB House）",
+    "short": "KB House",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "理工校区学生会大楼，提供食堂、健身房、社团空间及学生活动大厅",
+    "cat": "生活",
+    "sub": "活动",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "36",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1740,
+    "fbasis": "开放图估算",
+    "gfa": 2950,
+    "gfabasis": "估算建面（基底×2层折算）",
+    "notes": "紧邻国王建筑群广场（KB Square）",
+    "oids": [
+      "W90994123"
+    ],
+    "shape": "W90994123 v · ",
+    "cx": -3.174812,
+    "cy": 55.923462,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/90994123"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/90994123"
+    ]
+  },
+  {
+    "id": "E73",
+    "school": "爱丁堡大学",
+    "name": "Grant Institute",
+    "name_cn": "格兰特地质与地球科学楼",
+    "short": "Grant Institute",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "地球科学学院地质、地球物理与气候研究实验室及地质博物馆",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "37",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 3220,
+    "fbasis": "开放图估算",
+    "gfa": 8200,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "West Mains Rd 南侧核心科研楼，基底 3,220 ㎡",
+    "oids": [
+      "W23814942"
+    ],
+    "shape": "W23814942 v · ",
+    "cx": -3.174426,
+    "cy": 55.923915,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814942"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814942"
+    ]
+  },
+  {
+    "id": "E74",
+    "school": "爱丁堡大学",
+    "name": "Sanderson Building",
+    "name_cn": "桑德森工程楼",
+    "short": "Sanderson Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "工程学院总部大楼，涵盖机械、土木与化学工程教学、讲堂及学院行政",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "7",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2900,
+    "fbasis": "开放图估算",
+    "gfa": 7400,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "Robert Stevenson Rd 西侧，基底 2,900 ㎡",
+    "oids": [
+      "W23814938"
+    ],
+    "shape": "W23814938 v · ",
+    "cx": -3.171928,
+    "cy": 55.923018,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814938"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814938"
+    ]
+  },
+  {
+    "id": "E75",
+    "school": "爱丁堡大学",
+    "name": "Fleeming Jenkin Building",
+    "name_cn": "弗莱明·詹金工程楼",
+    "short": "Fleeming Jenkin Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "电子电气与机械工程实验室、洁净室与工程教学楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "12",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1890,
+    "fbasis": "开放图估算",
+    "gfa": 4800,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "工程学院核心区中部",
+    "oids": [
+      "W23814936"
+    ],
+    "shape": "W23814936 v · ",
+    "cx": -3.172308,
+    "cy": 55.922391,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814936"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814936"
+    ]
+  },
+  {
+    "id": "E76",
+    "school": "爱丁堡大学",
+    "name": "Engineering Forum",
+    "name_cn": "工程论坛新大楼（Engineering Forum）",
+    "short": "Engineering Forum",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "2026 年校图新增旗舰工程大楼，集大型工程制造工坊、跨学科实验室与学院门户于一体",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "41",
+    "floors": 5,
+    "high": 18.0,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1470,
+    "fbasis": "开放图估算",
+    "gfa": 6500,
+    "gfabasis": "官方/设计院公开总建面",
+    "notes": "BDP 设计，官方公布建筑面积 6,500 ㎡，位于 Alexander Crum Brown Rd",
+    "oids": [
+      "W6175649"
+    ],
+    "shape": "W6175649 v · ",
+    "cx": -3.177401,
+    "cy": 55.922378,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/6175649"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/6175649"
+    ]
+  },
+  {
+    "id": "E77",
+    "school": "爱丁堡大学",
+    "name": "Peter Wilson Building (SRUC)",
+    "name_cn": "彼得·威尔逊楼（苏格兰农村学院）",
+    "short": "Peter Wilson Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "农业、环境与农村可持续发展教学科研大楼（与 SRUC 合作共建）",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "22",
+    "floors": 4,
+    "high": 14.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 4090,
+    "fbasis": "开放图估算",
+    "gfa": 13900,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "国王建筑群西南区大型 4 层楼宇，基底 4,090 ㎡",
+    "oids": [
+      "W240052945"
+    ],
+    "shape": "W240052945 v · ",
+    "cx": -3.176686,
+    "cy": 55.921639,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/240052945"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/240052945"
+    ]
+  },
+  {
+    "id": "E78",
+    "school": "爱丁堡大学",
+    "name": "Ashworth Laboratories (incl. Ashworth 2 & 3)",
+    "name_cn": "阿什沃斯生物实验室群",
+    "short": "Ashworth Laboratories",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "生物科学学院动物学、生态学与进化生物学教学科研楼群及自然史馆藏",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "1",
+    "floors": 3,
+    "high": 10.8,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2700,
+    "fbasis": "开放图估算",
+    "gfa": 8550,
+    "gfabasis": "估算建面（1/2/3号楼分层折算）",
+    "notes": "合并 Ashworth 主楼（1,723）、Ashworth 2（629，5 层）及 Ashworth 3（346 ㎡，6 层）",
+    "oids": [
+      "W23814943",
+      "W957830896",
+      "W957830895"
+    ],
+    "shape": "W23814943 v · ; W957830896 v · ; W957830895 v · ",
+    "cx": -3.172546,
+    "cy": 55.923593,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814943",
+      "https://www.openstreetmap.org/way/957830896"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814943",
+      "https://www.openstreetmap.org/way/957830896",
+      "https://www.openstreetmap.org/way/957830895"
+    ]
+  },
+  {
+    "id": "E79",
+    "school": "爱丁堡大学",
+    "name": "Murchison House",
+    "name_cn": "默奇森楼（校区运营与计算中心）",
+    "short": "Murchison House",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "理工校区综合教学支持、校际班车总站、IT 支持与行政办公楼",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "30",
+    "floors": 5,
+    "high": 18.0,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2480,
+    "fbasis": "开放图估算",
+    "gfa": 10500,
+    "gfabasis": "估算建面（基底×5层折算）",
+    "notes": "国王建筑群西北角 5 层综合楼，原英国地质调查局苏格兰总部",
+    "oids": [
+      "W23814916"
+    ],
+    "shape": "W23814916 v · ",
+    "cx": -3.179112,
+    "cy": 55.924147,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814916"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814916"
+    ]
+  },
+  {
+    "id": "E80",
+    "school": "爱丁堡大学",
+    "name": "Roger Land Building",
+    "name_cn": "罗杰·兰德生命科学楼",
+    "short": "Roger Land Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "英国哺乳动物合成生物学中心、表观遗传学与定量生物科学研究大楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "23",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2020,
+    "fbasis": "开放图估算",
+    "gfa": 5150,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "原进化生物楼改造，扣中庭基底 2,020 ㎡",
+    "oids": [
+      "R6263182"
+    ],
+    "shape": "R6263182 v · ",
+    "cx": -3.176609,
+    "cy": 55.922183,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/6263182"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/6263182"
+    ]
+  },
+  {
+    "id": "E81",
+    "school": "爱丁堡大学",
+    "name": "FloWave Ocean Energy Research Facility",
+    "name_cn": "FloWave 海洋能波浪水池实验室",
+    "short": "FloWave Ocean Energy Research Facility",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "世界领先的 25 米直径全向造波造流海洋可再生能源实验水池",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "25",
+    "floors": 2,
+    "high": 7.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1500,
+    "fbasis": "开放图估算",
+    "gfa": 2200,
+    "gfabasis": "估算建面（大跨度水池大厅）",
+    "notes": "Max Born Crescent 西侧专用大跨度实验大厅",
+    "oids": [
+      "W240052944"
+    ],
+    "shape": "W240052944 v · ",
+    "cx": -3.178672,
+    "cy": 55.922074,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/240052944"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/240052944"
+    ]
+  },
+  {
+    "id": "E82",
+    "school": "爱丁堡大学",
+    "name": "Daniel Rutherford Building",
+    "name_cn": "丹尼尔·卢瑟福植物科学楼",
+    "short": "Daniel Rutherford Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "分子植物科学研究所实验楼，涵盖光合作用、作物基因与温室研究",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "15",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1500,
+    "fbasis": "开放图估算",
+    "gfa": 3850,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "国王建筑群东南部生物区",
+    "oids": [
+      "W23814931"
+    ],
+    "shape": "W23814931 v · ",
+    "cx": -3.170701,
+    "cy": 55.921992,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814931"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814931"
+    ]
+  },
+  {
+    "id": "E83",
+    "school": "爱丁堡大学",
+    "name": "Scottish Microelectronics Centre",
+    "name_cn": "苏格兰微电子中心（SMC）",
+    "short": "Scottish Microelectronics Centre",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "半导体微纳加工洁净室、光子集成与微机电（MEMS）产学研平台",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "24",
+    "floors": 4,
+    "high": 15.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1450,
+    "fbasis": "开放图估算",
+    "gfa": 4900,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "紧邻工程论坛西侧",
+    "oids": [
+      "W23814921"
+    ],
+    "shape": "W23814921 v · ",
+    "cx": -3.177796,
+    "cy": 55.922146,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814921"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814921"
+    ]
+  },
+  {
+    "id": "E84",
+    "school": "爱丁堡大学",
+    "name": "Christina Miller Building",
+    "name_cn": "克里斯蒂娜·米勒化学科研楼",
+    "short": "Christina Miller Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "合成化学、催化材料与分子科学现代化科研实验楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "34",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1410,
+    "fbasis": "开放图估算",
+    "gfa": 3600,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "紧邻约瑟夫·布莱克大楼南侧",
+    "oids": [
+      "W124773056"
+    ],
+    "shape": "W124773056 v · ",
+    "cx": -3.176195,
+    "cy": 55.92289,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/124773056"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/124773056"
+    ]
+  },
+  {
+    "id": "E85",
+    "school": "爱丁堡大学",
+    "name": "Michael Swann Building",
+    "name_cn": "迈克尔·斯旺细胞生物学楼",
+    "short": "Michael Swann Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "细胞生物学、结构生物学与分子植物科学 7 层塔式科研楼（含底楼大讲堂）",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "18",
+    "floors": 7,
+    "high": 26.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1320,
+    "fbasis": "开放图估算",
+    "gfa": 7850,
+    "gfabasis": "估算建面（基底×7层折算）",
+    "notes": "生物区标志性 7 层科研高楼",
+    "oids": [
+      "W23814929"
+    ],
+    "shape": "W23814929 v · ",
+    "cx": -3.171802,
+    "cy": 55.921488,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814929"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814929"
+    ]
+  },
+  {
+    "id": "E86",
+    "school": "爱丁堡大学",
+    "name": "Waddington Building",
+    "name_cn": "沃丁顿系统生物学楼",
+    "short": "Waddington Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "合成与系统生物学中心（SynthSys）及生物信息学科研实验楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "16",
+    "floors": 4,
+    "high": 15.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1080,
+    "fbasis": "开放图估算",
+    "gfa": 3650,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "国王建筑群东南端现代化生物科研楼",
+    "oids": [
+      "W223210475"
+    ],
+    "shape": "W223210475 v · ",
+    "cx": -3.170077,
+    "cy": 55.921601,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/223210475"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/223210475"
+    ]
+  },
+  {
+    "id": "E87",
+    "school": "爱丁堡大学",
+    "name": "Alrick & Faraday Buildings",
+    "name_cn": "奥尔里克与法拉第工程楼",
+    "short": "Alrick & Faraday Buildings",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "电气工程、数字通信、机器人与人工智能工程实验室群",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "11/10",
+    "floors": 5,
+    "high": 19.0,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1280,
+    "fbasis": "开放图估算",
+    "gfa": 5200,
+    "gfabasis": "估算建面（基底×4–5层折算）",
+    "notes": "合并 Alrick（963 ㎡，5 层）与 Faraday（319 ㎡，4 层）",
+    "oids": [
+      "W23814935",
+      "W130699877"
+    ],
+    "shape": "W23814935 v · ; W130699877 v · ",
+    "cx": -3.171752,
+    "cy": 55.922225,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814935",
+      "https://www.openstreetmap.org/way/130699877"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814935",
+      "https://www.openstreetmap.org/way/130699877"
+    ]
+  },
+  {
+    "id": "E88",
+    "school": "爱丁堡大学",
+    "name": "Crew Building, Lab & Annex",
+    "name_cn": "克鲁地球与环境科学楼群",
+    "short": "Crew Building, Lab & Annex",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "大气环境、水文地理与生态科学实验室及办公组团（含 UK Biochar 相邻）",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "26/27/29",
+    "floors": 2,
+    "high": 7.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1780,
+    "fbasis": "开放图估算",
+    "gfa": 3650,
+    "gfabasis": "估算建面（三栋分层折算）",
+    "notes": "合并 Crew 主楼（760，3层）、Crew Lab（549，1层）与 Annex（474 ㎡，1层）",
+    "oids": [
+      "W23814919",
+      "W23814920",
+      "W60806932"
+    ],
+    "shape": "W23814919 v · ; W23814920 v · ; W60806932 v · ",
+    "cx": -3.177924,
+    "cy": 55.923137,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814919",
+      "https://www.openstreetmap.org/way/23814920"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814919",
+      "https://www.openstreetmap.org/way/23814920",
+      "https://www.openstreetmap.org/way/60806932"
+    ]
+  },
+  {
+    "id": "E89",
+    "school": "爱丁堡大学",
+    "name": "Erskine Williamson Building (CSEC)",
+    "name_cn": "厄斯金·威廉姆森楼（极端条件科学中心）",
+    "short": "Erskine Williamson Building",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "极端高压低温物理、材料与行星科学交叉研究实验中心",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "20",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 720,
+    "fbasis": "开放图估算",
+    "gfa": 1850,
+    "gfabasis": "估算建面（基底×3层折算）",
+    "notes": "紧邻麦克斯韦大楼西南侧",
+    "oids": [
+      "W23814925"
+    ],
+    "shape": "W23814925 v · ",
+    "cx": -3.17453,
+    "cy": 55.921409,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814925"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814925"
+    ]
+  },
+  {
+    "id": "E90",
+    "school": "爱丁堡大学",
+    "name": "Hudson Beare Building & Lecture Theatre",
+    "name_cn": "哈德逊·比尔楼与阶梯教室",
+    "short": "Hudson Beare Building & Lecture Theatre",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "工程学院本科教学中心、阶梯教室及工程设计项目空间",
+    "cat": "教学",
+    "sub": "教学",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "8/9",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 940,
+    "fbasis": "开放图估算",
+    "gfa": 1450,
+    "gfabasis": "估算建面（低层教学楼群）",
+    "notes": "合并主体楼（675 ㎡）与阶梯厅（262 ㎡）",
+    "oids": [
+      "W421469815",
+      "W130699878"
+    ],
+    "shape": "W421469815 v · ; W130699878 v · ",
+    "cx": -3.171196,
+    "cy": 55.922483,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/421469815",
+      "https://www.openstreetmap.org/way/130699878"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/421469815",
+      "https://www.openstreetmap.org/way/130699878"
+    ]
+  },
+  {
+    "id": "E91",
+    "school": "爱丁堡大学",
+    "name": "John Murray, March & Mary Brück Buildings",
+    "name_cn": "约翰·默里、马奇与玛丽·布吕克楼群",
+    "short": "John Murray, March & Mary Brück Buildings",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "地球与海洋科学研究、天体化学及跨学科科学教学科研楼群",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "2/3/4",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1620,
+    "fbasis": "开放图估算",
+    "gfa": 3850,
+    "gfabasis": "估算建面（三栋分层折算）",
+    "notes": "合并 John Murray（675）、March（369）与 Mary Brück（582 ㎡，4层）",
+    "oids": [
+      "W158292470",
+      "W957830894",
+      "W309481224"
+    ],
+    "shape": "W158292470 v · ; W957830894 v · ; W309481224 v · ",
+    "cx": -3.173057,
+    "cy": 55.92337,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/158292470",
+      "https://www.openstreetmap.org/way/957830894"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/158292470",
+      "https://www.openstreetmap.org/way/957830894",
+      "https://www.openstreetmap.org/way/309481224"
+    ]
+  },
+  {
+    "id": "E92",
+    "school": "爱丁堡大学",
+    "name": "Ag. Bell, Rankine, Muir & Structures Lab",
+    "name_cn": "贝尔、兰金、缪尔与工程结构实验楼群",
+    "short": "Ag. Bell, Rankine, Muir & Structures Lab",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "电子工程、岩土与土木结构力学、水力学重型试验大厅与实验室",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "5/6/13/14",
+    "floors": 3,
+    "high": 11.4,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1790,
+    "fbasis": "开放图估算",
+    "gfa": 4200,
+    "gfabasis": "估算建面（四栋工程楼折算）",
+    "notes": "工程学院中部核心 4 栋试验楼（合计基底 1,790 ㎡）",
+    "oids": [
+      "W23814937",
+      "W643091871",
+      "W23814940",
+      "W23814939"
+    ],
+    "shape": "W23814937 v · ; W643091871 v · ; W23814940 v · ; W23814939 v · ",
+    "cx": -3.172957,
+    "cy": 55.922619,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/23814937",
+      "https://www.openstreetmap.org/way/643091871"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/23814937",
+      "https://www.openstreetmap.org/way/643091871",
+      "https://www.openstreetmap.org/way/23814940",
+      "https://www.openstreetmap.org/way/23814939"
+    ]
+  },
+  {
+    "id": "E93",
+    "school": "爱丁堡大学",
+    "name": "West Mains Student Accom. & Arcadia Nursery",
+    "name_cn": "西梅因斯研究生公寓与托儿所",
+    "short": "West Mains Student Accom. & Arcadia Nursery",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "国王建筑群北缘研究生公寓（1,147 ㎡）及大学附属 Arcadia 托儿所（796 ㎡）",
+    "cat": "生活",
+    "sub": "住宿",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "31/32",
+    "floors": 3,
+    "high": 9.3,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1940,
+    "fbasis": "开放图估算",
+    "gfa": 3700,
+    "gfabasis": "估算建面（公寓3层+托儿所1层）",
+    "notes": "紧邻 West Mains Road 北侧入口",
+    "oids": [
+      "W60806923",
+      "W305133333"
+    ],
+    "shape": "W60806923 v · ; W305133333 v · ",
+    "cx": -3.177372,
+    "cy": 55.924294,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/60806923",
+      "https://www.openstreetmap.org/way/305133333"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/60806923",
+      "https://www.openstreetmap.org/way/305133333"
+    ]
+  },
+  {
+    "id": "E94",
+    "school": "爱丁堡大学",
+    "name": "Estates Hub, MEP Building & Glasshouse",
+    "name_cn": "理工校区基建枢纽、能源站与温室",
+    "short": "Estates Hub, MEP Building & Glasshouse",
+    "area": "国王建筑群",
+    "type": "主楼",
+    "uses": "校区能源机电中心（MEP）、校园后勤维护枢纽及植物科研玻璃温室",
+    "cat": "行政",
+    "sub": "行政",
+    "added": false,
+    "partner": false,
+    "site": "K",
+    "cell": "国王建筑群",
+    "num": "21/40/39",
+    "floors": 2,
+    "high": 7.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 1460,
+    "fbasis": "开放图估算",
+    "gfa": 2350,
+    "gfabasis": "估算建面（配套设施折算）",
+    "notes": "三处校区保障与实验温室配套设施",
+    "oids": [
+      "W421460625",
+      "W643091866",
+      "W60806925"
+    ],
+    "shape": "W421460625 v · ; W643091866 v · ; W60806925 v · ",
+    "cx": -3.172088,
+    "cy": 55.921252,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/421460625",
+      "https://www.openstreetmap.org/way/643091866"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/421460625",
+      "https://www.openstreetmap.org/way/643091866",
+      "https://www.openstreetmap.org/way/60806925"
+    ]
+  },
+  {
+    "id": "E95",
+    "school": "爱丁堡大学",
+    "name": "The Chancellor's Building",
+    "name_cn": "校监医学大楼（医学院主楼）",
+    "short": "The Chancellor's Building",
+    "area": "生物医学园区",
+    "type": "主楼",
+    "uses": "爱丁堡大学医学院临床教学与科研总部，含医学图书馆、大讲堂及临床技能中心",
+    "cat": "医疗",
+    "sub": "医学",
+    "added": false,
+    "partner": false,
+    "site": "Q",
+    "cell": "生物医学园区",
+    "num": "3",
+    "floors": 4,
+    "high": 15.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 6280,
+    "fbasis": "开放图估算",
+    "gfa": 21350,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "紧贴爱丁堡皇家医院西侧，基底 6,280 ㎡",
+    "oids": [
+      "W9523541"
+    ],
+    "shape": "W9523541 v · ",
+    "cx": -3.137098,
+    "cy": 55.922216,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/9523541"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/9523541"
+    ]
+  },
+  {
+    "id": "E96",
+    "school": "爱丁堡大学",
+    "name": "Queen's Medical Research Institute (QMRI)",
+    "name_cn": "女王医学研究所（含影像中心）",
+    "short": "Queen's Medical Research Institute",
+    "area": "生物医学园区",
+    "type": "主楼",
+    "uses": "心血管科学、炎症研究、生殖健康及爱丁堡医学影像核心综合科研大楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "Q",
+    "cell": "生物医学园区",
+    "num": "2/1",
+    "floors": 4,
+    "high": 15.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 5650,
+    "fbasis": "开放图估算",
+    "gfa": 19200,
+    "gfabasis": "估算建面（基底×4层折算）",
+    "notes": "Little France Crescent 47 号，基底 5,650 ㎡",
+    "oids": [
+      "W282764200"
+    ],
+    "shape": "W282764200 v · ",
+    "cx": -3.139222,
+    "cy": 55.922093,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/282764200"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/282764200"
+    ]
+  },
+  {
+    "id": "E97",
+    "school": "爱丁堡大学",
+    "name": "Institute for Regeneration and Repair (North & South)",
+    "name_cn": "再生与修复研究所（南北双楼）",
+    "short": "Institute for Regeneration and Repair",
+    "area": "生物医学园区",
+    "type": "主楼",
+    "uses": "苏格兰再生医学中心（SCRM）与炎症/组织修复双栋旗舰生命科学研究所",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "Q",
+    "cell": "生物医学园区",
+    "num": "6",
+    "floors": 4,
+    "high": 15.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 7310,
+    "fbasis": "开放图估算",
+    "gfa": 18100,
+    "gfabasis": "官方公开建面（南楼9,000+北楼9,100㎡）",
+    "notes": "南楼（原 SCRM，公开 9,000 ㎡）+ 2023 年新建北楼（规划公开 9,100 ㎡）",
+    "oids": [
+      "R12659527",
+      "W622102460"
+    ],
+    "shape": "R12659527 v · ; W622102460 v · ",
+    "cx": -3.130396,
+    "cy": 55.921104,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/12659527",
+      "https://www.openstreetmap.org/way/622102460"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/12659527",
+      "https://www.openstreetmap.org/way/622102460"
+    ]
+  },
+  {
+    "id": "E98",
+    "school": "爱丁堡大学",
+    "name": "Usher Building (Usher Institute)",
+    "name_cn": "厄舍大楼（人口健康与医学数据研究院）",
+    "short": "Usher Building",
+    "area": "生物医学园区",
+    "type": "主楼",
+    "uses": "公共卫生、医学信息学、全球健康与数据驱动医疗创新旗舰科研教学大楼",
+    "cat": "科研",
+    "sub": "科研",
+    "added": false,
+    "partner": false,
+    "site": "Q",
+    "cell": "生物医学园区",
+    "num": "7",
+    "floors": 4,
+    "high": 15.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 2610,
+    "fbasis": "开放图估算",
+    "gfa": 11000,
+    "gfabasis": "官方/承建商公开总建面",
+    "notes": "2024 年竣工启用，承建商公开内部面积约 11,000 ㎡（毛面积约 13,500 ㎡）",
+    "oids": [
+      "W1240418517"
+    ],
+    "shape": "W1240418517 v · ",
+    "cx": -3.130756,
+    "cy": 55.919137,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/1240418517"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/1240418517"
+    ]
+  },
+  {
+    "id": "E99",
+    "school": "爱丁堡大学",
+    "name": "Anne Rowling Regenerative Neurology Clinic",
+    "name_cn": "安妮·罗琳再生神经病学诊所",
+    "short": "Anne Rowling Regenerative Neurology Clinic",
+    "area": "生物医学园区",
+    "type": "主楼",
+    "uses": "神经退行性疾病（多发性硬化、运动神经元病等）转化临床研究与诊疗中心",
+    "cat": "医疗",
+    "sub": "医学",
+    "added": false,
+    "partner": false,
+    "site": "Q",
+    "cell": "生物医学园区",
+    "num": "4",
+    "floors": 2,
+    "high": 7.6,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 580,
+    "fbasis": "开放图估算",
+    "gfa": 1000,
+    "gfabasis": "估算建面（2层临床研究诊所）",
+    "notes": "由 J.K. 罗琳捐赠设立，位于校监医学楼南侧",
+    "oids": [
+      "W621962572"
+    ],
+    "shape": "W621962572 v · ",
+    "cx": -3.137571,
+    "cy": 55.921915,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/way/621962572"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/way/621962572"
+    ]
+  },
+  {
+    "id": "E100",
+    "school": "爱丁堡大学",
+    "name": "Royal Infirmary of Edinburgh & RHCYP (NHS Partner)",
+    "name_cn": "爱丁堡皇家医院与儿童医院（NHS 合作教学医院）",
+    "short": "Royal Infirmary of Edinburgh & RHCYP",
+    "area": "生物医学园区（合作医院）",
+    "type": "合作医院",
+    "uses": "NHS Lothian 旗舰急性教学医院、辛普森妇产中心及皇家儿童医院，承担爱大临床实习（非校有产权）",
+    "cat": "医疗",
+    "sub": "医学",
+    "added": false,
+    "partner": true,
+    "site": "Q",
+    "cell": "生物医学园区",
+    "num": "RIE",
+    "floors": 4,
+    "high": 15.2,
+    "hbasis": "层数结合 OpenStreetMap 属性与建筑资料校准估算。",
+    "val": 50190,
+    "fbasis": "开放图估算",
+    "gfa": 165000,
+    "gfabasis": "估算参考（NHS 医院主体，不计入校有总建面）",
+    "notes": "同曼大 MRI / 哥大 NYP 口径：图面以白色斜线标示，独立核算不计入校有面积",
+    "oids": [
+      "R2378",
+      "R18794194",
+      "W40558304",
+      "R8634177"
+    ],
+    "shape": "R2378 v · ; R18794194 v · ; W40558304 v · ; R8634177 v · ",
+    "cx": -3.136056,
+    "cy": 55.922251,
+    "sources": [
+      "https://www.ed.ac.uk/sites/default/files/2026-10/Campus%20maps.pdf",
+      "https://www.ed.ac.uk/maps/maps",
+      "https://www.openstreetmap.org/relation/2378",
+      "https://www.openstreetmap.org/relation/18794194"
+    ],
+    "edges": [
+      "https://www.openstreetmap.org/relation/2378",
+      "https://www.openstreetmap.org/relation/18794194",
+      "https://www.openstreetmap.org/way/40558304",
+      "https://www.openstreetmap.org/relation/8634177"
+    ]
+  }
+]

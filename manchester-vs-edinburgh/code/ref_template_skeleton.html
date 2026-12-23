@@ -1,0 +1,1250 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>两校校园平面地图对比 · 曼彻斯特大学 / 哥伦比亚大学</title>
+<style>
+:root {
+  --paper: #F6F3EC;
+  --card: #FCFBF7;
+  --surface: #EFECE3;
+  --ink: #1C2A35;
+  --sub: #4B5D69;
+  --muted: #6C7D87;
+  --rule: #D3CCC0;
+  --rule-strong: #B4AC9E;
+  --uom: #6B4E91;
+  --uom-soft: #EDE7F4;
+  --col: #1E6091;
+  --col-soft: #E2EEF7;
+  --shadow: 0 10px 32px rgba(24, 38, 48, 0.12);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--paper); color: var(--ink); font: 14px/1.5 "PingFang SC", "Hiragino Sans GB", "Avenir Next", -apple-system, sans-serif; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+button, input, select { font: inherit; color: inherit; }
+a { color: #1A5982; text-underline-offset: 3px; text-decoration-color: #9CC0D8; }
+button {
+  background: var(--card); border: 1px solid var(--rule); border-radius: 6px;
+  padding: 6px 11px; cursor: pointer; white-space: nowrap;
+  display: inline-flex; align-items: center; gap: 6px; font-weight: 500;
+}
+button:hover { background: #F0ECE2; border-color: #A6B2B4; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--col); outline-offset: 2px; }
+button:disabled { opacity: .38; pointer-events: none; }
+button[aria-pressed="true"] { background: var(--col-soft); border-color: #82B2D4; color: #124469; font-weight: 600; }
+[hidden] { display: none !important; }
+
+.shell { max-width: 1920px; margin: 0 auto; padding: 14px clamp(14px, 2.2vw, 38px) 26px; }
+
+/* Masthead */
+.masthead {
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  padding-bottom: 13px; border-bottom: 2px solid var(--ink); position: relative;
+}
+.masthead::after { content: ""; position: absolute; left: 0; right: 0; bottom: -5px; height: 1px; background: var(--rule-strong); }
+.mh-kicker { font-family: "Avenir Next", sans-serif; font-size: 10.5px; letter-spacing: .16em; color: var(--col); font-weight: 700; text-transform: uppercase; margin-bottom: 3px; }
+.mh-title { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.mh-title h1 { font-family: "Songti SC", "STSong", "PingFang SC", serif; font-size: clamp(22px, 2vw, 31px); font-weight: 700; letter-spacing: .03em; line-height: 1.15; }
+.mh-sub { font-size: 14px; color: var(--sub); font-weight: 500; }
+.mh-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.mode-tabs { display: flex; background: var(--surface); border: 1px solid var(--rule-strong); border-radius: 7px; padding: 2px; gap: 2px; }
+.mode-tabs button { border: 0; background: transparent; padding: 6px 13px; border-radius: 5px; font-size: 13px; color: var(--sub); }
+.mode-tabs button[aria-pressed="true"] { background: var(--ink); color: #FAF8F2; box-shadow: 0 1px 4px rgba(0,0,0,.15); }
+.icon-btn { font-size: 13px; padding: 7px 11px; }
+
+/* KPI Strip */
+.kpi-strip {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+}
+.kpi-card {
+  background: var(--card); border: 1px solid var(--rule); border-radius: 8px;
+  padding: 9px 12px 8px; display: flex; flex-direction: column; gap: 5px;
+}
+.kc-title { font-size: 11.5px; font-weight: 600; color: var(--muted); display: flex; justify-content: space-between; align-items: center; }
+.kc-who { font-size: 10px; font-weight: 500; color: #7C8B94; display: inline-flex; align-items: center; gap: 4px; }
+.kc-who i { width: 6px; height: 6px; border-radius: 50%; display: inline-block; }
+.kc-who .dm { background: var(--uom); }
+.kc-who .dc { background: var(--col); }
+.kc-nums { display: flex; align-items: baseline; justify-content: space-between; gap: 4px; font-variant-numeric: tabular-nums; font-family: "Avenir Next", "PingFang SC", sans-serif; }
+.kc-nums b { font-size: 14.5px; font-weight: 700; white-space: nowrap; }
+.kc-nums b span { font-size: 11px; font-weight: 500; color: var(--muted); margin-left: 2px; }
+.kc-nums .cm { color: var(--uom); }
+.kc-nums .cc { color: var(--col); }
+.kc-nums .vs { font-style: normal; font-size: 11px; color: #9BA5AC; }
+.kc-bars { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.kb-l, .kb-r { height: 5px; background: #E9E4D9; border-radius: 3px; overflow: hidden; display: flex; }
+.kb-l { justify-content: flex-end; }
+.kb-l span { display: block; height: 100%; background: linear-gradient(90deg, #8F70B5, var(--uom)); border-radius: 3px; }
+.kb-r span { display: block; height: 100%; background: linear-gradient(90deg, var(--col), #3A82B5); border-radius: 3px; }
+
+/* Toolbar */
+.toolbar { margin-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.search-wrap { position: relative; flex: 1 1 300px; max-width: 440px; z-index: 30; }
+.search-wrap svg { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); pointer-events: none; color: var(--muted); }
+#q {
+  width: 100%; background: var(--card); border: 1px solid var(--rule-strong); border-radius: 7px;
+  padding: 7px 12px 7px 34px; font-size: 13.5px; color: var(--ink);
+}
+#results {
+  position: absolute; left: 0; right: 0; top: calc(100% + 5px); background: var(--card);
+  border: 1px solid var(--rule-strong); border-radius: 8px; box-shadow: var(--shadow);
+  max-height: 52vh; overflow: auto; padding: 5px;
+}
+#results button { width: 100%; border: 0; text-align: left; justify-content: flex-start; padding: 7px 9px; white-space: normal; border-radius: 5px; }
+#results button:hover { background: var(--surface); }
+#results .rid { font-family: "Avenir Next", sans-serif; font-size: 12px; font-weight: 700; color: var(--muted); min-width: 34px; }
+#results small { display: block; font-size: 11.5px; color: var(--muted); font-weight: 400; }
+#results em { display: block; padding: 12px; color: var(--muted); font-style: normal; text-align: center; }
+
+.tool-group { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.tool-sep { width: 1px; height: 22px; background: var(--rule); margin: 0 3px; }
+.step-btn { padding: 4px 10px; font-size: 17px; line-height: 1.2; font-weight: 600; }
+#zoomOut { font-family: "Avenir Next", sans-serif; font-variant-numeric: tabular-nums; font-size: 13px; font-weight: 700; min-width: 46px; text-align: center; color: var(--ink); }
+.layer-btn { font-size: 12.5px; padding: 5px 9px; }
+
+/* Legend & Category Filter */
+.legend-row {
+  margin-top: 10px; padding: 8px 0 9px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+}
+.legend-btns { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; }
+.leg-btn { border-color: transparent; background: transparent; padding: 4px 8px; font-size: 12.5px; color: var(--sub); }
+.leg-btn:hover { background: var(--surface); border-color: var(--rule); }
+.leg-btn[aria-pressed=true] { background: var(--card); border-color: var(--rule-strong); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,.06); }
+i.sw { width: 12px; height: 12px; border-radius: 3px; border: 1px solid transparent; display: inline-block; flex: none; }
+.leg-meta { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.leg-ctx { display: inline-flex; align-items: center; gap: 5px; }
+.sw-hatch { background: repeating-linear-gradient(-45deg, #BA4472, #BA4472 3px, #FAF8F2 3px, #FAF8F2 5px); border-color: #7D284A; }
+.sw-dm { width: 9px; height: 9px; background: #FAF8F2; border: 1.6px solid #62717A; transform: rotate(45deg); display: inline-block; margin: 0 2px; flex: none; }
+.sw-ring { width: 11px; height: 11px; border-radius: 50%; background: #FAF8F2; border: 2.6px solid #5E8F43; display: inline-block; flex: none; }
+#catSummary { font-weight: 600; color: var(--col); }
+
+/* Paired Landmark Quick Compare Bar */
+.pair-bar { margin-top: 9px; display: flex; align-items: center; gap: 7px; flex-wrap: wrap; font-size: 12.5px; color: var(--sub); }
+.pair-bar-lbl { font-weight: 700; color: var(--ink); margin-right: 2px; }
+.pair-chip { font-size: 12px; padding: 4px 10px; border-radius: 99px; background: var(--card); border: 1px solid var(--rule); color: var(--sub); }
+.pair-chip:hover { border-color: var(--col); color: var(--col); background: var(--col-soft); }
+.pair-chip[aria-pressed=true] { background: var(--ink); color: #FAF8F2; border-color: var(--ink); }
+
+/* Map Grids */
+.stage-pair { margin-top: 12px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(12px, 1.5vw, 24px); }
+.stage-aux { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 896fr) minmax(0, 1000fr); gap: clamp(12px, 1.4vw, 20px); align-items: start; }
+.map-pane {
+  min-width: 0; background: var(--card); border: 1px solid var(--rule-strong);
+  border-radius: 10px; overflow: hidden; box-shadow: 0 3px 14px rgba(28, 42, 53, 0.06);
+  display: flex; flex-direction: column;
+}
+.pane-hd {
+  padding: 10px 15px; border-bottom: 1px solid var(--rule);
+  display: flex; align-items: baseline; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+  background: linear-gradient(180deg, #FDFCF9, #F7F4EC);
+}
+.pane-title { display: flex; align-items: baseline; gap: 9px; }
+.pane-title h2 { font-family: "Songti SC", "STSong", "PingFang SC", serif; font-size: clamp(17px, 1.35vw, 22px); font-weight: 700; }
+.pane-en { font-family: "Baskerville", "Georgia", serif; font-style: italic; font-size: 13px; color: var(--muted); }
+.pane-tag { font-size: 12px; font-weight: 600; color: var(--uom); }
+.map-pane.col-pane .pane-tag { color: var(--col); }
+
+.viewport {
+  position: relative; width: 100%; aspect-ratio: 1 / 1;
+  overflow: hidden; background: #EAE6DC; cursor: grab;
+  user-select: none; -webkit-user-select: none; touch-action: none;
+}
+.map-pane.aux-uk .viewport { aspect-ratio: 896 / 768; }
+.map-pane.aux-col .viewport { aspect-ratio: 1000 / 800; }
+.viewport.grabbing { cursor: grabbing; }
+.viewport.ruler-mode { cursor: crosshair !important; }
+.viewport svg.campus-svg { display: block; width: 100%; height: 100%; font-family: "PingFang SC", "Hiragino Sans GB", "Avenir Next", sans-serif; }
+
+/* SVG Interactive States */
+.campus-svg .layer-ground, .campus-svg .layer-shadows, .campus-svg .layer-context,
+.campus-svg .layer-trees, .campus-svg .layer-grid, .campus-svg .place { pointer-events: none; }
+.campus-svg .building { cursor: pointer; pointer-events: visiblePainted; transition: opacity .15s ease; }
+.campus-svg .mapname { cursor: pointer; pointer-events: all; transition: opacity .15s ease; }
+.campus-svg .building:hover .b-shape { filter: brightness(1.08); stroke: #111F29; stroke-width: 3.2; }
+.campus-svg .building.selected .b-shape { stroke: #111F29; stroke-width: 4.2; filter: drop-shadow(0 0 6px rgba(255,255,255,0.95)); }
+.campus-svg .dim { opacity: 0.12 !important; }
+.campus-svg .leader.dim, .campus-svg .mapname.dim { opacity: 0.06 !important; pointer-events: none; }
+.hide-labels .labelLayer, .hide-labels .place, .hide-labels .liveNames { display: none; }
+.hide-trees .layer-trees { display: none; }
+.hide-shadows .layer-shadows { display: none; }
+.hide-grid .layer-grid { display: none; }
+.hide-halos .layer-halos { display: none; }
+.hide-surr .surrounding-label, .hide-surr .surrounding-leader { display: none; }
+.campus-svg.adaptive .labelLayer { display: none; }
+.campus-svg .liveNames { pointer-events: none; }
+.campus-svg .liveNames .live-pill { pointer-events: all; cursor: pointer; }
+.campus-svg .pin-ring { fill: none; stroke: #111F29; stroke-width: 3.2; pointer-events: none; }
+.campus-svg .pin-core { fill: #FFFFFF; stroke: #111F29; stroke-width: 2.2; pointer-events: none; }
+.campus-svg .ruler-g { pointer-events: none; }
+
+/* HUD Overlays */
+.hud-compass {
+  position: absolute; top: 10px; right: 10px; width: 34px; height: 40px;
+  background: rgba(252, 251, 247, 0.92); border: 1px solid var(--rule-strong);
+  border-radius: 7px; display: flex; align-items: center; justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,.07); pointer-events: none;
+}
+.hud-compass svg { width: 24px; height: 32px; }
+.hud-scale {
+  position: absolute; left: 10px; bottom: 10px;
+  background: rgba(252, 251, 247, 0.93); border: 1px solid var(--rule-strong);
+  border-radius: 5px; padding: 4px 9px; display: flex; align-items: center; gap: 7px;
+  font-family: "Avenir Next", "PingFang SC", sans-serif; font-size: 11.5px; font-weight: 700;
+  color: var(--ink); pointer-events: none; box-shadow: 0 2px 6px rgba(0,0,0,.06);
+}
+.scale-line { display: inline-block; height: 6px; border: 1.5px solid var(--ink); border-top: 0; border-bottom-width: 2px; }
+.hud-ruler-badge {
+  position: absolute; top: 10px; left: 10px;
+  background: rgba(28, 42, 53, 0.94); color: #FAF8F2;
+  padding: 5px 11px; border-radius: 6px; font-size: 12.5px; font-weight: 600;
+  font-variant-numeric: tabular-nums; box-shadow: 0 3px 12px rgba(0,0,0,.18);
+}
+.pane-foot {
+  padding: 8px 14px; border-top: 1px solid var(--rule); background: #F8F5EE;
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+  font-size: 12px; color: var(--sub);
+}
+.pf-span { font-family: "Avenir Next", "PingFang SC", sans-serif; font-weight: 600; color: var(--muted); white-space: nowrap; }
+
+/* 1:1 Overlay Mode */
+.overlay-stage { margin-top: 12px; display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 16px; align-items: start; }
+.overlay-canvas-card { background: var(--card); border: 1px solid var(--rule-strong); border-radius: 10px; overflow: hidden; box-shadow: 0 3px 14px rgba(28, 42, 53, 0.06); }
+.overlay-viewport { position: relative; width: 100%; height: min(74vh, 780px); background: #EFECE3; overflow: hidden; cursor: move; user-select: none; -webkit-user-select: none; touch-action: none; }
+.overlay-viewport svg { display: block; width: 100%; height: 100%; }
+.ov-mono #ovBase .ov-m { fill: #7E4E9E !important; stroke: #47255E; stroke-width: 1.1; }
+.ov-mono #ovTop .ov-c { fill: #1E6091 !important; stroke: #0F3959; stroke-width: 1.1; }
+.overlay-panel { background: var(--card); border: 1px solid var(--rule-strong); border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 13px; }
+.overlay-panel h3 { font-family: "Songti SC", "STSong", "PingFang SC", serif; font-size: 17px; border-bottom: 1px solid var(--rule); padding-bottom: 8px; }
+.ov-desc { font-size: 12.5px; color: var(--sub); line-height: 1.55; }
+.ov-ctrl { display: flex; flex-direction: column; gap: 5px; font-size: 12.5px; }
+.ov-ctrl label { display: flex; justify-content: space-between; font-weight: 600; color: var(--ink); }
+.ov-ctrl.m input[type=range] { width: 100%; accent-color: var(--uom); }
+.ov-ctrl.c input[type=range] { width: 100%; accent-color: var(--col); }
+.ov-presets { display: grid; grid-template-columns: 1fr; gap: 6px; }
+.ov-presets button { justify-content: flex-start; font-size: 12.5px; padding: 7px 10px; }
+.ov-readout { background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 10px; font-size: 12px; color: var(--sub); font-variant-numeric: tabular-nums; }
+.ov-legend { display: flex; gap: 14px; font-size: 12.5px; font-weight: 600; }
+.ov-legend span { display: inline-flex; align-items: center; gap: 6px; }
+.ov-legend i { width: 12px; height: 12px; border-radius: 3px; display: inline-block; }
+
+/* Floating Detail & Pair Cards */
+#readout {
+  position: fixed; right: 20px; bottom: 20px; z-index: 40;
+  width: min(450px, 94vw); max-height: 58vh; overflow: auto;
+  background: var(--card); border: 1px solid var(--rule-strong); border-top: 4px solid var(--accent, var(--col));
+  border-radius: 10px; padding: 15px 18px 16px; box-shadow: var(--shadow);
+}
+#readout .rd-top { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--muted); }
+#readout h3 { font-family: "Songti SC", "STSong", "PingFang SC", serif; font-size: 19px; margin: 5px 0 6px; color: var(--ink); }
+#readout .rd-use { font-size: 13.5px; color: var(--ink); line-height: 1.5; }
+#readout .rd-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 10px 0; padding: 9px 0; border-block: 1px solid var(--rule); }
+#readout .rd-metrics div small { display: block; font-size: 11px; color: var(--muted); }
+#readout .rd-metrics div b { font-family: "Avenir Next", "PingFang SC", sans-serif; font-size: 14px; color: var(--ink); font-variant-numeric: tabular-nums; }
+#readout .rd-note { font-size: 12px; color: var(--sub); line-height: 1.5; margin-top: 6px; }
+#readout .rd-links { display: flex; flex-wrap: wrap; gap: 8px 14px; margin-top: 10px; font-size: 12px; }
+.close-x { padding: 1px 8px; font-size: 18px; line-height: 22px; border-color: transparent; background: transparent; }
+
+#pairReadout {
+  position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 38;
+  width: min(780px, 95vw); background: var(--card); border: 1px solid var(--rule-strong);
+  border-top: 3px solid var(--ink); border-radius: 10px; padding: 12px 16px; box-shadow: var(--shadow);
+}
+.pr-hd { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.pr-hd strong { font-size: 14px; color: var(--ink); }
+.pr-cols { display: grid; grid-template-columns: 1fr 1px 1fr; gap: 14px; align-items: start; }
+.pr-div { background: var(--rule); height: 100%; }
+.pr-side h4 { margin: 0 0 3px; font-size: 15px; }
+.pr-side.m h4 { color: var(--uom); }
+.pr-side.c h4 { color: var(--col); }
+.pr-side .pr-stat { font-size: 12px; font-weight: 600; color: var(--sub); margin-bottom: 3px; font-variant-numeric: tabular-nums; }
+.pr-side p { font-size: 12px; color: var(--muted); line-height: 1.45; }
+
+#hover {
+  position: fixed; z-index: 50; pointer-events: none; max-width: 350px;
+  background: rgba(24, 38, 48, 0.94); color: #FAF8F2;
+  padding: 6px 11px; border-radius: 6px; font-size: 12.5px; line-height: 1.4;
+  box-shadow: 0 4px 16px rgba(0,0,0,.22);
+}
+#hover small { display: block; color: #C2D0D6; font-size: 11px; }
+
+/* Modals */
+dialog {
+  margin: auto; border: 1px solid var(--rule-strong); border-radius: 12px;
+  background: var(--card); color: var(--ink); padding: 20px 22px;
+  width: min(1100px, 95vw); max-height: 88vh; overflow: hidden; box-shadow: 0 18px 50px rgba(18,30,40,.28);
+}
+dialog::backdrop { background: rgba(22, 34, 44, 0.48); backdrop-filter: blur(2px); }
+.dlg-hd { display: flex; align-items: center; justify-content: space-between; padding-bottom: 10px; border-bottom: 1px solid var(--rule); }
+.dlg-hd h3 { font-family: "Songti SC", "STSong", "PingFang SC", serif; font-size: 20px; }
+.dir-bar { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin: 12px 0; }
+.dir-bar input, .dir-bar select { background: #FFF; border: 1px solid var(--rule-strong); border-radius: 6px; padding: 6px 10px; font-size: 13px; }
+.dir-bar input { flex: 1 1 200px; }
+.dir-wrap { max-height: calc(88vh - 170px); overflow: auto; border: 1px solid var(--rule); border-radius: 7px; }
+.dir-wrap table { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+.dir-wrap thead { position: sticky; top: 0; background: var(--surface); z-index: 2; }
+.dir-wrap th, .dir-wrap td { padding: 8px 10px; text-align: left; border-bottom: 1px solid #EAE5DA; }
+.dir-wrap tbody tr { cursor: pointer; }
+.dir-wrap tbody tr:hover { background: #F3EFE5; }
+.dir-wrap .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.tag-part { font-size: 10px; font-weight: 700; color: #9C2F59; background: #F7E4EC; border: 1px solid #DFB1C3; border-radius: 3px; padding: 1px 4px; margin-left: 4px; }
+
+#aboutDlg { width: min(740px, 94vw); overflow: auto; }
+#aboutDlg h4 { margin: 14px 0 5px; font-size: 14.5px; color: var(--col); }
+#aboutDlg p { font-size: 13px; color: var(--sub); line-height: 1.65; margin-bottom: 8px; }
+#aboutDlg table { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 8px 0 10px; font-variant-numeric: tabular-nums; }
+#aboutDlg th, #aboutDlg td { padding: 6px 8px; border-bottom: 1px solid var(--rule); text-align: left; }
+#aboutDlg th { background: var(--surface); font-weight: 700; }
+#aboutDlg .num { text-align: right; }
+
+.page-footer {
+  margin-top: 16px; padding-top: 11px; border-top: 1px solid var(--rule);
+  display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap;
+  font-size: 12px; color: var(--muted);
+}
+
+@media (max-width: 1100px) {
+  .kpi-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .overlay-stage { grid-template-columns: 1fr; }
+}
+@media (max-width: 820px) {
+  .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stage-pair, .stage-aux { grid-template-columns: 1fr; }
+  .pr-cols { grid-template-columns: 1fr; }
+  .pr-div { display: none; }
+}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="masthead">
+    <div>
+      <div class="mh-kicker">Comparative Campus Cartography · Same-Scale Interactive Plan Atlas</div>
+      <div class="mh-title">
+        <h1>两校校园平面地图对比</h1>
+        <span class="mh-sub">曼彻斯特大学 / 哥伦比亚大学</span>
+      </div>
+    </div>
+    <div class="mh-actions">
+      <div class="mode-tabs" role="tablist" aria-label="对比视图模式">
+        <button id="tabPair" type="button" aria-pressed="true">并排主校区</button>
+        <button id="tabOverlay" type="button" aria-pressed="false">1:1 叠合透视</button>
+        <button id="tabAux" type="button" aria-pressed="false">四大分图同比例</button>
+      </div>
+      <button id="btnKpiToggle" type="button" class="icon-btn" aria-pressed="true">数据对比</button>
+      <button id="btnDir" type="button" class="icon-btn">建筑清单 (185)</button>
+      <button id="btnAbout" type="button" class="icon-btn">面积与容积率口径</button>
+    </div>
+  </header>
+
+  <section class="kpi-strip" id="kpiStrip" aria-label="两校空间尺度与密度对比">
+    <div class="kpi-card">
+      <div class="kc-title"><span>校园用地</span><span class="kc-who"><i class="dm"></i>曼大 · 哥大<i class="dc"></i></span></div>
+      <div class="kc-nums"><b class="cm">89.0<span>万㎡</span></b><i class="vs">vs</i><b class="cc">约 39.6<span>万㎡</span></b></div>
+      <div class="kc-bars">
+        <div class="kb-l"><span style="width:100.0%"></span></div>
+        <div class="kb-r"><span style="width:44.5%"></span></div>
+      </div>
+    </div><div class="kpi-card">
+      <div class="kc-title"><span>建筑占地</span><span class="kc-who"><i class="dm"></i>曼大 · 哥大<i class="dc"></i></span></div>
+      <div class="kc-nums"><b class="cm">约 24.7<span>万㎡</span></b><i class="vs">vs</i><b class="cc">约 13.0<span>万㎡</span></b></div>
+      <div class="kc-bars">
+        <div class="kb-l"><span style="width:100.0%"></span></div>
+        <div class="kb-r"><span style="width:52.8%"></span></div>
+      </div>
+    </div><div class="kpi-card">
+      <div class="kc-title"><span>总建筑面积</span><span class="kc-who"><i class="dm"></i>曼大 · 哥大<i class="dc"></i></span></div>
+      <div class="kc-nums"><b class="cm">约 101.4<span>万㎡</span></b><i class="vs">vs</i><b class="cc">约 119.7<span>万㎡</span></b></div>
+      <div class="kc-bars">
+        <div class="kb-l"><span style="width:84.8%"></span></div>
+        <div class="kb-r"><span style="width:100.0%"></span></div>
+      </div>
+    </div><div class="kpi-card">
+      <div class="kc-title"><span>建筑覆盖率</span><span class="kc-who"><i class="dm"></i>曼大 · 哥大<i class="dc"></i></span></div>
+      <div class="kc-nums"><b class="cm">约 28%</b><i class="vs">vs</i><b class="cc">约 33%</b></div>
+      <div class="kc-bars">
+        <div class="kb-l"><span style="width:84.8%"></span></div>
+        <div class="kb-r"><span style="width:100.0%"></span></div>
+      </div>
+    </div><div class="kpi-card">
+      <div class="kc-title"><span>估算容积率</span><span class="kc-who"><i class="dm"></i>曼大 · 哥大<i class="dc"></i></span></div>
+      <div class="kc-nums"><b class="cm">约 1.12</b><i class="vs">vs</i><b class="cc">约 2.97</b></div>
+      <div class="kc-bars">
+        <div class="kb-l"><span style="width:37.7%"></span></div>
+        <div class="kb-r"><span style="width:100.0%"></span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="toolbar" id="toolbarMap">
+    <div class="search-wrap" id="searchWrap">
+      <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4.5 4.5"/></svg>
+      <input id="q" type="search" autocomplete="off" placeholder="搜索 185 项建筑、编号或用途（⌘K），如 Butler、Stopford、商学院" aria-label="搜索建筑">
+      <div id="results" hidden></div>
+    </div>
+    <div class="tool-group">
+      <button id="btnZoomOut" type="button" class="step-btn" title="同步缩小">−</button>
+      <output id="zoomOut">100%</output>
+      <button id="btnZoomIn" type="button" class="step-btn" title="同步放大">+</button>
+      <button id="btnReset" type="button" class="layer-btn">恢复全图</button>
+      <span class="tool-sep"></span>
+      <button id="btnRuler" type="button" class="layer-btn" aria-pressed="false" title="在任意地图上点击两点测量直线距离">测距</button>
+      <span class="tool-sep"></span>
+      <button id="togLabels" type="button" class="layer-btn" aria-pressed="true">标注</button>
+      <button id="togTrees" type="button" class="layer-btn" aria-pressed="true">乔木</button>
+      <button id="togShadows" type="button" class="layer-btn" aria-pressed="true">阴影</button>
+      <button id="togGrid" type="button" class="layer-btn" aria-pressed="true">网格</button>
+      <button id="togHalos" type="button" class="layer-btn" aria-pressed="true">底晕</button>
+      <button id="togSurr" type="button" class="layer-btn" aria-pressed="true">周边地标</button>
+    </div>
+  </div>
+
+  <div class="legend-row" id="legendRow">
+    <div class="legend-btns">
+      <button type="button" class="leg-btn" data-cat="" aria-pressed="true">全部功能</button>
+      <button type="button" class="leg-btn" data-cat="教学" aria-pressed="false"><i class="sw" style="background:#2E5E99;border-color:#1C3D66"></i><span>教学</span></button><button type="button" class="leg-btn" data-cat="科研" aria-pressed="false"><i class="sw" style="background:#1D7E76;border-color:#11524D"></i><span>科研</span></button><button type="button" class="leg-btn" data-cat="行政" aria-pressed="false"><i class="sw" style="background:#C45A3B;border-color:#873822"></i><span>行政</span></button><button type="button" class="leg-btn" data-cat="生活" aria-pressed="false"><i class="sw" style="background:#D8932F;border-color:#946017"></i><span>生活及活动</span></button><button type="button" class="leg-btn" data-cat="体育" aria-pressed="false"><i class="sw" style="background:#5E8F43;border-color:#3B5E28"></i><span>体育</span></button><button type="button" class="leg-btn" data-cat="文博" aria-pressed="false"><i class="sw" style="background:#764F9A;border-color:#4C3068"></i><span>图书及文化</span></button><button type="button" class="leg-btn" data-cat="医疗" aria-pressed="false"><i class="sw" style="background:#BA4472;border-color:#7D284A"></i><span>医疗及医学</span></button>
+    </div>
+    <div class="leg-meta">
+      <span class="leg-ctx"><i class="sw" style="background:#DCD8CE;border-color:#B5B0A3"></i>周边建筑</span>
+      <span class="leg-ctx"><i class="sw-dm"></i>周边地标（灰色）</span>
+      <span class="leg-ctx"><i class="sw" style="background:#C9DCBF;border-color:#93B387"></i>绿地乔木</span>
+      <span class="leg-ctx"><i class="sw" style="background:#B3D1DC;border-color:#7FA9BA"></i>水域</span>
+      <span class="leg-ctx"><i class="sw sw-hatch"></i>合作医院/旧址</span>
+      <span class="leg-ctx"><i class="sw-ring"></i>地下/连体</span>
+      <span id="catSummary">共收录 185 项（曼大 84 · 哥大 101）</span>
+    </div>
+  </div>
+
+  <div class="pair-bar" id="pairBar">
+    <span class="pair-bar-lbl">典型建筑 1:1 联动直达：</span>
+    <button type="button" class="pair-chip" data-m="M36" data-c="C02" data-role="综合图书馆">综合图书馆</button><button type="button" class="pair-chip" data-m="M08" data-c="C28" data-role="核心工程楼">核心工程楼</button><button type="button" class="pair-chip" data-m="M12" data-c="C53" data-role="商学院大楼">商学院大楼</button><button type="button" class="pair-chip" data-m="M69" data-c="C51" data-role="前沿科研中心">前沿科研中心</button><button type="button" class="pair-chip" data-m="M29" data-c="C01" data-role="行政与礼堂">行政与礼堂</button><button type="button" class="pair-chip" data-m="M25" data-c="C52" data-role="艺文与博物">艺文与博物</button><button type="button" class="pair-chip" data-m="M48" data-c="C03" data-role="学生活动中心">学生活动中心</button><button type="button" class="pair-chip" data-m="M17" data-c="C33" data-role="法学与社科">法学与社科</button><button type="button" class="pair-chip" data-m="M06" data-c="C19" data-role="室内体育馆">室内体育馆</button><button type="button" class="pair-chip" data-m="M01" data-c="C38" data-role="学生公寓">学生公寓</button>
+  </div>
+
+  <!-- MODE 1: SIDE-BY-SIDE MAIN CAMPUSES -->
+  <section class="stage-pair" id="stagePair">
+    
+    <article class="map-pane uom-pane" data-pane="M">
+      <div class="pane-hd">
+        <div class="pane-title"><h2>曼彻斯特大学</h2><span class="pane-en">The University of Manchester</span></div>
+        <span class="pane-tag">牛津路与萨克维尔街片区</span>
+      </div>
+      <div class="viewport" id="viewM" aria-label="曼彻斯特大学平面图">
+        <!-- CAMPUS_SVG -->
+        <div class="hud-compass" title="正北朝上"><svg viewBox="0 0 28 36" aria-hidden="true">
+  <text x="14" y="8" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1C2A35">N</text>
+  <polygon points="14,11 20,31 14,26.5 8,31" fill="#1C2A35"/>
+  <polygon points="14,12.5 19,29.5 14,25.5" fill="#FAF8F2"/>
+</svg></div>
+        <div class="hud-scale"><i id="barM" class="scale-line"></i><span id="lenM">200 m</span></div>
+        <div class="hud-ruler-badge" id="rbadgeM" hidden></div>
+      </div>
+      <div class="pane-foot">
+        <span class="pf-note">沿牛津路走廊串联工程、科研、老四方院与医学院；周边地标以灰色 ◇ 区分</span>
+        <span class="pf-span" id="spanM">视野宽 2,160 m</span>
+      </div>
+    </article>
+    
+    <article class="map-pane col-pane" data-pane="C">
+      <div class="pane-hd">
+        <div class="pane-title"><h2>哥伦比亚大学</h2><span class="pane-en">Columbia University</span></div>
+        <span class="pane-tag">晨边高地与曼哈顿维尔</span>
+      </div>
+      <div class="viewport" id="viewC" aria-label="哥伦比亚大学平面图">
+        <!-- CAMPUS_SVG -->
+        <div class="hud-compass" title="正北朝上"><svg viewBox="0 0 28 36" aria-hidden="true">
+  <text x="14" y="8" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1C2A35">N</text>
+  <polygon points="14,11 20,31 14,26.5 8,31" fill="#1C2A35"/>
+  <polygon points="14,12.5 19,29.5 14,25.5" fill="#FAF8F2"/>
+</svg></div>
+        <div class="hud-scale"><i id="barC" class="scale-line"></i><span id="lenC">200 m</span></div>
+        <div class="hud-ruler-badge" id="rbadgeC" hidden></div>
+      </div>
+      <div class="pane-foot">
+        <span class="pf-note">南侧晨边高地围绕中心广场组织高密合院，北跨 125 街衔接曼哈顿维尔新校区</span>
+        <span class="pf-span" id="spanC">视野宽 2,160 m</span>
+      </div>
+    </article>
+  </section>
+
+  <!-- MODE 2: 1:1 DRAGGABLE METRIC OVERLAY -->
+  <section class="overlay-stage" id="stageOverlay" hidden>
+    <div class="overlay-canvas-card">
+      <div class="pane-hd">
+        <div class="pane-title"><h2>两校 1:1 真实尺度叠合透视</h2><span class="pane-en">Direct Metric Footprint Overlay</span></div>
+        <span class="pane-tag" style="color:var(--col)">拖动哥伦比亚大学轮廓自由叠合 · 滚轮缩放</span>
+      </div>
+      <div class="overlay-viewport" id="ovViewport">
+        <!-- OV_SVG -->
+        <div class="hud-compass"><svg viewBox="0 0 28 36" aria-hidden="true">
+  <text x="14" y="8" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1C2A35">N</text>
+  <polygon points="14,11 20,31 14,26.5 8,31" fill="#1C2A35"/>
+  <polygon points="14,12.5 19,29.5 14,25.5" fill="#FAF8F2"/>
+</svg></div>
+        <div class="hud-scale"><i id="barOV" class="scale-line"></i><span id="lenOV">200 m</span></div>
+      </div>
+    </div>
+    <aside class="overlay-panel">
+      <h3>叠合控制台</h3>
+      <p class="ov-desc">两校建筑轮廓均按严格米制平面坐标绘制（每格网格 200 m）。可直接拖动蓝色的哥伦比亚大学轮廓叠合在紫色的曼彻斯特大学之上，直观对比曼哈顿高密街区与牛津路廊道的空间尺度差异。</p>
+      <div class="ov-legend">
+        <span><i style="background:#7E4E9E"></i>曼彻斯特大学主校区</span>
+        <span><i style="background:#1E6091"></i>哥伦比亚大学主校区</span>
+      </div>
+      <div class="ov-ctrl m">
+        <label><span>曼彻斯特大学透明度</span><span id="ovOpMVal">86%</span></label>
+        <input id="ovOpM" type="range" min="0.1" max="1" step="0.02" value="0.86">
+      </div>
+      <div class="ov-ctrl c">
+        <label><span>哥伦比亚大学透明度</span><span id="ovOpCVal">78%</span></label>
+        <input id="ovOpC" type="range" min="0.1" max="1" step="0.02" value="0.78">
+      </div>
+      <button id="ovMonoBtn" type="button" aria-pressed="true">双色轮廓模式（点击切换功能色）</button>
+      <div class="ov-presets">
+        <button type="button" data-ov="center">复位 · 两校图幅中心对齐</button>
+        <button type="button" data-ov="quad">晨边高地广场（Low）→ 叠合老四方院</button>
+        <button type="button" data-ov="lib">Butler Library → 叠合 Main Library</button>
+        <button type="button" data-ov="mv">曼哈顿维尔商学院 → 叠合萨克维尔街</button>
+      </div>
+      <div class="ov-readout" id="ovOffset">哥大相对曼大偏移：ΔX = 0 m，ΔY = 0 m（1 : 1 真实米制叠合）</div>
+    </aside>
+  </section>
+
+  <!-- MODE 3: FOUR SAME-SCALE INSET CAMPUSES -->
+  <section class="stage-aux" id="stageAux" hidden>
+    
+    <article class="map-pane uom-pane aux-uk" data-pane="R">
+      <div class="pane-hd">
+        <div class="pane-title"><h2>曼大 · 丁斯盖特</h2><span class="pane-en">Deansgate</span></div>
+        <span class="pane-tag">距主馆西北约 2.0 km · 宽 896 m</span>
+      </div>
+      <div class="viewport" id="viewR" aria-label="曼大 · 丁斯盖特平面图">
+        <!-- CAMPUS_SVG -->
+        <div class="hud-compass" title="正北朝上"><svg viewBox="0 0 28 36" aria-hidden="true">
+  <text x="14" y="8" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1C2A35">N</text>
+  <polygon points="14,11 20,31 14,26.5 8,31" fill="#1C2A35"/>
+  <polygon points="14,12.5 19,29.5 14,25.5" fill="#FAF8F2"/>
+</svg></div>
+        <div class="hud-scale"><i id="barR" class="scale-line"></i><span id="lenR">200 m</span></div>
+        <div class="hud-ruler-badge" id="rbadgeR" hidden></div>
+      </div>
+      <div class="pane-foot">
+        <span class="pf-note">约翰·赖兰兹图书馆（M83），市中心特藏阅览与手稿档案空间</span>
+        <span class="pf-span" id="spanR">视野宽 2,160 m</span>
+      </div>
+    </article>
+    
+    <article class="map-pane col-pane aux-col" data-pane="H">
+      <div class="pane-hd">
+        <div class="pane-title"><h2>哥大 · 欧文医学中心</h2><span class="pane-en">CUIMC · Washington Heights</span></div>
+        <span class="pane-tag">距晨边北约 3.8 km · 宽 1,000 m</span>
+      </div>
+      <div class="viewport" id="viewH" aria-label="哥大 · 欧文医学中心平面图">
+        <!-- CAMPUS_SVG -->
+        <div class="hud-compass" title="正北朝上"><svg viewBox="0 0 28 36" aria-hidden="true">
+  <text x="14" y="8" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1C2A35">N</text>
+  <polygon points="14,11 20,31 14,26.5 8,31" fill="#1C2A35"/>
+  <polygon points="14,12.5 19,29.5 14,25.5" fill="#FAF8F2"/>
+</svg></div>
+        <div class="hud-scale"><i id="barH" class="scale-line"></i><span id="lenH">200 m</span></div>
+        <div class="hud-ruler-badge" id="rbadgeH" hidden></div>
+      </div>
+      <div class="pane-foot">
+        <span class="pf-note">集中布局医学教学、科研与临床医院（斜线为 NYP / NYSPI 合作医院）</span>
+        <span class="pf-span" id="spanH">视野宽 2,160 m</span>
+      </div>
+    </article>
+    
+    <article class="map-pane uom-pane aux-uk" data-pane="A">
+      <div class="pane-hd">
+        <div class="pane-title"><h2>曼大 · 法洛菲尔德</h2><span class="pane-en">Fallowfield</span></div>
+        <span class="pane-tag">距主馆东南约 2.8 km · 宽 896 m</span>
+      </div>
+      <div class="viewport" id="viewA" aria-label="曼大 · 法洛菲尔德平面图">
+        <!-- CAMPUS_SVG -->
+        <div class="hud-compass" title="正北朝上"><svg viewBox="0 0 28 36" aria-hidden="true">
+  <text x="14" y="8" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1C2A35">N</text>
+  <polygon points="14,11 20,31 14,26.5 8,31" fill="#1C2A35"/>
+  <polygon points="14,12.5 19,29.5 14,25.5" fill="#FAF8F2"/>
+</svg></div>
+        <div class="hud-scale"><i id="barA" class="scale-line"></i><span id="lenA">200 m</span></div>
+        <div class="hud-ruler-badge" id="rbadgeA" hidden></div>
+      </div>
+      <div class="pane-foot">
+        <span class="pf-note">阿米蒂奇体育中心（M84）、室外球场及南部学生公寓区</span>
+        <span class="pf-span" id="spanA">视野宽 2,160 m</span>
+      </div>
+    </article>
+    
+    <article class="map-pane col-pane aux-col" data-pane="B">
+      <div class="pane-hd">
+        <div class="pane-title"><h2>哥大 · 贝克体育区</h2><span class="pane-en">Baker Athletics Complex</span></div>
+        <span class="pane-tag">距晨边北约 7.5 km · 宽 1,000 m</span>
+      </div>
+      <div class="viewport" id="viewB" aria-label="哥大 · 贝克体育区平面图">
+        <!-- CAMPUS_SVG -->
+        <div class="hud-compass" title="正北朝上"><svg viewBox="0 0 28 36" aria-hidden="true">
+  <text x="14" y="8" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1C2A35">N</text>
+  <polygon points="14,11 20,31 14,26.5 8,31" fill="#1C2A35"/>
+  <polygon points="14,12.5 19,29.5 14,25.5" fill="#FAF8F2"/>
+</svg></div>
+        <div class="hud-scale"><i id="barB" class="scale-line"></i><span id="lenB">200 m</span></div>
+        <div class="hud-ruler-badge" id="rbadgeB" hidden></div>
+      </div>
+      <div class="pane-foot">
+        <span class="pf-note">哈勒姆河畔校队训练基地，含 Wien 体育场、网球馆及船库（C98–C101）</span>
+        <span class="pf-span" id="spanB">视野宽 2,160 m</span>
+      </div>
+    </article>
+  </section>
+
+  <footer class="page-footer">
+    <span>资料来源：<a href="https://documents.manchester.ac.uk/display.aspx?DocID=6507#page=1" target="_blank" rel="noreferrer">曼大校园总图 10.26</a> · <a href="https://www.manchester.ac.uk/about/maps/interactive-map/" target="_blank" rel="noreferrer">曼大互动地图</a> · <a href="https://cufo.columbia.edu/sites/cufo.columbia.edu/files/content/morningsidemap_2015aug-7.pdf" target="_blank" rel="noreferrer">晨边高地校图</a> · <a href="https://visit.columbia.edu/sites/visit.columbia.edu/files/content/ManhattanvilleCampusMap.pdf" target="_blank" rel="noreferrer">曼哈顿维尔校图</a> · <a href="https://www.cuimc.columbia.edu/about-us/explore-cuimc/visiting-cuimc/campus-map-cuimc" target="_blank" rel="noreferrer">CUIMC 地图</a> · <a href="https://operations.cufo.columbia.edu/buildings" target="_blank" rel="noreferrer">哥大 CUFO 目录</a> · <a href="https://data.cityofnewyork.us/d/5zhs-2jue" target="_blank" rel="noreferrer">NYC Building Footprints</a></span>
+    <span>底图数据 <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">© OpenStreetMap contributors · ODbL</a> · 2026.12.22</span>
+  </footer>
+</div>
+
+<!-- Floating Building Detail Card -->
+<aside id="readout" role="region" aria-live="polite" hidden>
+  <div class="rd-top"><span id="rdTop"></span><button id="btnCloseDetail" type="button" class="close-x" aria-label="关闭">×</button></div>
+  <div id="rdBody"></div>
+</aside>
+
+<!-- Floating Pair Compare Card -->
+<aside id="pairReadout" role="region" aria-live="polite" hidden>
+  <div class="pr-hd"><strong id="prTitle"></strong><button id="btnClosePair" type="button" class="close-x" aria-label="关闭">×</button></div>
+  <div class="pr-cols" id="prBody"></div>
+</aside>
+
+<div id="hover" hidden></div>
+
+<!-- Directory Modal -->
+<dialog id="dirDlg">
+  <div class="dlg-hd"><h3>两校建筑总览与定位索引（共 185 项）</h3><button id="btnCloseDir" type="button" class="close-x">×</button></div>
+  <div class="dir-bar">
+    <select id="dirScope" aria-label="范围">
+      <option value="all">全部校区（185）</option>
+      <option value="M">曼彻斯特大学（84）</option>
+      <option value="C">哥伦比亚大学全部（101）</option>
+      <option value="C_ms">哥大 · 晨边高地（68）</option>
+      <option value="C_mv">哥大 · 曼哈顿维尔（10）</option>
+      <option value="C_cu">哥大 · 欧文医学中心（19）</option>
+      <option value="C_bk">哥大 · 贝克体育区（4）</option>
+    </select>
+    <select id="dirCat" aria-label="功能">
+      <option value="">全部功能</option>
+      <option value="教学">教学</option><option value="科研">科研</option><option value="行政">行政</option>
+      <option value="生活">生活及活动</option><option value="体育">体育</option><option value="文博">图书及文化</option><option value="医疗">医疗及医学</option>
+    </select>
+    <input id="dirQ" type="search" placeholder="筛选编号、名称或用途…">
+    <span id="dirCount" style="font-size:12.5px;color:var(--muted)"></span>
+  </div>
+  <div class="dir-wrap">
+    <table>
+      <thead><tr><th>编号</th><th>建筑名称（点击定位）</th><th>片区</th><th>用途</th><th class="num">占地 (㎡)</th><th class="num">参考建面 (㎡)</th><th class="num">层/高</th><th class="num">网格</th></tr></thead>
+      <tbody id="dirBody"></tbody>
+    </table>
+  </div>
+</dialog>
+
+<!-- Methodology & FAR Modal -->
+<dialog id="aboutDlg">
+  <div class="dlg-hd"><h3>校园用地、建筑面积与容积率估算口径</h3><button id="btnCloseAbout" type="button" class="close-x">×</button></div>
+  <h4>一、核心指标汇总（市区主要校区同口径对照）</h4>
+  <table>
+    <thead><tr><th>学校与统计口径</th><th class="num">校园用地(万㎡)</th><th class="num">建筑占地(万㎡)</th><th class="num">总建面(万㎡)</th><th class="num">覆盖率</th><th class="num">容积率</th><th class="num">等效层数</th></tr></thead>
+    <tbody>
+      <tr><td><b>曼彻斯特大学（市区主要片区 · 基准）</b></td><td class="num">89.0</td><td class="num">24.7</td><td class="num">101.4</td><td class="num">28%</td><td class="num"><b>1.12</b></td><td class="num">4.1 层</td></tr>
+      <tr><td><b>哥伦比亚大学（曼哈顿四大校有片区 · 基准）</b></td><td class="num">39.6</td><td class="num">13.0</td><td class="num">119.7</td><td class="num">33%</td><td class="num"><b>2.97</b></td><td class="num">9.0 层</td></tr>
+      <tr><td>哥大敏感性 A：仅清单校有 93 项（不补 CUIMC）</td><td class="num">38.4</td><td class="num">12.3</td><td class="num">111.0</td><td class="num">32%</td><td class="num">2.83</td><td class="num">8.8 层</td></tr>
+      <tr><td>哥大敏感性 B：含医学中心 8 栋合作医院（全图 101 项）</td><td class="num">41.6</td><td class="num">15.0</td><td class="num">143.9</td><td class="num">36%</td><td class="num">3.41</td><td class="num">9.5 层</td></tr>
+      <tr><td>哥大敏感性 C：仅三大城市片区（不含贝克露天球场）</td><td class="num">29.9</td><td class="num">12.2</td><td class="num">118.1</td><td class="num">41%</td><td class="num">3.87</td><td class="num">9.5 层</td></tr>
+    </tbody>
+  </table>
+  <h4>二、曼彻斯特大学口径（直接沿用前次精修核验结果）</h4>
+  <p>涵盖牛津路与萨克维尔街主片区、法洛菲尔德片区、维多利亚公园四处宿舍及丁斯盖特约翰·赖兰兹图书馆，已扣除转作 Sister 创新区的约 8 万㎡原北校区地块及 6 项合作/邻近设施，不含焦德雷尔班克天文台等郊外地产（曼大全部地产约 270 公顷）。扣可识别地下空间约 1.3 万㎡后近似计容 100.1 万㎡，估算容积率约 1.12。</p>
+  <h4>三、哥伦比亚大学估算与 LiDAR 屋高校准方法</h4>
+  <p>统计曼哈顿四大主校区校有主体：晨边高地核心 36 英亩（14.57 万㎡）加外围 25 栋直属楼宇地块（约 2.08 万㎡）、曼哈顿维尔 17 英亩（6.88 万㎡）加临街 2 栋住宅地块（0.27 万㎡）、欧文医学中心校有地块（约 6.10 万㎡，建面按校方公开校有总量 360 万 ft² ≈ 33.4 万㎡ 校准）及贝克体育区（23.9 英亩 / 9.67 万㎡）。不含独立附属的巴纳德学院、师范学院、NYP/NYSPI 合作医院、散落街区的约 140 栋教师公寓以及郊外拉蒙特-多尔蒂地球观测站（约 157 英亩）。</p>
+  <p>建筑面积中，58 栋采用哥大 CUFO 设施目录官方总建筑面积，11 栋采用公开项目资料核验值，其余宿舍与医学楼利用 NYC Open Data LiDAR 实测屋顶高度（height_roof）结合 48 栋已知建面楼宇实测折减系数（晨边住宅 4.5 m/等效层、医学高层 4.8 m/等效层）校准估算。扣除明确地下设施（C20 计算机中心、C21 Dodge 地下健身中心、C86 护理学院地下车库合计约 2.28 万㎡）后近似计容 117.4 万㎡，综合容积率约 2.97，约为曼大的 2.65 倍。</p>
+</dialog>
+
+<script>
+const ITEMS = [/*...*/];
+const BY_ID = Object.fromEntries(ITEMS.map(r => [r.id, r]));
+const PAL = {"教学":{"fill":"#2E5E99","stroke":"#1C3D66","wash":"#DCE7F4","label":"教学","en":"Academic"},"科研":{"fill":"#1D7E76","stroke":"#11524D","wash":"#D5EAE7","label":"科研","en":"Research"},"行政":{"fill":"#C45A3B","stroke":"#873822","wash":"#F3DDD5","label":"行政","en":"Administration"},"生活":{"fill":"#D8932F","stroke":"#946017","wash":"#F6E8CE","label":"生活及活动","en":"Living & Student Life"},"体育":{"fill":"#5E8F43","stroke":"#3B5E28","wash":"#DFEAD7","label":"体育","en":"Sports & Athletics"},"文博":{"fill":"#764F9A","stroke":"#4C3068","wash":"#E7DEF0","label":"图书及文化","en":"Libraries & Culture"},"医疗":{"fill":"#BA4472","stroke":"#7D284A","wash":"#F2D8E2","label":"医疗及医学","en":"Medicine & Health"}};
+const PAIRS = [{"role":"综合图书馆","m":"M36","c":"C02"},{"role":"核心工程楼","m":"M08","c":"C28"},{"role":"商学院大楼","m":"M12","c":"C53"},{"role":"前沿科研中心","m":"M69","c":"C51"},{"role":"行政与礼堂","m":"M29","c":"C01"},{"role":"艺文与博物","m":"M25","c":"C52"},{"role":"学生活动中心","m":"M48","c":"C03"},{"role":"法学与社科","m":"M17","c":"C33"},{"role":"室内体育馆","m":"M06","c":"C19"},{"role":"学生公寓","m":"M01","c":"C38"}];
+const FRAMES = {"M":[0,0,2160,2160],"C":[0,0,2160,2160],"R":[0,0,896,768],"A":[0,0,896,768],"H":[0,0,1000,800],"B":[0,0,1000,800]};
+const NS = 'http://www.w3.org/2000/svg';
+
+const $ = id => document.getElementById(id);
+const $$ = sel => Array.from(document.querySelectorAll(sel));
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const esc = s => String(s ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+
+const ALIASES = {
+  M36: '主馆 主图书馆 曼大图书馆 main library',
+  M25: '曼彻斯特博物馆 曼大博物馆 museum',
+  M31: '惠特沃思礼堂 毕业典礼 老四方院 whitworth hall',
+  M32: '老四方院 钟楼 女王拱门 old quadrangle',
+  M12: '曼彻斯特商学院 ambs business school',
+  M80: '萨克维尔街大楼 北校区 sister sackville',
+  M81: '雷诺大楼 北校区 sister renold',
+  M08: '南希 罗斯韦尔 工程楼 mecd nancy rothwell',
+  M27: '艾伦 图灵 数学 alan turing',
+  M69: '国家石墨烯研究院 graphene ngi',
+  M05: '石墨烯工程创新中心 geic masdar',
+  M83: '约翰 赖兰兹 图书馆 特藏 john rylands',
+  M84: '阿米蒂奇体育中心 法洛菲尔德 armitage fallowfield',
+  M59: '医学楼 医学院 stopford',
+  M48: '学生会 学生活动中心 students union',
+  M64: '惠特沃思美术馆 the whitworth',
+  M18: '公共教学楼 锡罐 university place',
+  C01: '洛氏纪念图书馆 行政主楼 圆厅 low memorial library',
+  C02: '巴特勒图书馆 主图书馆 butler library',
+  C03: '勒纳学生活动中心 勒纳堂 lerner hall',
+  C04: '汉密尔顿楼 哥伦比亚学院 hamilton hall',
+  C05: '普利策楼 新闻学院 pulitzer hall',
+  C11: '建筑学院 艾弗里楼 avery hall',
+  C25: '西北角大楼 交叉科学 northwest corner',
+  C26: '普平物理楼 天文 pupin hall',
+  C28: '马德工程楼 工程学院 mudd building',
+  C33: '国际事务学院 sipa international affairs',
+  C34: '法学院 杰罗姆格林 jerome greene law',
+  C38: '东校区宿舍 east campus',
+  C50: '博林格论坛 曼哈顿维尔 bollinger forum',
+  C51: '格林科学中心 脑科学 祖克曼 greene science zuckerman',
+  C52: '艺术中心 伦费斯特 lenfest arts',
+  C53: '商学院 克拉维斯 kravis business school',
+  C54: '商学院 格芬 geffen business school',
+  C79: '医学院 瓦格洛斯教育中心 vagelos cuimc',
+  C81: '健康科学图书馆 hammer health sciences',
+  C91: '米尔斯坦医院 纽约长老会 milstein hospital',
+  C98: '坎贝尔体育中心 贝克 campbell sports baker',
+  C99: '米尔斯坦网球中心 milstein tennis baker',
+};
+
+let mode = 'pair';
+let zoom = 1;
+let focusCat = '';
+let selectedIds = new Set();
+let rulerOn = false;
+const fields = {};
+const rulerState = {};
+
+function activeFields() {
+  if (mode === 'pair') return [fields.M, fields.C];
+  if (mode === 'aux') return [fields.R, fields.H, fields.A, fields.B];
+  return [];
+}
+
+function updateViews() {
+  activeFields().forEach(p => {
+    const w = p.W / zoom, h = p.H / zoom;
+    const minX = p.cx - (p.W - w) / 2, maxX = p.cx + (p.W - w) / 2;
+    const minY = p.cy - (p.H - h) / 2, maxY = p.cy + (p.H - h) / 2;
+    p.x = clamp(p.x, minX, maxX);
+    p.y = clamp(p.y, minY, maxY);
+    p.svg.setAttribute('viewBox', `${(p.x - w / 2).toFixed(1)} ${(p.y - h / 2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`);
+    const rect = p.svg.getBoundingClientRect();
+    if (rect.width > 0) {
+      const pxPerM = rect.width / w;
+      const nice = [500, 200, 100, 50, 20, 10].find(v => v * pxPerM <= 110) || 10;
+      $('bar' + p.k).style.width = Math.round(nice * pxPerM) + 'px';
+      $('len' + p.k).textContent = nice + ' m';
+      $('span' + p.k).textContent = `视野宽 ${Math.round(w).toLocaleString('zh-CN')} m`;
+    }
+    refreshLiveLabels(p);
+  });
+  $('zoomOut').textContent = Math.round(zoom * 100) + '%';
+  $('btnZoomOut').disabled = zoom <= 1.001;
+  $('btnZoomIn').disabled = zoom >= 5.99;
+}
+
+function setZoom(z, pane, normPt) {
+  const prev = zoom;
+  zoom = clamp(z, 1, 6);
+  if (pane && normPt) {
+    pane.x += normPt[0] * pane.W * (1 / prev - 1 / zoom);
+    pane.y += normPt[1] * pane.H * (1 / prev - 1 / zoom);
+  }
+  updateViews();
+}
+
+function refreshLiveLabels(p) {
+  const showAdaptive = (zoom > 1.75 || !!focusCat) && !document.body.classList.contains('hide-labels');
+  p.svg.classList.toggle('adaptive', showAdaptive);
+  let layer = p.svg.querySelector('.liveNames');
+  if (!showAdaptive) { layer?.remove(); return; }
+  if (!layer) {
+    layer = document.createElementNS(NS, 'g');
+    layer.setAttribute('class', 'liveNames');
+    p.svg.appendChild(layer);
+  }
+  const vb = p.svg.viewBox.baseVal;
+  const rect = p.svg.getBoundingClientRect();
+  if (!rect.width) return;
+  const pxPerM = rect.width / vb.width;
+  const inView = ITEMS.filter(r =>
+    r.site === p.k && r.anchor && r.anchor.length === 2 &&
+    (!focusCat || r.cat === focusCat) &&
+    r.anchor[0] >= vb.x + 12 && r.anchor[0] <= vb.x + vb.width - 12 &&
+    r.anchor[1] >= vb.y + 12 && r.anchor[1] <= vb.y + vb.height - 12
+  ).sort((a, b) => (selectedIds.has(b.id) ? 1 : 0) - (selectedIds.has(a.id) ? 1 : 0) || (b.val || 0) - (a.val || 0));
+
+  const placed = [];
+  const parts = [];
+  const fsPx = 11.5;
+  const fs = fsPx / pxPerM;
+  for (const r of inView) {
+    let label = r.short || r.name.split('（')[0];
+    if (label.length > 32) label = label.replace('Alliance Manchester Business School', 'AMBS').replace('Vagelos College of Physicians and Surgeons', 'Vagelos P&S');
+    const [ax, ay] = r.anchor;
+    const sel = selectedIds.has(r.id);
+    const approxChars = Array.from(label).reduce((s, ch) => s + (ch.charCodeAt(0) > 127 ? 1 : 0.57), 0);
+    const pw = (approxChars * fsPx + 22) / pxPerM;
+    const ph = (fsPx + 9) / pxPerM;
+    const bx = clamp(ax - pw / 2, vb.x + 6 / pxPerM, vb.x + vb.width - pw - 6 / pxPerM);
+    const ly = sel ? ay + (24 / pxPerM) : ay;
+    const by = clamp(ly - ph / 2, vb.y + 6 / pxPerM, vb.y + vb.height - ph - 6 / pxPerM);
+    const box = [bx, by, bx + pw, by + ph];
+    if (!sel && placed.some(b => !(b[2] + 4 / pxPerM < box[0] || box[2] + 4 / pxPerM < b[0] || b[3] + 4 / pxPerM < box[1] || box[3] + 4 / pxPerM < b[1]))) continue;
+    placed.push(box);
+    const c = PAL[r.cat].fill;
+    const cy = by + ph / 2;
+    parts.push(
+      `<g class="live-pill" data-ref="${r.id}">` +
+      `<rect x="${box[0].toFixed(1)}" y="${box[1].toFixed(1)}" width="${pw.toFixed(1)}" height="${ph.toFixed(1)}" rx="${(4.5 / pxPerM).toFixed(1)}" fill="#FCFBF7" fill-opacity="0.96" stroke="${sel ? '#1C2A35' : c}" stroke-width="${(sel ? 2.0 : 1.0) / pxPerM}"/>` +
+      `<circle cx="${(box[0] + 8.5 / pxPerM).toFixed(1)}" cy="${cy.toFixed(1)}" r="${(3.3 / pxPerM).toFixed(1)}" fill="${c}"/>` +
+      `<text x="${(box[0] + 15.5 / pxPerM).toFixed(1)}" y="${(cy + 0.5 / pxPerM).toFixed(1)}" dominant-baseline="central" font-size="${fs.toFixed(2)}" font-weight="${sel ? 700 : 600}" fill="#162530">${esc(label)}</text>` +
+      `</g>`
+    );
+  }
+  layer.innerHTML = parts.join('');
+}
+
+function setCategory(cat) {
+  focusCat = cat;
+  $$('.leg-btn').forEach(b => b.setAttribute('aria-pressed', b.dataset.cat === cat));
+  $$('[data-zone]').forEach(el => el.classList.toggle('dim', !!cat && el.dataset.zone !== cat));
+  if (cat) {
+    const mCnt = ITEMS.filter(r => r.id.startsWith('M') && r.cat === cat).length;
+    const cCnt = ITEMS.filter(r => r.id.startsWith('C') && r.cat === cat).length;
+    $('catSummary').textContent = `${PAL[cat].label}：曼大 ${mCnt} 项 / 哥大 ${cCnt} 项`;
+  } else {
+    $('catSummary').textContent = '共收录 185 项（曼大 84 · 哥大 101）';
+  }
+  activeFields().forEach(refreshLiveLabels);
+}
+
+function clearPins() {
+  $$('.building.selected').forEach(e => e.classList.remove('selected'));
+  $$('.pin-group').forEach(e => e.remove());
+}
+
+function addPin(site, anchor, color) {
+  const p = fields[site];
+  if (!p || !anchor || anchor.length < 2) return;
+  const g = document.createElementNS(NS, 'g');
+  g.setAttribute('class', 'pin-group');
+  g.innerHTML = `<circle class="pin-ring" cx="${anchor[0]}" cy="${anchor[1]}" r="20" stroke="${color}" opacity="0.65"/>` +
+                `<circle class="pin-core" cx="${anchor[0]}" cy="${anchor[1]}" r="6.5"/>`;
+  const ln = p.svg.querySelector('.liveNames');
+  p.svg.insertBefore(g, ln || null);
+}
+
+function closeDetail() {
+  selectedIds.clear();
+  clearPins();
+  $('readout').hidden = true;
+  $('pairReadout').hidden = true;
+  $$('.pair-chip').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  activeFields().forEach(refreshLiveLabels);
+}
+
+function showDetail(id, focus = false) {
+  const r = BY_ID[id];
+  if (!r) return;
+  closeDetail();
+  selectedIds.add(id);
+  if (focus && r.site) {
+    const targetMode = 'MC'.includes(r.site) ? 'pair' : 'aux';
+    if (mode !== targetMode) switchMode(targetMode);
+    const p = fields[r.site];
+    p.x = r.anchor[0]; p.y = r.anchor[1];
+    setZoom(Math.max(zoom, 2.5));
+  }
+  if (focusCat && r.cat !== focusCat) setCategory('');
+  if (r.site && fields[r.site]) {
+    const el = fields[r.site].svg.querySelector(`.building[data-id="${id}"]`);
+    el?.classList.add('selected');
+    addPin(r.site, r.anchor, PAL[r.cat].fill);
+    refreshLiveLabels(fields[r.site]);
+  }
+  const fp = r.val ? '约 ' + r.val.toLocaleString('zh-CN') + ' ㎡' : '仅列建面（地下/连体）';
+  const gfaVal = r.gfa_est ? r.gfa_est.toLocaleString('zh-CN') + ' ㎡' : (r.gfa ? r.gfa.toLocaleString('zh-CN') + ' ㎡' : '—');
+  const flHt = (r.floors ? `${r.floors} 层` : '—') + (r.high ? ` / ${r.high} m` : '');
+  const links = [
+    ...(r.sources || []).map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noreferrer">参考资料 ${i + 1} ↗</a>`),
+    ...(r.edges || []).map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noreferrer">地理轮廓 ${i + 1} ↗</a>`),
+  ].join('');
+  $('readout').style.setProperty('--accent', PAL[r.cat].fill);
+  $('rdTop').innerHTML = `<span><b>${r.id}</b> · ${esc(r.school)} · ${esc(r.area)} · 网格 <b>${esc(r.cell)}</b>${r.partner ? ' · 合作机构' : ''}</span>`;
+  $('rdBody').innerHTML =
+    `<h3>${esc(r.name)}</h3>` +
+    `<p class="rd-use">${esc(r.uses)}</p>` +
+    `<div class="rd-metrics">` +
+      `<div><small>参考占地（${esc(r.fbasis || '估算')}）</small><b>${fp}</b></div>` +
+      `<div><small>参考总建面</small><b>${gfaVal}</b></div>` +
+      `<div><small>层数 / 屋高</small><b>${flHt}</b></div>` +
+    `</div>` +
+    (r.gfa_basis ? `<p class="rd-note"><strong>建面口径：</strong>${esc(r.gfa_basis)}${r.sf ? `（原值 ${r.sf.toLocaleString('en-US')} ft²）` : ''}</p>` : '') +
+    (r.notes ? `<p class="rd-note">${esc(r.notes)}</p>` : '') +
+    (r.hbasis ? `<p class="rd-note">高度依据：${esc(r.hbasis)}</p>` : '') +
+    (links ? `<div class="rd-links">${links}</div>` : '');
+  $('readout').hidden = false;
+  $('results').hidden = true;
+}
+
+function comparePair(role, mid, cid, btn) {
+  if (mode !== 'pair') switchMode('pair');
+  closeDetail();
+  const mr = BY_ID[mid], cr = BY_ID[cid];
+  if (!mr || !cr) return;
+  if (focusCat) setCategory('');
+  selectedIds.add(mid); selectedIds.add(cid);
+  btn?.setAttribute('aria-pressed', 'true');
+  fields.M.x = mr.anchor[0]; fields.M.y = mr.anchor[1];
+  fields.C.x = cr.anchor[0]; fields.C.y = cr.anchor[1];
+  setZoom(3.15);
+  fields.M.svg.querySelector(`.building[data-id="${mid}"]`)?.classList.add('selected');
+  fields.C.svg.querySelector(`.building[data-id="${cid}"]`)?.classList.add('selected');
+  addPin('M', mr.anchor, PAL[mr.cat].fill);
+  addPin('C', cr.anchor, PAL[cr.cat].fill);
+
+  const fmtStat = r => {
+    const a = r.val ? `占地约 ${r.val.toLocaleString('zh-CN')} ㎡` : '地下/连体';
+    const g = r.gfa_est ? ` · 建面约 ${r.gfa_est.toLocaleString('zh-CN')} ㎡` : '';
+    const f = r.floors ? ` · ${r.floors}层` : '';
+    return `${a}${g}${f} · 网格 ${r.cell}`;
+  };
+  $('prTitle').textContent = `同尺度建筑对照（315%）· ${role}`;
+  $('prBody').innerHTML =
+    `<div class="pr-side m"><h4>${mr.id} · ${esc(mr.name)}</h4><div class="pr-stat">${fmtStat(mr)}</div><p>${esc(mr.uses)}</p></div>` +
+    `<div class="pr-div"></div>` +
+    `<div class="pr-side c"><h4>${cr.id} · ${esc(cr.name)}</h4><div class="pr-stat">${fmtStat(cr)}</div><p>${esc(cr.uses)}</p></div>`;
+  $('pairReadout').hidden = false;
+}
+
+// Ruler Tool
+function svgPoint(svg, clientX, clientY) {
+  const pt = svg.createSVGPoint();
+  pt.x = clientX; pt.y = clientY;
+  return pt.matrixTransform(svg.getScreenCTM().inverse());
+}
+function clearRuler(k) {
+  const p = fields[k];
+  if (!p) return;
+  p.svg.querySelector('.ruler-g')?.remove();
+  $('rbadge' + k).hidden = true;
+  delete rulerState[k];
+}
+function toggleRuler(on) {
+  rulerOn = on;
+  $('btnRuler').setAttribute('aria-pressed', String(on));
+  $$('.viewport').forEach(v => v.classList.toggle('ruler-mode', on));
+  if (!on) Object.keys(fields).forEach(clearRuler);
+}
+function handleRulerClick(p, clientX, clientY) {
+  const pt = svgPoint(p.svg, clientX, clientY);
+  const st = rulerState[p.k];
+  if (!st || st.p2) {
+    clearRuler(p.k);
+    const g = document.createElementNS(NS, 'g');
+    g.setAttribute('class', 'ruler-g');
+    g.innerHTML = `<circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="9" fill="#1E6091" stroke="#FFF" stroke-width="3"/>`;
+    p.svg.appendChild(g);
+    rulerState[p.k] = { p1: pt, p2: null, g };
+    $('rbadge' + p.k).textContent = '已选起点 · 点击第二点测距';
+    $('rbadge' + p.k).hidden = false;
+  } else {
+    st.p2 = pt;
+    const dist = Math.hypot(pt.x - st.p1.x, pt.y - st.p1.y);
+    const walkMin = Math.max(1, Math.round(dist / 78));
+    st.g.innerHTML =
+      `<line x1="${st.p1.x.toFixed(1)}" y1="${st.p1.y.toFixed(1)}" x2="${pt.x.toFixed(1)}" y2="${pt.y.toFixed(1)}" stroke="#FFF" stroke-width="8" opacity="0.9"/>` +
+      `<line x1="${st.p1.x.toFixed(1)}" y1="${st.p1.y.toFixed(1)}" x2="${pt.x.toFixed(1)}" y2="${pt.y.toFixed(1)}" stroke="#C45A3B" stroke-width="3.5" stroke-dasharray="10 6"/>` +
+      `<circle cx="${st.p1.x.toFixed(1)}" cy="${st.p1.y.toFixed(1)}" r="8" fill="#C45A3B" stroke="#FFF" stroke-width="2.5"/>` +
+      `<circle cx="${pt.x.toFixed(1)}" cy="${pt.y.toFixed(1)}" r="8" fill="#C45A3B" stroke="#FFF" stroke-width="2.5"/>`;
+    $('rbadge' + p.k).textContent = `直线距离 ${Math.round(dist).toLocaleString('zh-CN')} m · 步行约 ${walkMin} 分钟（再点重测）`;
+    $('rbadge' + p.k).hidden = false;
+  }
+}
+
+function bindViewport(k) {
+  const el = $('view' + k);
+  const svg = el.querySelector('svg');
+  const [cx, cy, W, H] = FRAMES[k];
+  const p = { k, el, svg, cx, cy, W, H, x: cx, y: cy };
+  fields[k] = p;
+  let drag = null, moved = false;
+
+  el.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    const hit = e.target.closest('.building, .mapname, .live-pill');
+    drag = { sx: e.clientX, sy: e.clientY, x0: p.x, y0: p.y, id: hit && (hit.dataset.id || hit.dataset.ref) };
+    moved = false;
+    el.setPointerCapture(e.pointerId);
+    $('hover').hidden = true;
+  });
+  el.addEventListener('pointermove', e => {
+    if (!drag) {
+      if (rulerOn) { $('hover').hidden = true; return; }
+      const hit = e.target.closest('.building, .mapname, .live-pill');
+      const r = hit && BY_ID[hit.dataset.id || hit.dataset.ref];
+      if (r && e.pointerType === 'mouse') {
+        const areaStr = r.val ? `占地约 ${r.val.toLocaleString('zh-CN')} ㎡` : '仅列建面';
+        const gfaStr = r.gfa_est ? ` · 建面约 ${r.gfa_est.toLocaleString('zh-CN')} ㎡` : '';
+        $('hover').innerHTML = `<b>${r.id} · ${esc(r.name)}</b><small>${esc(r.cat)} · ${esc(r.area)} · ${areaStr}${gfaStr}</small>`;
+        $('hover').hidden = false;
+        $('hover').style.left = Math.min(e.clientX + 14, window.innerWidth - $('hover').offsetWidth - 10) + 'px';
+        $('hover').style.top = Math.min(e.clientY + 14, window.innerHeight - $('hover').offsetHeight - 10) + 'px';
+      } else { $('hover').hidden = true; }
+      return;
+    }
+    const dx = e.clientX - drag.sx, dy = e.clientY - drag.sy;
+    if (Math.hypot(dx, dy) > 4) moved = true;
+    if (moved && !rulerOn && zoom > 1) {
+      el.classList.add('grabbing');
+      p.x = drag.x0 - dx * p.W / (zoom * el.clientWidth);
+      p.y = drag.y0 - dy * p.H / (zoom * el.clientHeight);
+      updateViews();
+    }
+  });
+  el.addEventListener('pointerup', e => {
+    if (drag && !moved) {
+      if (rulerOn) handleRulerClick(p, e.clientX, e.clientY);
+      else if (drag.id) showDetail(drag.id, false);
+      else closeDetail();
+    }
+    drag = null; el.classList.remove('grabbing');
+  });
+  el.addEventListener('pointercancel', () => { drag = null; el.classList.remove('grabbing'); });
+  el.addEventListener('pointerleave', () => { $('hover').hidden = true; });
+  el.addEventListener('dblclick', e => {
+    if (rulerOn) return;
+    const b = el.getBoundingClientRect();
+    setZoom(zoom * 1.55, p, [(e.clientX - b.left) / b.width - 0.5, (e.clientY - b.top) / b.height - 0.5]);
+  });
+  el.addEventListener('wheel', e => {
+    e.preventDefault();
+    const b = el.getBoundingClientRect();
+    setZoom(zoom * (e.deltaY < 0 ? 1.18 : 1 / 1.18), p, [(e.clientX - b.left) / b.width - 0.5, (e.clientY - b.top) / b.height - 0.5]);
+  }, { passive: false });
+}
+
+// 1:1 Overlay Comparator
+const ov = { dx: 0, dy: 0, zoom: 1, drag: null };
+function updateOverlay() {
+  const svg = $('ovSvg');
+  const w = 2240 / ov.zoom, h = 2240 / ov.zoom;
+  svg.setAttribute('viewBox', `${(-w / 2).toFixed(1)} ${(-h / 2).toFixed(1)} ${w.toFixed(1)} ${h.toFixed(1)}`);
+  $('ovTop').setAttribute('transform', `translate(${ov.dx.toFixed(1)} ${ov.dy.toFixed(1)})`);
+  $('ovOffset').textContent = `哥大相对曼大偏移：ΔX = ${Math.round(ov.dx)} m，ΔY = ${Math.round(ov.dy)} m（1 : 1 真实米制叠合）`;
+  const rect = svg.getBoundingClientRect();
+  if (rect.width > 0) {
+    const pxPerM = Math.min(rect.width, rect.height) / w;
+    const nice = [500, 200, 100, 50].find(v => v * pxPerM <= 120) || 50;
+    $('barOV').style.width = Math.round(nice * pxPerM) + 'px';
+    $('lenOV').textContent = nice + ' m';
+  }
+}
+function initOverlay() {
+  const vp = $('ovViewport');
+  vp.addEventListener('pointerdown', e => {
+    if (e.button !== 0) return;
+    ov.drag = { sx: e.clientX, sy: e.clientY, dx0: ov.dx, dy0: ov.dy };
+    vp.setPointerCapture(e.pointerId);
+  });
+  vp.addEventListener('pointermove', e => {
+    if (!ov.drag) return;
+    const rect = $('ovSvg').getBoundingClientRect();
+    const scale = (2240 / ov.zoom) / Math.min(rect.width, rect.height);
+    ov.dx = ov.drag.dx0 + (e.clientX - ov.drag.sx) * scale;
+    ov.dy = ov.drag.dy0 + (e.clientY - ov.drag.sy) * scale;
+    updateOverlay();
+  });
+  vp.addEventListener('pointerup', () => { ov.drag = null; });
+  vp.addEventListener('pointercancel', () => { ov.drag = null; });
+  vp.addEventListener('wheel', e => {
+    e.preventDefault();
+    ov.zoom = clamp(ov.zoom * (e.deltaY < 0 ? 1.15 : 1 / 1.15), 0.75, 4.5);
+    updateOverlay();
+  }, { passive: false });
+  $('ovOpM').addEventListener('input', e => { $('ovBase').style.opacity = e.target.value; $('ovOpMVal').textContent = Math.round(e.target.value * 100) + '%'; });
+  $('ovOpC').addEventListener('input', e => { $('ovTop').style.opacity = e.target.value; $('ovOpCVal').textContent = Math.round(e.target.value * 100) + '%'; });
+  $('ovMonoBtn').onclick = () => {
+    const on = $('ovMonoBtn').getAttribute('aria-pressed') !== 'true';
+    $('ovMonoBtn').setAttribute('aria-pressed', String(on));
+    $('ovSvg').classList.toggle('ov-mono', on);
+  };
+  $$('[data-ov]').forEach(b => b.onclick = () => {
+    const p = b.dataset.ov;
+    if (p === 'center') { ov.dx = 0; ov.dy = 0; ov.zoom = 1; }
+    else if (p === 'quad') {
+      const m = BY_ID.M29.anchor, c = BY_ID.C01.anchor;
+      ov.dx = m[0] - c[0]; ov.dy = m[1] - c[1]; ov.zoom = 1.55;
+    } else if (p === 'lib') {
+      const m = BY_ID.M36.anchor, c = BY_ID.C02.anchor;
+      ov.dx = m[0] - c[0]; ov.dy = m[1] - c[1]; ov.zoom = 1.65;
+    } else if (p === 'mv') {
+      const m = BY_ID.M80.anchor, c = BY_ID.C53.anchor;
+      ov.dx = m[0] - c[0]; ov.dy = m[1] - c[1]; ov.zoom = 1.45;
+    }
+    updateOverlay();
+  });
+}
+
+function switchMode(m) {
+  mode = m;
+  closeDetail(); toggleRuler(false);
+  $('tabPair').setAttribute('aria-pressed', String(m === 'pair'));
+  $('tabOverlay').setAttribute('aria-pressed', String(m === 'overlay'));
+  $('tabAux').setAttribute('aria-pressed', String(m === 'aux'));
+  $('stagePair').hidden = m !== 'pair';
+  $('stageOverlay').hidden = m !== 'overlay';
+  $('stageAux').hidden = m !== 'aux';
+  $('pairBar').hidden = m !== 'pair';
+  $('toolbarMap').hidden = m === 'overlay';
+  $('legendRow').hidden = m === 'overlay';
+  if (m === 'overlay') requestAnimationFrame(updateOverlay);
+  else {
+    zoom = 1;
+    activeFields().forEach(p => { p.x = p.cx; p.y = p.cy; });
+    requestAnimationFrame(updateViews);
+  }
+}
+
+function resetAll() {
+  closeDetail(); toggleRuler(false); setCategory('');
+  $('q').value = ''; $('results').hidden = true;
+  zoom = 1;
+  activeFields().forEach(p => { p.x = p.cx; p.y = p.cy; });
+  updateViews();
+}
+
+function runSearch() {
+  const raw = $('q').value.trim().toLowerCase().replaceAll(' ', '');
+  const hits = ITEMS.filter(r =>
+    [r.id, r.name, r.short, r.area, r.school, r.cat, r.uses, ALIASES[r.id] || '']
+      .join('|').toLowerCase().replaceAll(' ', '').includes(raw)
+  ).slice(0, 45);
+  $('results').innerHTML = hits.length
+    ? hits.map(r =>
+        `<button type="button" data-id="${r.id}">` +
+        `<i class="sw" style="background:${PAL[r.cat].fill}"></i>` +
+        `<span class="rid">${r.id}</span>` +
+        `<span>${esc(r.name)}<small>${esc(r.school)} · ${esc(r.area)} · 网格 ${esc(r.cell)}</small></span>` +
+        `</button>`
+      ).join('')
+    : '<em>未找到匹配建筑</em>';
+  $('results').hidden = false;
+}
+
+function renderDirectory() {
+  const sc = $('dirScope').value;
+  const cat = $('dirCat').value;
+  const q = $('dirQ').value.trim().toLowerCase();
+  const list = ITEMS.filter(r => {
+    if (sc === 'M' && !r.id.startsWith('M')) return false;
+    if (sc === 'C' && !r.id.startsWith('C')) return false;
+    if (sc === 'C_ms' && r.area !== '晨边高地') return false;
+    if (sc === 'C_mv' && r.area !== '曼哈顿维尔') return false;
+    if (sc === 'C_cu' && r.area !== '欧文医学中心') return false;
+    if (sc === 'C_bk' && r.area !== '贝克体育区') return false;
+    if (cat && r.cat !== cat) return false;
+    if (q && ![r.id, r.name, r.area, r.uses, ALIASES[r.id] || ''].join(' ').toLowerCase().includes(q)) return false;
+    return true;
+  });
+  $('dirCount').textContent = `显示 ${list.length} / ${ITEMS.length} 项`;
+  $('dirBody').innerHTML = list.map(r =>
+    `<tr data-id="${r.id}">` +
+    `<td><b>${r.id}</b></td>` +
+    `<td><i class="sw" style="background:${PAL[r.cat].fill};vertical-align:-2px;margin-right:6px"></i>${esc(r.name)}${r.partner ? '<span class="tag-part">合作</span>' : ''}</td>` +
+    `<td>${esc(r.area)}</td>` +
+    `<td>${esc(r.uses)}</td>` +
+    `<td class="num">${r.val ? r.val.toLocaleString('zh-CN') : '—'}</td>` +
+    `<td class="num">${r.gfa_est ? r.gfa_est.toLocaleString('zh-CN') : (r.gfa ? r.gfa.toLocaleString('zh-CN') : '—')}</td>` +
+    `<td class="num">${r.floors ? r.floors + '层' : '—'}${r.high ? ' / ' + r.high + 'm' : ''}</td>` +
+    `<td class="num"><b>${esc(r.cell)}</b></td>` +
+    `</tr>`
+  ).join('');
+}
+
+// Init
+'MCRAHB'.split('').forEach(bindViewport);
+initOverlay();
+
+$('tabPair').onclick = () => switchMode('pair');
+$('tabOverlay').onclick = () => switchMode('overlay');
+$('tabAux').onclick = () => switchMode('aux');
+$('btnZoomIn').onclick = () => setZoom(zoom * 1.35);
+$('btnZoomOut').onclick = () => setZoom(zoom / 1.35);
+$('btnReset').onclick = resetAll;
+$('btnRuler').onclick = () => toggleRuler(!rulerOn);
+$('btnCloseDetail').onclick = closeDetail;
+$('btnClosePair').onclick = closeDetail;
+$('btnKpiToggle').onclick = () => {
+  const s = $('kpiStrip'); const next = !s.hidden; s.hidden = next;
+  $('btnKpiToggle').setAttribute('aria-pressed', String(!next));
+};
+[['togLabels','hide-labels'],['togTrees','hide-trees'],['togShadows','hide-shadows'],['togGrid','hide-grid'],['togHalos','hide-halos'],['togSurr','hide-surr']].forEach(([id, cls]) => {
+  $(id).onclick = () => {
+    const on = !document.body.classList.toggle(cls);
+    $(id).setAttribute('aria-pressed', String(on));
+    if (id === 'togLabels') activeFields().forEach(refreshLiveLabels);
+  };
+});
+$$('.leg-btn').forEach(b => b.onclick = () => setCategory(focusCat === b.dataset.cat ? '' : b.dataset.cat));
+$$('.pair-chip').forEach(b => b.onclick = () => {
+  if (b.getAttribute('aria-pressed') === 'true') { resetAll(); return; }
+  comparePair(b.dataset.role, b.dataset.m, b.dataset.c, b);
+});
+$('q').addEventListener('focus', runSearch);
+$('q').addEventListener('input', runSearch);
+$('q').addEventListener('keydown', e => { if (e.key === 'Enter') $('results').querySelector('button')?.click(); });
+$('results').addEventListener('click', e => {
+  const b = e.target.closest('button[data-id]');
+  if (!b) return;
+  showDetail(b.dataset.id, true);
+  $('q').value = BY_ID[b.dataset.id].name;
+});
+document.addEventListener('pointerdown', e => { if (!$('searchWrap').contains(e.target)) $('results').hidden = true; });
+$('btnDir').onclick = () => { renderDirectory(); $('dirDlg').showModal(); };
+$('btnCloseDir').onclick = () => $('dirDlg').close();
+$('dirScope').onchange = renderDirectory;
+$('dirCat').onchange = renderDirectory;
+$('dirQ').oninput = renderDirectory;
+$('dirBody').addEventListener('click', e => {
+  const tr = e.target.closest('tr[data-id]');
+  if (!tr) return;
+  $('dirDlg').close();
+  showDetail(tr.dataset.id, true);
+});
+$('btnAbout').onclick = () => $('aboutDlg').showModal();
+$('btnCloseAbout').onclick = () => $('aboutDlg').close();
+document.addEventListener('keydown', e => {
+  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); $('q').focus(); $('q').select(); }
+  if (e.key === 'Escape') { $('results').hidden = true; if (rulerOn) toggleRuler(false); else closeDetail(); }
+});
+window.addEventListener('resize', () => { if (mode === 'overlay') updateOverlay(); else updateViews(); });
+updateViews();
+const h0 = location.hash.slice(1);
+if (h0 === 'overlay') switchMode('overlay');
+else if (h0 === 'aux') switchMode('aux');
+</script>
+</body>
+</html>

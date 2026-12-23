@@ -1,0 +1,34 @@
+[
+ {
+  "oid": "R18722979",
+  "name": "University of Edinburgh Bioquarter",
+  "alt_name": "",
+  "operator": "",
+  "building": "",
+  "amenity": "university",
+  "addr": "",
+  "levels": "",
+  "height": "",
+  "area": 215020.1,
+  "cx": -3.135944,
+  "cy": 55.921374,
+  "ver": "",
+  "ts": ""
+ },
+ {
+  "oid": "W607971776",
+  "name": "University of Edinburgh - Little France Campus",
+  "alt_name": "",
+  "operator": "University of Edinburgh Medical School",
+  "building": "",
+  "amenity": "university",
+  "addr": "",
+  "levels": "",
+  "height": "",
+  "area": 33871.8,
+  "cx": -3.13798,
+  "cy": 55.922133,
+  "ver": "",
+  "ts": ""
+ }
+]
