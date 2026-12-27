@@ -1,0 +1,1186 @@
+{
+  "M16": {
+    "id": "M16",
+    "name": "Humanities Bridgeford Street",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page13.html",
+      "https://www.manchester.ac.uk/discover/maps/interactive-map/",
+      "OSM manc.osm RELATION 1839030 (building:levels=2)"
+    ],
+    "real_summary": "Opened in 1970 by Hanson, Kantorowich, Schonegevel & Skacel as the Architecture & Planning Building, Humanities Bridgeford Street is a low-slung two-storey brutalist complex built in heavy textured grey concrete (not brick) arranged around a deep internal courtyard. Street facades are stark, solid concrete planes relieved by recessed horizontal ribbon windows and cantilevered concrete fascia overhangs, topped by a flat grey asphalt/gravel roof.",
+    "massing_type": "brutalist_concrete_courtyard",
+    "use_osm_parts": false,
+    "parts_override": [
+      "2-storey square brutalist concrete perimeter range enclosing a large central open courtyard (inner ring in footprint)",
+      "Deep projecting upper concrete fascia parapet over recessed ground-floor shadow plinth"
+    ],
+    "facade": {
+      "primary_material": "textured_precast_concrete",
+      "wall_hex": "#9E9D98",
+      "wall_hex2": "#888782",
+      "trim_hex": "#B4B3AE",
+      "plinth_hex": "#75746F",
+      "glass_hex": "#2A363E",
+      "mullion_hex": "#3B3F44",
+      "wwr": 0.28,
+      "bay_width_m": 5.5,
+      "floors_visible": 2,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "Uncompromising 1970 brutalist board-marked/exposed-aggregate grey concrete panels with strong horizontal slab bands, deeply recessed dark-framed windows, and generous blank concrete stretches around an internal courtyard."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7B7D80",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Square 2F concrete donut roof with open landscaped internal courtyard in centre, light-grey weathered membrane/gravel roof deck, linear studio roof lights, and low rooftop plant housings."
+    }
+  },
+  "M17": {
+    "id": "M17",
+    "name": "Arthur Lewis Building",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Arthur_Lewis_Building",
+      "https://commons.wikimedia.org/wiki/File:Arthur_Lewis_Building,_University_of_Manchester.jpg",
+      "OSM manc.osm WAY 135918199 (building:levels=3)"
+    ],
+    "real_summary": "Completed in 2007 by The Fairhursts Design Group for Social Sciences and SEED, the Arthur Lewis Building is a crisp 3-to-4-storey contemporary academic block combining light neutral-grey/buff architectural rainscreen panels with large glazed curtain-wall bays shielded by external horizontal silver aluminium solar-shading louvres. From above it reads as a compact rectangular modern volume with a light grey membrane roof, central atrium glazing, and screened plant enclosure.",
+    "massing_type": "modern_curtain_louvres",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-to-4-storey modern rectangular teaching/office block with glazed double-height entrance corner",
+      "Recessed central glazed atrium lightwell and screened rooftop plant box"
+    ],
+    "facade": {
+      "primary_material": "rainscreen_panel_and_curtain_wall",
+      "wall_hex": "#C8C5BC",
+      "wall_hex2": "#8C9298",
+      "trim_hex": "#D5D8DC",
+      "plinth_hex": "#5E646B",
+      "glass_hex": "#334C5C",
+      "mullion_hex": "#7A828A",
+      "wwr": 0.50,
+      "bay_width_m": 4.8,
+      "floors_visible": 4,
+      "window_style": "curtain_wall_mullions",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": false,
+      "special_details": "BREEAM Very Good 2007 facade with prominent external silver-aluminium horizontal brise-soleil solar shading louvres projecting across the main glazed curtain-wall elevations, balanced by solid pale stone-grey cladding bays."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#8B9095",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Clean pale-grey single-ply membrane flat roof with central glazed atrium skylights and a rectangular louvered mechanical plant enclosure."
+    }
+  },
+  "M18": {
+    "id": "M18",
+    "name": "University Place",
+    "verified_sources": [
+      "Photo-verified Wikimedia Commons street photo (board #22)",
+      "https://en.wikipedia.org/wiki/University_Place_(Manchester)",
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page14.html",
+      "OSM manc.osm WAY 354359689 (building:colour=#ffe4cd) + 4 building:part ways (637751757 grey 5F drum, 637822919, 637883926 6F, 637883927 7F)"
+    ],
+    "real_summary": "Photo-verified icon ('The Tin Can') designed by John McAslan + Partners (2008): facing Oxford Road sits a massive brushed silver-grey ribbed metallic cylindrical drum that is ALMOST COMPLETELY SOLID AND WINDOWLESS across its upper 4-5 storeys, floating above a 100% glazed single-storey circular foyer plinth. Behind the drum rise taller 6-7 storey rectangular warm buff/orange-brown terracotta-brick teaching wings with disciplined punched windows.",
+    "massing_type": "uniplace_zinc_drum_terracotta",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Front SW 37m cylindrical brushed silver-grey ribbed zinc drum (OSM 637751757, 5F) — SOLID WINDOWLESS upper cylinder (0% WWR) resting on a 100% clear-glazed 1F circular plinth",
+      "Rear NE 6F rectangular warm buff/terracotta-orange brick teaching block (OSM 637883926, ~35-40% punched windows) linked by glazed central atrium skylights",
+      "Upper 7F setback mechanical/teaching core (OSM 637883927) at rear"
+    ],
+    "facade": {
+      "primary_material": "ribbed_zinc_drum_and_terracotta_brick",
+      "wall_hex": "#B4BBC2",
+      "wall_hex2": "#D69B72",
+      "trim_hex": "#CFD5DB",
+      "plinth_hex": "#3B434B",
+      "glass_hex": "#2F4554",
+      "mullion_hex": "#4B525A",
+      "wwr": 0.25,
+      "bay_width_m": 4.8,
+      "floors_visible": 5,
+      "window_style": "solid_drum_and_punched_rear",
+      "ground_floor": "glazed_drum_plinth",
+      "solid_end_walls": true,
+      "special_details": "CRITICAL PHOTO-VERIFIED RULE: The cylindrical brushed pewter/silver-grey ribbed zinc 'Tin Can' drum has ZERO upper windows (solid vertical/ribbed metallic cladding above a fully glazed 1F circular plinth); only the taller warm buff/orange-brown brick rear wings have punched rectangular windows (~35% WWR)."
+    },
+    "roof": {
+      "shape": "drum_flat_silver",
+      "roof_hex": "#9FA6AD",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Unmistakable circular silver-grey flat metallic drum roof facing Oxford Road (OSM 637751757), backed by glazed atrium skylights and stepped grey membrane flat roofs on the 6F-7F rear terracotta wings."
+    }
+  },
+  "M19": {
+    "id": "M19",
+    "name": "Waterloo Place",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page11.html",
+      "Manchester City Council Grade II Listed record (Nos. 176-188 Oxford Road, c.1830-32)",
+      "OSM manc.osm WAY 135918197 (building:levels=1.5)"
+    ],
+    "real_summary": "Waterloo Place (Nos. 176–188 Oxford Road) is a Grade II listed late-Georgian terrace of seven unified three-bay domestic townhouses built around 1830–32, predating the Victorian university. Constructed in warm hand-made red brick with white painted Doric-columned doorcases, fanlights, and stone sills, it stands two main storeys plus basement and early-20th-century slate-roofed attic dormers beneath a continuous pitched Welsh slate roof.",
+    "massing_type": "georgian_redbrick_terrace",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Unified row of 7 three-bay Georgian red-brick townhouses along Oxford Road (2 main storeys + attic storey above raised basement)",
+      "Lower rear outrigger service wings behind main pitched terrace range"
+    ],
+    "facade": {
+      "primary_material": "georgian_red_brick",
+      "wall_hex": "#9B503E",
+      "wall_hex2": "#844233",
+      "trim_hex": "#E2DDD2",
+      "plinth_hex": "#6E5D50",
+      "glass_hex": "#253038",
+      "mullion_hex": "#ECE8DF",
+      "wwr": 0.24,
+      "bay_width_m": 4.0,
+      "floors_visible": 3,
+      "window_style": "georgian_sash_grid",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Grade II listed 1832 domestic Georgian terrace: crisp white-painted timber sash windows with stone lintels/sills, classical white Doric-columned entrance doorcases with semi-circular fanlights, and regular red-brick chimney stacks."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4B535B",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Continuous pitched dark grey Welsh slate double-pile roof running parallel to Oxford Road with regular brick party-wall chimney stacks and small attic dormers."
+    }
+  },
+  "M20": {
+    "id": "M20",
+    "name": "Kilburn Building",
+    "verified_sources": [
+      "Photo-verified Wikimedia Commons street photo (board #22)",
+      "https://en.wikipedia.org/wiki/Kilburn_Building",
+      "https://www.smartsystems.co.uk/case-study/kilburn-building",
+      "OSM manc.osm WAY 75361245 (building:colour=red, building:material=brick, roof:colour=grey) + 6 building:part ways (637887757-637887762)"
+    ],
+    "real_summary": "Photo-verified 1972 brutalist landmark by Building Design Partnership (famously called by Pevsner 'a big aggressive box of brick pier and vertical window strips'). Its elongated 3-to-4-storey facade is composed of closely spaced vertical rust-red/terracotta-brown brick fins separating very narrow, deeply recessed vertical slit windows, crowned by a heavy overhanging dark charcoal-black fascia cornice and featuring a projecting white-framed 2nd-floor picture-window box on Oxford Road.",
+    "massing_type": "brutalist_brick_fins",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Main 3F-4F stepped square brutalist brick-pier blocks (OSM 637887757, 637887758, 637887761 4F, 637887762 2.5F)",
+      "Heavy overhanging charcoal-black top fascia cornice running around the upper rooflines",
+      "Projecting white-framed 2nd-floor rectangular picture-window bay overlooking Oxford Road",
+      "Lower 0.75F-1.5F stepped piazza and service wings (OSM 637887759, 637887760)"
+    ],
+    "facade": {
+      "primary_material": "rust_red_brick_piers",
+      "wall_hex": "#9C4D3B",
+      "wall_hex2": "#823D2E",
+      "trim_hex": "#2D3136",
+      "plinth_hex": "#4B3A34",
+      "glass_hex": "#222E36",
+      "mullion_hex": "#2A2E33",
+      "wwr": 0.27,
+      "bay_width_m": 3.6,
+      "floors_visible": 4,
+      "window_style": "tall_vertical_slits",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED (#22): Deep vertical rust-red/terracotta brick fins ('CPU heatsink' rhythm) with narrow recessed vertical slit windows, heavy overhanging dark charcoal-black roof fascia band, and a projecting white-framed 2F box window on the Oxford Rd frontage."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7D7B78",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Multi-level stepped flat roofs confirmed by 6 OSM building:parts — grey asphalt/gravel lower decks (637887758/759), white skylight/membrane zone (760), and higher terracotta-red topped 4F/2.5F blocks (761/762) with black fascia borders."
+    }
+  },
+  "M21": {
+    "id": "M21",
+    "name": "Information Technology Building",
+    "verified_sources": [
+      "OSM manc.osm WAY 79819311 (building:colour=red, building:material=brick, roof:colour=red)",
+      "https://en.wikipedia.org/wiki/Kilburn_Building (UMRCC / Regional Computer Centre 1970-72 BDP complex)",
+      "https://www.manchester.ac.uk/discover/maps/interactive-map/"
+    ],
+    "real_summary": "Directly adjoining the northeast corner of the Kilburn Building on Booth Street West and Oxford Road, the Information Technology Building was constructed c.1970–72 alongside Kilburn by BDP to house the University of Manchester Regional Computer Centre (UMRCC). Matching Kilburn's brutalist palette, it is a compact 4-storey red-brick block with heavy vertical brick piers, sparse narrow recessed windows, solid brick plant/stair cores, and a flat red-brown aggregate roof.",
+    "massing_type": "brutalist_brick_fins",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey compact brutalist red-brick block abutting Kilburn's NE corner",
+      "Heavy dark charcoal upper fascia cornice and solid corner stair/service shafts"
+    ],
+    "facade": {
+      "primary_material": "rust_red_brick_piers",
+      "wall_hex": "#994B3A",
+      "wall_hex2": "#7F3B2D",
+      "trim_hex": "#30343A",
+      "plinth_hex": "#4E3C35",
+      "glass_hex": "#232F38",
+      "mullion_hex": "#2E3238",
+      "wwr": 0.24,
+      "bay_width_m": 4.2,
+      "floors_visible": 4,
+      "window_style": "tall_vertical_slits",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Sister BDP 1970s UMRCC brutalist block to Kilburn: heavy rust-red brick walls with narrow vertical recessed glazing strips, large windowless server/plant wall expanses, and dark charcoal roof edge fascia."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#8A4D3E",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "OSM explicitly tags roof:colour=red; flat red-brown mineral felt/aggregate roof deck with rooftop chiller/HVAC plant screens."
+    }
+  },
+  "M22": {
+    "id": "M22",
+    "name": "Dental Hospital",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/University_Dental_Hospital_of_Manchester",
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page12.html",
+      "OSM manc.osm RELATION 1839022 (Dental School and Hospital multipolygon)"
+    ],
+    "real_summary": "Originally the Turner Dental Hospital (1939–40 by Hubert Worthington, expanded with a fourth wing in 1951–52), the Dental Hospital on Higher Cambridge Street is a disciplined interwar/post-war red-brick quadrangle wrapped in crisp horizontal white Portland stone stringcourse bands and window dressings. Its four 5-storey ranges enclose a central lightwell courtyard and are anchored by a neat stepped corner stair/clock-style tower beneath flat parapet roofs.",
+    "massing_type": "interwar_redbrick_stone_bands",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-wing 5-storey red-brick quadrangle enclosing a central lightwell courtyard (inner ring in footprint)",
+      "Slightly taller corner architectural tower block facing Higher Cambridge Street / Bridgeford Street",
+      "Setback modern rooftop clinical/plant extension on upper deck"
+    ],
+    "facade": {
+      "primary_material": "red_brick_with_stone_bands",
+      "wall_hex": "#9D4E3D",
+      "wall_hex2": "#894233",
+      "trim_hex": "#DDD6C8",
+      "plinth_hex": "#B5ACA0",
+      "glass_hex": "#2B3A45",
+      "mullion_hex": "#D8D4CA",
+      "wwr": 0.28,
+      "bay_width_m": 4.2,
+      "floors_visible": 5,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": true,
+      "special_details": "Hubert Worthington 1939-40 civic red-brick architecture accented with bold horizontal white Portland stone cornice/sill bands, pale stone entrance portico, and clean punched clinic windows."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7D7F82",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Hollow square 5F courtyard roof with grey asphalt/membrane flat decks, stone parapet copings, corner tower flat cap, and clinical rooftop ventilation plant."
+    }
+  },
+  "M23": {
+    "id": "M23",
+    "name": "Martin Harris Centre for Music and Drama",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page10.html",
+      "https://oxfordroadcorridor.com/places/martin-harris-centre/",
+      "https://www.manchester.ac.uk/discover/maps/interactive-map/"
+    ],
+    "real_summary": "Created by uniting two early-20th-century university buildings (1901/1909 Whitworth Engineering & Physics Laboratories), the Martin Harris Centre pairs historic Edwardian red-brick and buff terracotta-dressed wings with a sleek contemporary 2003 standing-seam zinc-clad central performance infill. The historic wings have tall arched/mullioned windows and dark Welsh slate pitched roofs, while the zinc-clad concert hall and theatre box is largely windowless above a glazed foyer.",
+    "massing_type": "edwardian_redbrick_zinc_infill",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Two flanking 3-storey Edwardian red-brick and terracotta heritage wings with pitched dark slate roofs",
+      "Contemporary 2003 central standing-seam silver-grey zinc concert/drama fly-tower infill (windowless upper acoustic box over glazed entrance foyer)"
+    ],
+    "facade": {
+      "primary_material": "red_brick_terracotta_and_zinc",
+      "wall_hex": "#9C493A",
+      "wall_hex2": "#9AA2AA",
+      "trim_hex": "#C9AF91",
+      "plinth_hex": "#785D4C",
+      "glass_hex": "#283842",
+      "mullion_hex": "#4A4F55",
+      "wwr": 0.26,
+      "bay_width_m": 4.8,
+      "floors_visible": 3,
+      "window_style": "edwardian_arched_sash",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Architectural hybrid: Edwardian red-brick facades with buff terracotta/sandstone bands and arched windows flanking a modern silver-grey zinc standing-seam acoustic performance hall block."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4E565E",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Dark grey Welsh slate pitched roofs on the Edwardian brick wings bracketing the lighter silver-grey standing-seam zinc roof of the 2003 central concert/theatre infill."
+    }
+  },
+  "M24": {
+    "id": "M24",
+    "name": "Coupland Building 1",
+    "verified_sources": [
+      "https://manchestervictorianarchitects.org.uk/buildings/physical-laboratory-owens-college-coupland-street",
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page10.html",
+      "https://www.manchester.ac.uk/discover/maps/interactive-map/"
+    ],
+    "real_summary": "Coupland Building 1 (the early-1900s west annex to J.W. Beaumont's Physical Laboratory, famed for hosting Alan Turing and the Ferranti Mark I computer) is a solid 4-storey Edwardian academic block in rich Manchester red brick with buff/white stone window dressings, moulded cornices, and stringcourses. Tall, evenly spaced traditional sash windows give a restrained masonry ratio beneath steeply pitched dark grey Welsh slate roofs.",
+    "massing_type": "edwardian_redbrick_terracotta",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey Edwardian red-brick rectangular block along Coupland Street",
+      "Steeply pitched Welsh slate hipped/gabled roofs with brick chimney stacks"
+    ],
+    "facade": {
+      "primary_material": "edwardian_red_brick",
+      "wall_hex": "#9E4A3A",
+      "wall_hex2": "#863E30",
+      "trim_hex": "#CFC2AE",
+      "plinth_hex": "#7D6A5A",
+      "glass_hex": "#25333C",
+      "mullion_hex": "#D8D3C8",
+      "wwr": 0.28,
+      "bay_width_m": 4.2,
+      "floors_visible": 4,
+      "window_style": "edwardian_arched_sash",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "1901-1912 J.W. Beaumont Edwardian academic red brick with crisp pale sandstone lintels, keystones, horizontal stone stringcourses, and historic computing heritage plaque."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4B525A",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Steep dark charcoal-grey Welsh slate pitched roof with dormer/ridge vents, red-brick chimneys, and minor flat lead infill valleys."
+    }
+  },
+  "M25": {
+    "id": "M25",
+    "name": "Manchester Museum",
+    "verified_sources": [
+      "Photo-verified OldQuadrangle/Renders/Street.png & Quad.png (board #16)",
+      "https://www.purcelluk.com/projects/manchester-museum/",
+      "https://www.placenorthwest.co.uk/manchester-museum-reopens-after-15m-hello-future-transformation/",
+      "OSM manc.osm 8 building:part ways (637894274, 637894676 6.5F turret, 637901620 & 637903298 gabled wings)"
+    ],
+    "real_summary": "Photo-verified Alfred Waterhouse neo-Gothic museum (1890) forming the northeast Oxford Road frontage of the Old Quadrangle: weathered golden-buff Darley Dale sandstone with stepped pinnacle buttresses, tall Gothic mullioned/arched gallery bays (~28% glass), and a steep WARM TERRACOTTA-RED CLAY TILE pitched roof with a central glazed ridge skylight lantern. Slotted into its rear/SW courtyard is Purcell's 2023 two-storey 'Hello Future' extension clad in bespoke emerald green-glazed Darwen terracotta tiles with star reliefs.",
+    "massing_type": "waterhouse_gothic_green_terracotta",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Main 3-4F Waterhouse neo-Gothic Oxford Road range in Darley Dale sandstone with steep terracotta-red clay tile gabled roof and long glazed ridge skylight lantern",
+      "Slender Gothic corner/stair turret (OSM 637894676) with slate/lead conical cap",
+      "Two gabled rear/side stone wings (OSM 637901620, 637903298) with terracotta tile roofs",
+      "Purcell 2023 2-storey courtyard extension clad in glossy emerald green-glazed Darwen terracotta tiles (#3E7058) with glazed Oxford Road accessible entrance"
+    ],
+    "facade": {
+      "primary_material": "darley_dale_sandstone",
+      "wall_hex": "#BEA890",
+      "wall_hex2": "#3E7058",
+      "trim_hex": "#D6C2A2",
+      "plinth_hex": "#857462",
+      "glass_hex": "#253439",
+      "mullion_hex": "#8E7B68",
+      "wwr": 0.28,
+      "bay_width_m": 4.8,
+      "floors_visible": 4,
+      "window_style": "gothic_lancet_mullioned",
+      "ground_floor": "gothic_arched_base",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED: Warm golden-buff Darley Dale sandstone (68-75% solid masonry) with stepped buttresses, pinnacle finials, pointed Gothic arches, terracotta-red clay tile roof with continuous glass ridge lantern, PLUS Purcell's 2023 emerald green-glazed terracotta courtyard wing (#3E7058)."
+    },
+    "roof": {
+      "shape": "pitched_terracotta",
+      "roof_hex": "#B1573C",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Warm terracotta-red clay tile steep pitched roofs (#B1573C) crowned by a long central blue-grey glazed ridge skylight lantern over the Fossil/Living Worlds gallery, contrasted with the flat modern roof of Purcell's 2023 green-terracotta courtyard wing."
+    }
+  },
+  "M26": {
+    "id": "M26",
+    "name": "Rutherford Building",
+    "verified_sources": [
+      "Historic England Grade II NHLE 1402635 (Rutherford Building and Hopkinson Memorial Wing, 1898-1901)",
+      "https://www.manchester.ac.uk/about/news/rutherford-building-refurbishment/",
+      "https://commons.wikimedia.org/wiki/Category:Rutherford_Building,_University_of_Manchester"
+    ],
+    "real_summary": "Grade II listed (NHLE 1402635) former Physical Laboratory designed by James William Beaumont (1898–1901) where Ernest Rutherford discovered the atomic nucleus and split the atom. Built in warm red brick heavily dressed with buff sandstone/terracotta bands, moulded cornices, arched entranceways, and tall Edwardian mullioned sash windows across 4 storeys beneath steeply pitched dark grey Welsh slate roofs.",
+    "massing_type": "edwardian_redbrick_terracotta",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey Grade II Edwardian red-brick main laboratory block fronting Coupland Street with decorative arched stone entrance",
+      "Hopkinson Memorial Wing and rear brick laboratory wings under pitched dark Welsh slate roofs"
+    ],
+    "facade": {
+      "primary_material": "edwardian_red_brick",
+      "wall_hex": "#9E4A3A",
+      "wall_hex2": "#883F31",
+      "trim_hex": "#D0C0A8",
+      "plinth_hex": "#7D6A59",
+      "glass_hex": "#25333B",
+      "mullion_hex": "#DAD5C9",
+      "wwr": 0.28,
+      "bay_width_m": 4.5,
+      "floors_visible": 4,
+      "window_style": "edwardian_arched_sash",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Grade II listed 1900 J.W. Beaumont red-brick laboratory with generous buff sandstone & terracotta quoins, stringcourses, arched doorway hood, and tall white-framed multi-pane sash windows."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4B535B",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Steeply pitched dark charcoal-grey Welsh slate gable/hip roofs with period louvred ridge ventilators, tall red-brick chimney stacks, and minor modern plant tucked into internal roof valleys."
+    }
+  },
+  "M27": {
+    "id": "M27",
+    "name": "Alan Turing Building",
+    "verified_sources": [
+      "Photo-verified Wikimedia Commons street photo (board #22)",
+      "https://en.wikipedia.org/wiki/Alan_Turing_Building",
+      "https://www.architecture.com/ (Sheppard Robson 2007)",
+      "OSM manc.osm WAY 334619210 & WAY 334619208 (Photon Science Institute) & WAY 1067019871 (roof)"
+    ],
+    "real_summary": "Photo-verified Sheppard Robson building (2007) on Upper Brook Street housing Mathematics, Astrophysics, and the Photon Science Institute: NOT ochre terracotta, but THREE bold cantilevered/stepped SLATE-GREY / GUNMETAL-GREY metallic zinc 'finger' blocks with narrow flush horizontal ribbon windows (~33% WWR) rising above a dark charcoal-brick base. Overhead, an exposed pale silver-grey skeletal steel oversailing roof pergola ties the blocks together above a glazed central atrium and large photovoltaic solar array.",
+    "massing_type": "turing_gunmetal_fingers_pergola",
+    "use_osm_parts": false,
+    "parts_override": [
+      "THREE bold cantilevered/stepped 4-storey slate-grey/gunmetal metallic zinc 'finger' wings projecting toward Upper Brook Street",
+      "Dark charcoal-brick ground/lower plinth base beneath cantilevered upper fingers",
+      "Full-height glazed central atrium bridging the main mathematics & Photon Science wings",
+      "Oversailing pale silver-grey skeletal structural steel roof pergola canopy spanning across the blocks (OSM WAY 1067019871) with PV solar array"
+    ],
+    "facade": {
+      "primary_material": "gunmetal_zinc_cladding",
+      "wall_hex": "#5C646D",
+      "wall_hex2": "#484F57",
+      "trim_hex": "#B8C0C8",
+      "plinth_hex": "#373B41",
+      "glass_hex": "#2A3D4A",
+      "mullion_hex": "#3C4249",
+      "wwr": 0.33,
+      "bay_width_m": 5.0,
+      "floors_visible": 4,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED (#22): Three bold cantilevered gunmetal/slate-grey metallic zinc finger blocks (NOT ochre brick/terracotta!), flush narrow horizontal ribbon windows, dark charcoal brick ground plinth, and iconic pale silver-grey skeletal steel oversailing roof pergola."
+    },
+    "roof": {
+      "shape": "flat_pergola_pv",
+      "roof_hex": "#6E757D",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Signature oversailing pale-silver skeletal steel roof frame unifying the stepped finger wings, large dark-blue photovoltaic solar panel arrays, and a wide central glazed atrium roof."
+    }
+  },
+  "M28": {
+    "id": "M28",
+    "name": "Coupland Building 3",
+    "verified_sources": [
+      "Manchester City Council Grade II Listed description (Old Medical School, Alfred & Paul Waterhouse 1874-1894)",
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page9.html",
+      "OSM manc.osm WAY 436868788 (Coupland Building)"
+    ],
+    "real_summary": "Grade II listed Victorian Gothic former Medical School designed by Alfred and Paul Waterhouse (1874–1894) immediately west of the Old Quadrangle — NOT a midcentury flat block! Its four-storey, nine-bay west range and rear wings are built in pale yellow/buff brick heavily dressed with Darley Dale sandstone, terracotta cusped window details, corner entrance tower, and pinnacled gables beneath steeply pitched warm terracotta-red clay tile roofs.",
+    "massing_type": "waterhouse_buffbrick_gothic",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey, 9-bay Grade II Waterhouse Victorian Gothic west range in pale buff brick & sandstone with corner entrance tower and pinnacled gables",
+      "Interconnected Victorian Gothic courtyard/medical ranges under steep terracotta-red clay tile pitched roofs"
+    ],
+    "facade": {
+      "primary_material": "pale_buff_brick_and_sandstone",
+      "wall_hex": "#C8B594",
+      "wall_hex2": "#B79E82",
+      "trim_hex": "#D8C5A6",
+      "plinth_hex": "#877664",
+      "glass_hex": "#253439",
+      "mullion_hex": "#8D7B68",
+      "wwr": 0.27,
+      "bay_width_m": 4.6,
+      "floors_visible": 4,
+      "window_style": "gothic_lancet_mullioned",
+      "ground_floor": "gothic_arched_base",
+      "solid_end_walls": true,
+      "special_details": "MAJOR CORRECTION: Grade II listed 1874-94 Waterhouse Old Medical School (not mid-century brick!) — pale yellow/buff brick with rich sandstone cill/head bands, cusped Gothic tracery, corner entrance tower, pinnacled gables, and warm red-tiled pitched roofs."
+    },
+    "roof": {
+      "shape": "pitched_terracotta",
+      "roof_hex": "#B1573C",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Steeply pitched warm terracotta-red clay tile roofs (#B1573C) matching the adjacent Old Quadrangle, broken by pinnacled stone gables, dormers, and tall brick/stone chimney stacks."
+    }
+  },
+  "M29": {
+    "id": "M29",
+    "name": "John Owens Building",
+    "verified_sources": [
+      "Photo-verified OldQuadrangle/Renders/Quad.png & OldQuadrangle.py (board #16)",
+      "OSM manc.osm WAY 79714496 (building:colour=#fcf1cf, roof:colour=red)",
+      "Historic England Grade II* Old Quadrangle / Owens College (Alfred Waterhouse 1873)"
+    ],
+    "real_summary": "Photo-verified centrepiece of Alfred Waterhouse's 1873 Owens College forming the west and north-west ranges of the Old Quadrangle. Built in warm golden-buff Darley Dale sandstone (~72% solid masonry) with pointed Gothic arched mullioned windows, it features the iconic projecting central courtyard clock gable (where the campus clock face actually sits!) crowned by a tall slender dark-slate ridge flèche spire and steep WARM TERRACOTTA-RED CLAY TILE pitched roofs.",
+    "massing_type": "waterhouse_gothic_quad",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-storey L/U-shaped Waterhouse neo-Gothic west & north-west quadrangle ranges in Darley Dale sandstone",
+      "Projecting central courtyard gable housing the real circular campus clock face above an oriel bay window and gothic entrance portal",
+      "Slender octagonal dark-slate ridge flèche spirelet above the clock gable, plus steep terracotta-red clay tile gabled roofs and tall sandstone chimneys"
+    ],
+    "facade": {
+      "primary_material": "darley_dale_sandstone",
+      "wall_hex": "#BEA890",
+      "wall_hex2": "#A98C79",
+      "trim_hex": "#D6C2A2",
+      "plinth_hex": "#857462",
+      "glass_hex": "#253439",
+      "mullion_hex": "#8D7A67",
+      "wwr": 0.28,
+      "bay_width_m": 4.6,
+      "floors_visible": 3,
+      "window_style": "gothic_lancet_mullioned",
+      "ground_floor": "gothic_arched_base",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED (#16 + Quad.png): Golden-buff Darley Dale sandstone, steep warm terracotta-red clay tile roofs (#B1573C, confirmed in OSM roof:colour=red), projecting courtyard gable carrying the REAL Old Quad clock face, slender grey slate flèche spire, and tall clustered stone chimney stacks."
+    },
+    "roof": {
+      "shape": "pitched_terracotta",
+      "roof_hex": "#B1573C",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Full-coverage warm terracotta-red clay tile pitched roofs (#B1573C) with intersecting gables, tiny tiled dormers, grey slate ridge flèche, and tall sandstone chimneys."
+    }
+  },
+  "M30": {
+    "id": "M30",
+    "name": "Beyer Building",
+    "verified_sources": [
+      "Photo-verified OldQuadrangle/Renders/Quad.png & OldQuadrangle.py (board #16)",
+      "OSM manc.osm WAY 217171535 (Beyer Building)",
+      "Historic England Grade II* Old Quadrangle (Alfred Waterhouse 1887)"
+    ],
+    "real_summary": "Photo-verified 1887 Alfred Waterhouse northern range of the Old Quadrangle connecting the John Owens Building to the Manchester Museum. Built in matching weathered golden-buff Darley Dale sandstone with three to four storeys of stone-mullioned Gothic windows (~28% glass), a projecting gabled quadrangle stair entrance, dormers, and a steep full-coverage WARM TERRACOTTA-RED CLAY TILE pitched roof.",
+    "massing_type": "waterhouse_gothic_quad",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-to-4-storey Darley Dale sandstone north quad range with projecting gabled courtyard bay",
+      "Full-coverage steep terracotta-red clay tile pitched roof with dormers and tall stone chimney stacks"
+    ],
+    "facade": {
+      "primary_material": "darley_dale_sandstone",
+      "wall_hex": "#BEA890",
+      "wall_hex2": "#A98C79",
+      "trim_hex": "#D6C2A2",
+      "plinth_hex": "#857462",
+      "glass_hex": "#253439",
+      "mullion_hex": "#8D7A67",
+      "wwr": 0.28,
+      "bay_width_m": 4.5,
+      "floors_visible": 4,
+      "window_style": "gothic_lancet_mullioned",
+      "ground_floor": "gothic_arched_base",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED (#16 + Quad.png): Harmonious Alfred Waterhouse Darley Dale sandstone ashlar, stone mullioned & transomed windows, gabled quad entrance, and steep terracotta-red clay tile pitched roof."
+    },
+    "roof": {
+      "shape": "pitched_terracotta",
+      "roof_hex": "#B1573C",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Steep warm terracotta-red clay tile gabled roof (#B1573C) with small gablet dormers and stone chimney stacks matching John Owens and Manchester Museum."
+    }
+  },
+  "M31": {
+    "id": "M31",
+    "name": "Whitworth Hall",
+    "verified_sources": [
+      "Photo-verified Alamy street photo + OldQuadrangle/Renders/Street.png & Quad.png (board #16)",
+      "OSM manc.osm WAY 217170181 (Whitworth Hall, wikidata=Q12072883)",
+      "Historic England Grade II* Whitworth Hall (Paul Waterhouse 1902)"
+    ],
+    "real_summary": "Photo-verified 1902 Paul Waterhouse ceremonial Gothic Great Hall forming the southern Oxford Road frontage of the Old Quadrangle. Built in golden-buff Darley Dale sandstone (~68% solid masonry), its street facade displays 7 monumental pointed-arch tall Gothic lancet bays above low ground-floor mullioned windows separated by deep stepped pinnacle buttresses, anchored at its south gable by twin octagonal stair turrets with cool grey slate/lead conical spirelets and crowned by a steep WARM TERRACOTTA-RED CLAY TILE gabled roof.",
+    "massing_type": "waterhouse_gothic_hall",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Double-height ceremonial Gothic Great Hall along Oxford Road with 7 tall arched lancet bays and deep stepped pinnacle buttresses",
+      "South gable end featuring a grand traceried Gothic end window flanked by TWIN octagonal corner stair turrets with cool grey slate/lead conical spirelets (#6E7A85)",
+      "Full-coverage steep warm terracotta-red clay tile gabled roof (#B1573C) with tiny gablet dormers and cresting"
+    ],
+    "facade": {
+      "primary_material": "darley_dale_sandstone",
+      "wall_hex": "#BEA890",
+      "wall_hex2": "#A98C79",
+      "trim_hex": "#D6C2A2",
+      "plinth_hex": "#857462",
+      "glass_hex": "#253439",
+      "mullion_hex": "#8E7B68",
+      "wwr": 0.32,
+      "bay_width_m": 5.5,
+      "floors_visible": 2,
+      "window_style": "gothic_tall_lancet",
+      "ground_floor": "gothic_arched_base",
+      "solid_end_walls": false,
+      "special_details": "PHOTO-VERIFIED (#16 + Street.png/Quad.png): 7 tall arched Gothic lancet bays separated by pinnacled stone buttresses, twin octagonal corner turrets with cool grey slate/lead conical spires at the south gable end, and full-coverage warm terracotta-red clay tile roof."
+    },
+    "roof": {
+      "shape": "pitched_terracotta",
+      "roof_hex": "#B1573C",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean, uninterrupted steep warm terracotta-red clay tile pitched nave roof (#B1573C) with tiny roof dormers and twin cool grey-slate octagonal turret cones at the south end."
+    }
+  },
+  "M32": {
+    "id": "M32",
+    "name": "Whitworth Building",
+    "verified_sources": [
+      "Photo-verified user Alamy street photo + OldQuadrangle/Renders/Street.png & Quad.png (board #16)",
+      "OSM manc.osm WAY 217170609 (Whitworth Building) & WAY 1064044304 (Whitworth Arch / Queen's Arch)"
+    ],
+    "real_summary": "Photo-verified iconic Oxford Road entrance of the University of Manchester (1902, Paul Waterhouse) in golden-buff Darley Dale sandstone (~70% solid masonry). CRITICAL CORRECTIONS: Whitworth Tower has NO clock face on Oxford Road — it rises in 7 stacked Gothic arched tiers capped by a distinctive TWO-TONE pyramidal spire (cool grey slate/lead lower skirt + 4 corner spirelets beneath a steep warm terracotta-red clay tile upper pyramid with twin lucarnes); immediately south sits Queen's Arch inscribed 'THE UNIVERSITY OF MANCHESTER' beneath a pitched triple-lancet gable, while the north wing carries a steep terracotta-red tile roof with a long glazed ridge lantern.",
+    "massing_type": "waterhouse_gothic_tower_arch",
+    "use_osm_parts": false,
+    "parts_override": [
+      "7-tier square Gothic Whitworth Tower on Oxford Road (NO CLOCK FACE!) with ground arched wood portal, statue niche, stacked 3/4/5-bay arched lancets, and TWO-TONE spire (cool grey slate/lead skirt #6E7A85 + corner spirelets + warm terracotta-red clay tile steep hipped pyramid #B1573C with twin lucarnes)",
+      "Queen's Arch (OSM WAY 1064044304) immediately south of tower: vaulted sandstone carriageway arch inscribed 'THE UNIVERSITY OF MANCHESTER' under a pitched triple-lancet gable",
+      "3-to-4-storey Darley Dale sandstone Oxford Road north wing with pinnacled buttresses, warm terracotta-red clay tile pitched roof, and long dark-framed glazed ridge lantern skylight"
+    ],
+    "facade": {
+      "primary_material": "darley_dale_sandstone",
+      "wall_hex": "#BEA890",
+      "wall_hex2": "#A98C79",
+      "trim_hex": "#D6C2A2",
+      "plinth_hex": "#857462",
+      "glass_hex": "#253439",
+      "mullion_hex": "#8E7B68",
+      "wwr": 0.30,
+      "bay_width_m": 4.5,
+      "floors_visible": 4,
+      "window_style": "gothic_lancet_mullioned",
+      "ground_floor": "gothic_arched_base",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED (#16 + Street.png): NO clock dial on Whitworth Tower! 7 Gothic stone tiers + two-tone grey-skirted/terracotta-red pyramidal spire + Queen's Arch inscribed 'THE UNIVERSITY OF MANCHESTER' + north wing terracotta tile roof with glazed ridge lantern."
+    },
+    "roof": {
+      "shape": "pitched_terracotta",
+      "roof_hex": "#B1573C",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Warm terracotta-red clay tile pitched roof (#B1573C) with long blue-grey glazed ridge lantern behind the north parapet, plus the landmark two-tone grey-skirted/terracotta-red pyramidal tower spire."
+    }
+  },
+  "M33": {
+    "id": "M33",
+    "name": "Williamson Building",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page16.html",
+      "https://modernmooch.com/ (MITZI to UMIST — Lynn Chadwick Manchester Sun 1963)",
+      "OSM manc.osm 8 building:part ways (637830714-637834519: 3F-6.75F stepped wings)"
+    ],
+    "real_summary": "Designed by Harry S. Fairhurst & Sons (1957–66) at the corner of Oxford Road and Brunswick Street, the Williamson Building is a multi-volume mid-century science complex pairing warm red-brown brickwork with a crisp sculptural pale-grey precast concrete structural frame and horizontal floor bands. It features stepped 3-to-6.5-storey blocks with generous solid brick end walls, institutional horizontal window strips (~36% WWR), and Lynn Chadwick's circular gold-leaf fibreglass 'Manchester Sun' sculpture mounted on the exterior.",
+    "massing_type": "midcentury_brick_concrete_multi",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Stepped 3F-4F lower Oxford Road/west wings (OSM 637830714, 637830715, 637830716, 637831271) with low-pitch gabled plant roofs",
+      "Taller 6F-6.75F eastern/north laboratory blocks (OSM 637832263, 637833195, 637834518/519) in red-brown brick & concrete frame",
+      "Solid masonry gable end walls and exterior circular gold-leaf 'Manchester Sun' mural"
+    ],
+    "facade": {
+      "primary_material": "red_brown_brick_and_concrete_frame",
+      "wall_hex": "#925042",
+      "wall_hex2": "#C4C1BA",
+      "trim_hex": "#D0CDC6",
+      "plinth_hex": "#6E6D6A",
+      "glass_hex": "#2A3944",
+      "mullion_hex": "#5C6066",
+      "wwr": 0.36,
+      "bay_width_m": 4.5,
+      "floors_visible": 5,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "1957-66 Harry S. Fairhurst mid-century fusion of warm red-brown brickwork and sculptural pale-grey precast concrete frame, showcasing Lynn Chadwick's 1963 circular fibreglass-and-gold-leaf 'Manchester Sun' exterior mural."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7E8184",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Multi-level stepped mid-century roofs verified by 8 OSM building:parts — flat grey asphalt/membrane decks plus shallow low-pitch metal/felt gabled roofs on 3 wings (637830714, 637830715, 637832263)."
+    }
+  },
+  "M34": {
+    "id": "M34",
+    "name": "Roscoe Building",
+    "verified_sources": [
+      "https://modernmooch.com/ (Roscoe Building — Cruickshank & Seward 1964, central glass/steel reclad)",
+      "https://www.thenbs.com/ (Farrell & Clark refurbishment)",
+      "OSM manc.osm WAY 79819293 + 8 building:part ways (637836122-637838271: 4.5F-5.5F main block + 1.5F lecture theatre podium)"
+    ],
+    "real_summary": "Completed in 1964 by Cruickshank and Seward as the Victoria University science lecture hub, the Roscoe Building pairs a 4.5-to-5-storey reinforced pale-grey precast concrete and dark-brown brick main block with a broad, mostly windowless 1.5-storey ground-floor lecture theatre podium. Its central elevation, originally concrete grid and glass brick, has been modernized with a sleek steel-and-glass curtain wall skin framed by solid concrete/brick flanking bays.",
+    "massing_type": "modernist_concrete_glass_podium",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Main 4.5F-5.5F rectangular reinforced concrete & brick teaching block (OSM 637838266, 637836122/123, 637838267-269) with modernized central steel-and-glass facade zone",
+      "Broad 1.5F largely solid lecture theatre podium base (OSM 637838270, 637838271) housing large tiered auditoria"
+    ],
+    "facade": {
+      "primary_material": "precast_concrete_brick_and_glass",
+      "wall_hex": "#C2C0B9",
+      "wall_hex2": "#805548",
+      "trim_hex": "#D5D4CE",
+      "plinth_hex": "#7D7B76",
+      "glass_hex": "#2E4352",
+      "mullion_hex": "#545A62",
+      "wwr": 0.42,
+      "bay_width_m": 4.8,
+      "floors_visible": 5,
+      "window_style": "curtain_wall_mullions",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "1964 Cruickshank & Seward modernist concrete frame and brick wings combined with a sleek modern steel-and-glass central reclad elevation sitting beside a low solid-walled 1.5F tiered lecture-theatre podium."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#828588",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Two distinct roof planes verified by 8 OSM building:parts: high 4.5F-5.5F flat grey roof with small lift/plant overruns above a lower 1.5F square lecture-theatre podium roof."
+    }
+  },
+  "M35": {
+    "id": "M35",
+    "name": "Schuster Building",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Schuster_Building",
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page17.html",
+      "https://modernmooch.com/ (Campus Capers — Manchester: Fairhurst 1967, copper roof + Piper sculpture)",
+      "https://www.hawkinsbrown.com/projects/schuster-annexe",
+      "OSM manc.osm WAY 79819294 + 10 building:part ways (637878781 8F slab, 637878787 hipped lecture theatre, 637880771/775 6.5-7.25F wings)"
+    ],
+    "real_summary": "Completed in 1967 by Harry S. Fairhurst & Sons for Physics and Astronomy (where graphene was isolated in 2004), the Schuster Building consists of tall 6.5-to-8.5-storey pale-grey concrete and brown-brick laboratory slabs rising beside a low 1.5-storey lecture podium crowned by a striking octagonal/multi-sided lecture theatre with a weathered green-copper hipped roof and Michael Piper's abstract rooftop sculpture. On its south/Brunswick Park side stands Hawkins\\Brown's 2018 glazed Schuster Annexe with mathematical Voronoi-patterned glazing.",
+    "massing_type": "midcentury_slab_copper_drum",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Tall 8F-8.5F main concrete & brick laboratory slab (OSM 637878781, 637878782/784/785 rooftop penthouses) and 6.5F-7.25F stepped wing (OSM 637880771, 637880775)",
+      "Distinct 1.6F octagonal/multi-sided lecture theatre (OSM 637878787, roof:shape=hipped) clad in weathered verdigris copper (#689A8E) topped by Michael Piper's abstract metal sculpture",
+      "1.5F low podium wings (OSM 637878786, 637883924) and 2018 Hawkins\\Brown glazed Schuster Annexe on Brunswick Park edge"
+    ],
+    "facade": {
+      "primary_material": "precast_concrete_and_brick",
+      "wall_hex": "#B8B5AD",
+      "wall_hex2": "#8A5B4C",
+      "trim_hex": "#689A8E",
+      "plinth_hex": "#6E6C68",
+      "glass_hex": "#2B3D4A",
+      "mullion_hex": "#4C5258",
+      "wwr": 0.36,
+      "bay_width_m": 4.8,
+      "floors_visible": 8,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "1967 H.M. Fairhurst brutalist/modernist physics slab with crisp horizontal lab window bands, solid end cores, iconic weathered green-copper hipped octagonal lecture theatre topped by Michael Piper sculpture, relocated Hans Tisdall mosaics, and 2018 glazed Voronoi-patterned Schuster Annexe."
+    },
+    "roof": {
+      "shape": "copper_octagonal_flat_plant",
+      "roof_hex": "#7D8285",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Verified by 10 OSM building:parts: high 8F-8.5F grey flat lab slab with rooftop plant boxes contrasting sharply with the low weathered verdigris-copper hipped octagonal lecture theatre roof (637878787) and low podium decks."
+    }
+  },
+  "M36": {
+    "id": "M36",
+    "name": "Main Library",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/University_of_Manchester_Library",
+      "https://www.manchester.ac.uk/discover/maps/interactive-map/",
+      "OSM manc.osm RELATION 1839028 (building:colour=red, building:material=brick, building:levels=4) + PART WAY 1328646265 (Muriel Stott Centre, roof:shape=pyramidal, roof:colour=brown)"
+    ],
+    "real_summary": "A sprawling 4-storey multi-phased brick library complex on Burlington Street (1936 East Wing, 1953–56 South/West Wings, 1981 Dane, Scherrer & Hicks North Extension) built in warm brown-red institutional brickwork with deeply recessed horizontal dark-framed ribbon windows and generous solid brick reading-room walls (~30% WWR). A modern glazed ground-floor entrance atrium faces Burlington Street, while enclosed inside its central courtyard stands the 1978 Muriel Stott Centre — a single-storey red-brick octagonal hall crowned by a steep brown pyramidal tent roof.",
+    "massing_type": "midcentury_brick_pyramid_courtyard",
+    "use_osm_parts": true,
+    "parts_override": [
+      "4-storey warm brown-red brick perimeter quadrangle wings enclosing two internal courtyards (2 inner rings in footprint)",
+      "1978 Muriel Stott Centre in central courtyard (OSM PART WAY 1328646265): 1F red-brick octagonal hall with steep brown pyramidal tent roof (#6B4D3C)",
+      "Contemporary glazed ground-floor main entrance foyer projecting along Burlington Street"
+    ],
+    "facade": {
+      "primary_material": "warm_brown_red_brick",
+      "wall_hex": "#8F4D3D",
+      "wall_hex2": "#7A4033",
+      "trim_hex": "#BEB6AA",
+      "plinth_hex": "#62463D",
+      "glass_hex": "#283742",
+      "mullion_hex": "#3B3734",
+      "wwr": 0.30,
+      "bay_width_m": 5.0,
+      "floors_visible": 4,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "Deeply recessed horizontal dark-bronze ribbon windows set into heavy brown-red brick bands (1981 North Extension) and traditional 1936/56 brick bays, contemporary glazed Burlington St entrance, and iconic brown pyramidal-roofed Muriel Stott hall in the central court."
+    },
+    "roof": {
+      "shape": "pyramidal_courtyard_flat",
+      "roof_hex": "#7D7A77",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Large hollow 4F grey gravel/membrane flat roof enclosing two courtyards, with the distinctive brown pyramidal tent roof of the Muriel Stott Centre (OSM 1328646265) centered inside the main courtyard."
+    }
+  },
+  "M37": {
+    "id": "M37",
+    "name": "Eddie Newcomb Building",
+    "verified_sources": [
+      "Manchester City Council Listed Building Consent records (Burlington Street, M13 9PP/9PL)",
+      "https://www.manchester.ac.uk/discover/maps/interactive-map/",
+      "Spatial footprint adjacency in uom_3d_data.json (between M28 Coupland 3 & M29 John Owens on Burlington St)"
+    ],
+    "real_summary": "Formerly the Pharmacy Link / Student Services Centre on Burlington Street and protected under Listed Building frameworks as part of the historic campus core adjoining Coupland 3 and the John Owens Building. It is a compact 3-storey traditional red/warm-buff brick and sandstone-dressed heritage block with modest multi-pane vertical windows (~27% WWR) beneath a pitched dark Welsh slate roof.",
+    "massing_type": "edwardian_redbrick_terracotta",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-storey heritage brick & sandstone link building bridging the Burlington Street edge between Coupland 3 and John Owens Building"
+    ],
+    "facade": {
+      "primary_material": "heritage_red_brick_and_sandstone",
+      "wall_hex": "#9E5340",
+      "wall_hex2": "#BFA98E",
+      "trim_hex": "#CFC0A8",
+      "plinth_hex": "#7C6B5B",
+      "glass_hex": "#25333B",
+      "mullion_hex": "#DCD6CA",
+      "wwr": 0.27,
+      "bay_width_m": 4.4,
+      "floors_visible": 3,
+      "window_style": "edwardian_arched_sash",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Listed heritage administrative wing on Burlington Street blending red brickwork and Darley Dale sandstone dressings to mediate between Waterhouse's John Owens and Coupland 3 buildings."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4E555D",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Steep pitched dark grey Welsh slate roof tucked behind brick/stone parapets along Burlington Street."
+    }
+  },
+  "M38": {
+    "id": "M38",
+    "name": "Christie Building",
+    "verified_sources": [
+      "Photo-verified OldQuadrangle/Renders/Quad.png & OldQuadrangle.py (board #16)",
+      "OSM manc.osm WAY 217170046 (Christie Building)",
+      "Historic England Grade II* Old Quadrangle (Alfred Waterhouse 1898)"
+    ],
+    "real_summary": "Photo-verified 1898 Alfred Waterhouse former Christie Library anchoring the southwest corner of the Old Quadrangle behind Whitworth Hall. Built in matching golden-buff Darley Dale sandstone (~70% solid masonry) with tall arched Gothic library windows, stepped gable ends, and a steep full-coverage WARM TERRACOTTA-RED CLAY TILE pitched roof pierced by glazed roof lights and sandstone chimney stacks.",
+    "massing_type": "waterhouse_gothic_quad",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-storey Darley Dale sandstone neo-Gothic library pavilion forming the SW corner of the Old Quadrangle",
+      "Steep warm terracotta-red clay tile gabled roof (#B1573C) with glazed ridge skylights and stone chimneys"
+    ],
+    "facade": {
+      "primary_material": "darley_dale_sandstone",
+      "wall_hex": "#BEA890",
+      "wall_hex2": "#A98C79",
+      "trim_hex": "#D6C2A2",
+      "plinth_hex": "#857462",
+      "glass_hex": "#253439",
+      "mullion_hex": "#8D7A67",
+      "wwr": 0.30,
+      "bay_width_m": 4.8,
+      "floors_visible": 3,
+      "window_style": "gothic_lancet_mullioned",
+      "ground_floor": "gothic_arched_base",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED (#16 + Quad.png): Alfred Waterhouse Darley Dale sandstone ashlar, tall Gothic arched upper reading-room windows, pitched gables, and steep warm terracotta-red clay tile roof with glazed roof lights."
+    },
+    "roof": {
+      "shape": "pitched_terracotta",
+      "roof_hex": "#B1573C",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Steep warm terracotta-red clay tile gabled roof (#B1573C) with central glazed library roof lights and stone chimneys."
+    }
+  },
+  "M39": {
+    "id": "M39",
+    "name": "Simon Building",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page18.html",
+      "Harry S. Fairhurst & Son 1957-67 science/engineering quadrangle architectural records (concrete frame, brick framing & liberal copper cladding)",
+      "OSM manc.osm WAY 79819295 (roof:colour=#b3ffff) + 15 building:part ways (637839269-637861991: 8F main slab + 3-4.25F wings + 1.5-1.75F podium)"
+    ],
+    "real_summary": "A monumental 1960s 8-storey concrete-frame academic and former engineering complex on Brunswick Street designed by Harry S. Fairhurst & Son. Its tiered 1.5-to-8-storey massing combines a monolithic pale-grey reinforced concrete structural frame and warm brown-red brickwork with Fairhurst's signature liberal use of weathered verdigris/pale blue-green COPPER CLADDING panels and roof fascia trim (corroborated by OSM's pale-cyan roof tag), paired with wide horizontal window ribbons and solid brick/concrete end cores.",
+    "massing_type": "midcentury_concrete_copper_slab",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Tall 6.75F-8F main slab block (OSM 637859954, 637859955) with pale concrete grid, brick flank walls, and weathered green-copper fascia/roof cladding",
+      "Mid-height 3F-4.25F teaching & lab wings (OSM 637839269/270, 637840120, 637859951/952) with low-pitch gabled copper/grey roofs",
+      "Low 1.5F-1.8F lecture theatre and workshop podium blocks (OSM 637861112, 637861977-991)"
+    ],
+    "facade": {
+      "primary_material": "concrete_frame_brick_and_copper",
+      "wall_hex": "#B8B6AF",
+      "wall_hex2": "#8C5042",
+      "trim_hex": "#74A8A1",
+      "plinth_hex": "#6B6B68",
+      "glass_hex": "#2B3D4A",
+      "mullion_hex": "#4B535A",
+      "wwr": 0.38,
+      "bay_width_m": 4.6,
+      "floors_visible": 8,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "1957-67 Harry S. Fairhurst monolithic concrete frame + warm brown-red brick piers + distinctive weathered pale blue-green verdigris copper cladding panels & roof fascia (matching OSM roof:colour=#b3ffff)."
+    },
+    "roof": {
+      "shape": "flat_copper_fascia_plant",
+      "roof_hex": "#7DAEA8",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Verified by 15 OSM building:parts and OSM roof:colour=#b3ffff: distinctive weathered verdigris copper-patina upper roofs & shallow gabled wing roofs contrasting with grey flat podium decks."
+    }
+  },
+  "M40": {
+    "id": "M40",
+    "name": "Zochonis Building",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page19.html (J.S. & J.W. Beaumont 1953)",
+      "https://www.manchester.ac.uk/about/news/zochonis-building-net-zero-refurbishment/",
+      "OSM manc.osm WAY 79819285 (building:levels=4)"
+    ],
+    "real_summary": "Built in 1953 by J.S. & J.W. Beaumont on Brunswick Street, the Zochonis Building is a clean, sober 4-storey early post-war brick academic block. Its exterior features warm red-brown cavity brickwork with pale stone/concrete horizontal sill bands, full-height integral brick piers, disciplined punched rectangular windows (~29% WWR), and a flat insulated roof upgraded with solar panels and air-source heat pump plant during its net-zero carbon refurbishment.",
+    "massing_type": "early50s_brick_box",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Compact 4-storey rectangular early-1950s red-brown brick block with subtle inset corner stair core",
+      "Flat parapet roof with modern photovoltaic solar panel arrays and heat-pump enclosure"
+    ],
+    "facade": {
+      "primary_material": "red_brown_cavity_brick",
+      "wall_hex": "#965242",
+      "wall_hex2": "#804537",
+      "trim_hex": "#CFC7BA",
+      "plinth_hex": "#75685E",
+      "glass_hex": "#283640",
+      "mullion_hex": "#D2D0CA",
+      "wwr": 0.29,
+      "bay_width_m": 4.2,
+      "floors_visible": 4,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "1953 Beaumont early post-war red-brown cavity brick block with restrained pale stone lintels/cill courses, clean rectangular institutional windows, and net-zero solar roof retrofit."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#6E7378",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean rectangular flat insulated dark-grey membrane roof fitted with rows of dark photovoltaic solar panels and neat net-zero HVAC plant screens."
+    }
+  },
+  "M41": {
+    "id": "M41",
+    "name": "Chemistry Building",
+    "verified_sources": [
+      "https://c20society.org.uk/ (Hans Tisdall 'The Alchemist's Elements' 1967 mosaic on Fairhurst Chemistry Building)",
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page20.html",
+      "https://www.placenorthwest.co.uk/ (UoM Chemistry Building £65m refurbishment, 7-8 storeys + roof plant)",
+      "OSM manc.osm WAY 79819287 (building:levels=8)"
+    ],
+    "real_summary": "Designed by H.S. Fairhurst & Son (completed 1967) at the corner of Brunswick Street and Upper Brook Street, the 8-storey Chemistry Building is a prominent mid-century modernist science slab built with a strong pale-grey concrete structural grid, dark brown-red brickwork flank walls, weathered green-copper cladding accents, and long horizontal bands of laboratory curtain-wall glazing (~42% WWR). Its entrance colonnade features Hans Tisdall's colourful 1967 abstract mosaic 'The Alchemist's Elements', while its flat roof carries extensive chemical fume-cupboard plantrooms and external ventilation ducts.",
+    "massing_type": "midcentury_concrete_copper_slab",
+    "use_osm_parts": false,
+    "parts_override": [
+      "8-storey primary science laboratory slab running along Upper Brook Street & Brunswick Street with pale precast concrete frame and horizontal glazed bands",
+      "Lower 2-storey lecture theatre / entrance colonnade wing featuring Hans Tisdall's colourful abstract mosaic mural",
+      "Heavy 8th/roof-level fume-extraction plantrooms and cylindrical metallic exhaust stacks"
+    ],
+    "facade": {
+      "primary_material": "concrete_frame_brick_and_copper",
+      "wall_hex": "#B8B5AE",
+      "wall_hex2": "#7E4B3E",
+      "trim_hex": "#6B968E",
+      "plinth_hex": "#5E5D5A",
+      "glass_hex": "#2A3D4B",
+      "mullion_hex": "#4B525A",
+      "wwr": 0.42,
+      "bay_width_m": 4.5,
+      "floors_visible": 8,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "piloti_stilts",
+      "solid_end_walls": true,
+      "special_details": "1967 H.S. Fairhurst 8F science block: strong concrete structural grid + brown-red brick solid end walls + weathered verdigris copper cladding trim + Hans Tisdall 1967 colourful mosaic mural near entrance + prominent rooftop lab exhaust ductwork."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#797D80",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Large 8F flat grey roof densely fitted with boxy chemistry fume-cupboard plantrooms, silver metal ventilation ducts, and vertical exhaust flues."
+    }
+  },
+  "M43": {
+    "id": "M43",
+    "name": "Alan Gilbert Learning Commons",
+    "verified_sources": [
+      "Photo-verified user AGLC-3.jpg & UoM street photographs (board #16)",
+      "https://www.sheppardrobson.com/architecture/view/alan-gilbert-learning-commons",
+      "OSM manc.osm WAY 216684105 (building:levels=4, building:material=glass)"
+    ],
+    "real_summary": "Photo-verified Sheppard Robson building (2012) on Oxford Road and Burlington Street — NOT a gold diagrid! It is a sleek 3-storey cantilevered PALE-SILVER BRUSHED ALUMINIUM box hovering above a recessed dark-framed clear glass ground floor (~80-85% glass), with a raked roofline sloping UP to a sharp 90-degree wraparound corner window (3x4 bays). Its Oxford Road / Burlington Street facades feature vibrant RAINBOW MULTI-COLORED vertical glass fins (magenta, red, orange, yellow, teal, purple) and 3 horizontal silver brise-soleil shelves, backed by a taller dark-grey glazed rear core.",
+    "massing_type": "aglc_silver_cantilever_rainbow_fins",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Recessed 1F dark-framed clear-glazed ground floor (~85% glass) tucked beneath the upper cantilever",
+      "3-storey cantilevered pale-silver brushed aluminium box (#C8CDD2) with RAKED roofline sloping UP to a sharp 90-degree 3x4-bay clear wraparound corner window at Oxford Rd / Burlington St",
+      "Vibrant rainbow multi-colored vertical glass fins (magenta, red, orange, yellow, teal, purple) + 3 horizontal silver brise-soleil shelves along Burlington St / Oxford Rd",
+      "Taller setback dark-grey glazed rear service/study core (#424952) rising behind the silver box"
+    ],
+    "facade": {
+      "primary_material": "brushed_aluminium_and_glass",
+      "wall_hex": "#C8CDD2",
+      "wall_hex2": "#424952",
+      "trim_hex": "#DCE1E6",
+      "plinth_hex": "#2B3138",
+      "glass_hex": "#2E4352",
+      "mullion_hex": "#3B424A",
+      "wwr": 0.48,
+      "bay_width_m": 4.5,
+      "floors_visible": 4,
+      "window_style": "cantilever_rainbow_fins_corner_glass",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": false,
+      "special_details": "PHOTO-VERIFIED (#16): Pale-silver brushed aluminium cantilevered box (ZERO gold diagrid!), recessed 85% glass ground floor, raked roof sloping UP to a sharp 90-degree 3x4-bay clear corner window, vibrant rainbow vertical glass fins (#D12C7A, #D93B3B, #E87A24, #E5C12A, #1E9B8A, #6A3D9A), 3 horizontal silver brise-soleil shelves, and taller dark-grey glazed rear core."
+    },
+    "roof": {
+      "shape": "raked_flat_pv",
+      "roof_hex": "#4B525A",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Dark charcoal-grey membrane raked roof sloping up toward the Oxford Rd / Burlington St corner, fitted with photovoltaic solar tiles, solar thermal panels, and a slim central glazed atrium skylight lantern."
+    }
+  },
+  "M71": {
+    "id": "M71",
+    "name": "Jean McFarlane Building",
+    "verified_sources": [
+      "https://www.placenorthwest.co.uk/ (John McAslan + Partners 2009 red-brick outer skin alongside University Place)",
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page14.html",
+      "OSM manc.osm WAY 216682101 (building:levels=6) + 3 building:part ways (637883925 6F, 637883928 7F, 637883929 6.5F)"
+    ],
+    "real_summary": "Completed in 2009 by John McAslan + Partners as the middle block of the University Place / George Kenyon masterplan trio, the 6-storey Jean McFarlane Building is clad primarily in warm red/terracotta-red brickwork echoing University Place's rear teaching wings. Its crisp orthogonal elevations feature disciplined recessed dark-framed windows (~36% WWR), glazed link bays, and a flat grey roof topped by a recessed 7th-floor rooftop plant penthouse.",
+    "massing_type": "modern_redbrick_block",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Main 6-storey rectangular warm red-brick academic block (OSM 637883925)",
+      "Setback 7F rooftop plant/mechanical penthouse (OSM 637883928) and 6.5F south stair/core (OSM 637883929)"
+    ],
+    "facade": {
+      "primary_material": "warm_red_brick",
+      "wall_hex": "#A8553F",
+      "wall_hex2": "#8F4633",
+      "trim_hex": "#C8C5BE",
+      "plinth_hex": "#4B4E54",
+      "glass_hex": "#2A3D4A",
+      "mullion_hex": "#3B4046",
+      "wwr": 0.36,
+      "bay_width_m": 4.4,
+      "floors_visible": 6,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": false,
+      "special_details": "John McAslan 2009 sister block to University Place: crisp modern warm red/terracotta-orange brick envelope with deeply revealed dark-grey aluminium windows and clean glazed ground entrance."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7D8186",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Verified by OSM building:parts: clean 6F rectangular light-grey flat roof topped by a neatly setback 7F mechanical penthouse (637883928)."
+    }
+  },
+  "M72": {
+    "id": "M72",
+    "name": "George Kenyon Building and Hall",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour5/area5page14.html (John McAslan + Partners 15F tower)",
+      "Manchester City Council Planning Application 139636/FO/2024 & CDN/25/0447 (external cladding replacement)",
+      "OSM manc.osm WAY 135917439 (building:levels=15, dormitory)"
+    ],
+    "real_summary": "A landmark 15-storey postgraduate student residence tower on Booth Street East designed by John McAslan + Partners (2007) as the vertical anchor of the University Place trio. The sleek rectangular high-rise contrasts crisp pale-grey/warm-neutral horizontal spandrel and panel bands against regular recessed dark-framed residential window bays (~40% WWR), rising from a glazed ground-floor lobby/café plinth to a panoramic floor-to-ceiling glazed top penthouse level beneath a flat roof.",
+    "massing_type": "modern_highrise_banded_tower",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Glazed double-height ground-floor reception/café/PC-cluster podium base",
+      "13 residential upper floors with alternating solid pale-grey/neutral horizontal spandrel bands and recessed dark-framed window bays",
+      "Floor-to-ceiling glazed top penthouse communal level beneath a clean flat parapet and central lift overrun core"
+    ],
+    "facade": {
+      "primary_material": "rainscreen_cladding_and_glass",
+      "wall_hex": "#C5C3BC",
+      "wall_hex2": "#7C828A",
+      "trim_hex": "#DAD9D4",
+      "plinth_hex": "#454A52",
+      "glass_hex": "#2A3E4C",
+      "mullion_hex": "#3B4048",
+      "wwr": 0.40,
+      "bay_width_m": 4.0,
+      "floors_visible": 15,
+      "window_style": "horizontal_banded_residential",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": false,
+      "special_details": "Tallest residential tower in the central campus core (15F, 48m): strong horizontal contrast between pale architectural cladding spandrel bands and dark glazed bays, topped by a panoramic full-height glazed penthouse floor."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7D8288",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Compact rectangular 15-storey flat grey roof with central lift/plant core enclosure overlooking Booth Street East and University Place."
+    }
+  }
+}

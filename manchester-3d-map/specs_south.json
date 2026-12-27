@@ -1,0 +1,1199 @@
+{
+  "M42": {
+    "id": "M42",
+    "name": "Dryden Street Nursery",
+    "verified_sources": [
+      "https://www.accessable.co.uk/the-university-of-manchester/access-guides/dryden-street-day-nursery",
+      "https://www.thrivechildcare.com/our-nurseries/holyrood-nursery-dryden-street/",
+      "https://www.staffnet.manchester.ac.uk/supporting-you/parents-and-carers/childcare/",
+      "OSM brook.osm WAY 187483239 (building=yes, ref:GB:uprn=10023051348)"
+    ],
+    "real_summary": "Operating as Holyrood Nursery Dryden Street (M13 9AU) alongside Victorian terraced housing east of Upper Brook Street, this compact two-storey campus childcare facility has a straightforward domestic-scale red-brick exterior with level ground-floor playroom entrances and modest punched windows. From above it reads as a low-rise brick block with a pitched dark-grey slate/tile roof overlooking enclosed outdoor play yards.",
+    "massing_type": "redbrick_nursery_lowrise",
+    "use_osm_parts": false,
+    "parts_override": [
+      "2-storey domestic-scale red-brick nursery main range with pitched slate/tile roof",
+      "Low ground-level entrance porch and single-storey playroom garden projection"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#9E5341",
+      "wall_hex2": "#8B4636",
+      "trim_hex": "#CFC8BC",
+      "plinth_hex": "#6E4A3E",
+      "glass_hex": "#334452",
+      "mullion_hex": "#E2E0DA",
+      "wwr": 0.26,
+      "bay_width_m": 4.2,
+      "floors_visible": 2,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "Domestic-scale red brick nursery matching adjacent Victorian Chorlton-on-Medlock housing stock, with white-framed punched casement windows and level ground-floor garden doors."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4F545B",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Low-rise dark grey pitched slate/tile roof with simple ridges bordering fenced outdoor play space."
+    }
+  },
+  "M44": {
+    "id": "M44",
+    "name": "Environmental Services Unit",
+    "verified_sources": [
+      "https://www.estates.manchester.ac.uk/services/operationalservices/environmentalservices/",
+      "https://www.manchester.ac.uk/discover/maps/interactive-map/",
+      "OSM manc.osm RELATION 14602495 (building=university, name=Environmental Services Unit)"
+    ],
+    "real_summary": "Designated Building No. 64 off Devas Street behind Mansfield Cooper Building, the Environmental Services Unit is a utilitarian two-storey operational depot for campus cleansing and landscape maintenance. Its exterior is predominantly solid reddish-brown brick and concrete with ground-level service/roller doors, sparse upper office windows, and a plain flat gravel roof.",
+    "massing_type": "utility_brick_depot",
+    "use_osm_parts": false,
+    "parts_override": [
+      "2-storey utilitarian brick operational workshop and estates office block",
+      "Ground-level vehicular/equipment service bays on Devas Street yard frontage"
+    ],
+    "facade": {
+      "primary_material": "red_brown_brick",
+      "wall_hex": "#8F4E3E",
+      "wall_hex2": "#7A4336",
+      "trim_hex": "#B5B2AA",
+      "plinth_hex": "#66625D",
+      "glass_hex": "#2D3B45",
+      "mullion_hex": "#3E4348",
+      "wwr": 0.2,
+      "bay_width_m": 5.2,
+      "floors_visible": 2,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Functional estates depot with high-solid brick masonry, concrete lintels, minimal upper-floor windows, and ground-level maintenance roller shutters."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7A7D80",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Flat weathered grey felt/gravel roof deck flanked by back-of-house service yard off Devas Street."
+    }
+  },
+  "M45": {
+    "id": "M45",
+    "name": "Mansfield Cooper Building",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour10/mansfieldcooper.html",
+      "https://www.manchester.ac.uk/discover/maps/interactive-map/",
+      "OSM manc.osm WAY 135919795 (addr:street=Devas Street, building=university)"
+    ],
+    "real_summary": "Built between 1975 and 1977 by Cruikshank & Seward (correcting earlier misattribution as Edwardian brick), Mansfield Cooper Building is a four-storey mid-1970s brutalist/modernist academic complex on Devas Street directly adjoining the Stephen Joseph Studio. Its blocky geometric wings combine warm dark reddish-brown brickwork with heavy exposed precast concrete floor bands, fascias, and recessed horizontal teaching windows under a flat gravel roof.",
+    "massing_type": "brutalist_brick_concrete_slabs",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey stepped angular 1970s brick-and-concrete academic wings housing lecture theatres and classrooms",
+      "Solid blank brick lecture-theatre and stairwell end cores contrasting with recessed horizontal window bands"
+    ],
+    "facade": {
+      "primary_material": "red_brick_and_concrete",
+      "wall_hex": "#8B4D3D",
+      "wall_hex2": "#784234",
+      "trim_hex": "#BEB9AE",
+      "plinth_hex": "#6E6A63",
+      "glass_hex": "#2B3A45",
+      "mullion_hex": "#3B3F44",
+      "wwr": 0.28,
+      "bay_width_m": 5.0,
+      "floors_visible": 4,
+      "window_style": "horizontal_ribbon_concrete",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "1975-77 Cruikshank & Seward brutalist-modernist massing with thick light-grey precast concrete slab fascias/lintels, warm brown-red brick walls, and largely windowless lecture-hall boxes."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7D8083",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Multi-wing flat grey gravel/asphalt roof with stepped parapet heights and rectangular rooftop lift/plant boxes."
+    }
+  },
+  "M46": {
+    "id": "M46",
+    "name": "Stephen Joseph Studio",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Stephen_Joseph_Studio",
+      "https://commons.wikimedia.org/wiki/File:Former_Greenheys_German_Protestant_Church_(Stephen_Joseph_Studio)_-_geograph.org.uk_-_4363181.jpg",
+      "https://manchesterhistory.net/manchester/tours/tour10/mansfieldcooper.html",
+      "OSM manc.osm WAY 79819870 (wikidata=Q2801933, name=Stephen Joseph Studio)"
+    ],
+    "real_summary": "Originally built before 1895 as the Greenheys/Wright Street German Protestant Church and converted in 1949 for the Drama Department (correcting earlier misattribution as midcentury brick), the Stephen Joseph Studio is a compact Victorian Neo-Gothic red-brick church wedged beside Mansfield Cooper Building. It features solid load-bearing red brick walls with stone dressings, a prominent circular rose window on the east gable, narrow Gothic lancets, and a steep pitched dark Welsh slate roof.",
+    "massing_type": "victorian_gothic_church_hall",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Single high-volume pitched-roof Neo-Gothic red-brick former church nave",
+      "Gabled west main entrance, north side porch, and east gable featuring a recessed stone rose window"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#974838",
+      "wall_hex2": "#803D30",
+      "trim_hex": "#C8BEA8",
+      "plinth_hex": "#6E4A3E",
+      "glass_hex": "#2A353E",
+      "mullion_hex": "#524C46",
+      "wwr": 0.18,
+      "bay_width_m": 4.6,
+      "floors_visible": 2,
+      "window_style": "gothic_paired_lancets",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Victorian Neo-Gothic red-brick chapel converted to theatre-in-the-round studio, preserving steep gables, stone hood-moulded lancets, and a distinctive east-wall circular rose window with very high solid masonry ratio."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#474D55",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Steeply pitched dark charcoal-grey Welsh slate gable roof standing out sharply against adjacent flat 1970s concrete roofs."
+    }
+  },
+  "M47": {
+    "id": "M47",
+    "name": "Samuel Alexander Building",
+    "verified_sources": [
+      "https://victorianweb.org/art/architecture/worthington/3.html",
+      "https://manchesterhistory.net/manchester/tours/tour10/samuelalexander.html",
+      "https://oxfordroadcorridor.com/spaces/samuel-alexander-building/",
+      "https://commons.wikimedia.org/wiki/Category:Samuel_Alexander_Building,_University_of_Manchester",
+      "OSM manc.osm RELATION 14249231 & 1839024 (name=Samuel Alexander Building)"
+    ],
+    "real_summary": "Designed by Percy Scott Worthington (1911–1919) as the Grade II listed Faculty of Arts Building, Samuel Alexander is a grand four-storey Neo-Classical quadrangle in warm Ruabon red brick richly dressed with pale Portland stone plinths, cornice, and parapet. Its Oxford Road frontage is anchored by a monumental projecting Portland stone portico with Roman Doric columns (not Ionic), formal multi-pane sash bays, steep dark Welsh slate pitched roofs enclosing three internal courtyards, and a contemporary glazed skylight atrium infill in the south court.",
+    "massing_type": "neoclassical_portico_courtyard",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey red-brick & Portland stone Neo-Classical perimeter quadrangle enclosing 3 internal courtyards (3 inner rings)",
+      "Projecting central Oxford Road Portland stone entrance portico supported by Roman Doric columns with stone steps and pediment/entablature",
+      "Contemporary glazed roof-light atrium covering the southern courtyard"
+    ],
+    "facade": {
+      "primary_material": "red_ruabon_brick",
+      "wall_hex": "#9E4A39",
+      "wall_hex2": "#8B3E30",
+      "trim_hex": "#D8D0C0",
+      "plinth_hex": "#CFC7B6",
+      "glass_hex": "#2E404D",
+      "mullion_hex": "#EAE6DC",
+      "wwr": 0.28,
+      "bay_width_m": 4.6,
+      "floors_visible": 4,
+      "window_style": "neoclassical_sash_portico",
+      "ground_floor": "rusticated_stone_plinth",
+      "solid_end_walls": false,
+      "special_details": "Grade II Percy Worthington Neo-Classical frontage combining warm Ruabon red brick with prominent Portland stone ground plinth, projecting Roman Doric columned portico, crisp white multi-pane sash windows, and glazed South Atrium."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4B5159",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Continuous dark Welsh slate hipped and pitched quadrangle roofs surrounding 3 courtyards, with the modern glazed South Atrium skylight roof clearly visible from above."
+    }
+  },
+  "M48": {
+    "id": "M48",
+    "name": "Students’ Union",
+    "verified_sources": [
+      "https://wilsonmason.co.uk/project/university-of-manchester-students-union/",
+      "https://aluprof.com/en/for-architects/projects/steve-biko-building-university-of-manchester",
+      "https://manchesterhistory.net/manchester/tours/tour10/studentsunion.html",
+      "OSM manc.osm WAY 31303112 (addr:housename=Steve Biko Building, building:levels=3, building:material=concrete, roof:colour=brown)"
+    ],
+    "real_summary": "Originally built 1953–1956 by J.S. Beaumont as the Steve Biko Building and transformed in 2023 by Wilson Mason with two courtyard infill extensions, the Students' Union is a three-storey modernised mid-century civic block on Oxford Road. Its updated street facade features a restrained pale-concrete/stone frame wrapped with a crisp contemporary skin of deep-set dark-aluminium Aluprof curtain-wall glazing bays and an open glazed ground-floor frontage under a flat brown-grey membrane roof.",
+    "massing_type": "midcentury_concrete_glass_union",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-storey mid-century horizontal Oxford Road main block with deeply articulated glazed bays",
+      "2023 flanking courtyard infill extensions and glazed double-height entrance foyer",
+      "Flat rooftop plant deck over original concrete structural frame"
+    ],
+    "facade": {
+      "primary_material": "concrete_curtain_wall",
+      "wall_hex": "#C8C1B4",
+      "wall_hex2": "#8A837A",
+      "trim_hex": "#D8D3C8",
+      "plinth_hex": "#4A4E54",
+      "glass_hex": "#2D4250",
+      "mullion_hex": "#343940",
+      "wwr": 0.46,
+      "bay_width_m": 4.5,
+      "floors_visible": 3,
+      "window_style": "deep_set_curtain_wall",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": true,
+      "special_details": "Wilson Mason 2023 facade refurbishment retaining Beaumont's 1956 3-storey rhythm while adding deep-set Aluprof dark-aluminium mullion-transom glazing bays, active glazed street frontage, and clean stone/concrete piers."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7A685A",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Flat multi-level roof tagged roof:colour=brown in OSM (warm brownish-grey gravel/membrane deck), updated 2023 infill roofs, and central plant/ventilation units."
+    }
+  },
+  "M49": {
+    "id": "M49",
+    "name": "William Kay House",
+    "verified_sources": [
+      "https://historicengland.org.uk/listing/the-list/list-entry/1246282",
+      "https://www.manchester.ac.uk/about/news/unit-m-william-kay-house/",
+      "OSM manc.osm WAY 136502874 (name=William Kay House, building:colour=white, building:levels=3, roof:colour=grey)"
+    ],
+    "real_summary": "A Grade II listed early-to-mid 19th-century terrace (327–333 Oxford Road, NHLE 1246282; correcting earlier misattribution as midcentury brick), William Kay House comprises three-storey double-depth Regency/early-Victorian townhouses finished in crisp painted white/cream stucco over brick. Its Oxford Road frontage displays regular vertical sash windows, classical Doric-column entrance porches with fanlights at Nos. 327 and 333, and a pitched grey Welsh slate roof.",
+    "massing_type": "regency_stucco_terrace",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-storey Grade II listed white-stucco Oxford Road Regency townhouse terrace",
+      "Shallow projecting Doric-columned entrance porches on Oxford Road frontage",
+      "Double-depth pitched Welsh slate roof with brick chimney stacks"
+    ],
+    "facade": {
+      "primary_material": "white_painted_stucco",
+      "wall_hex": "#E8E3D8",
+      "wall_hex2": "#D8D1C4",
+      "trim_hex": "#F2EEE6",
+      "plinth_hex": "#BEB7AA",
+      "glass_hex": "#2E3D49",
+      "mullion_hex": "#F0ECE4",
+      "wwr": 0.28,
+      "bay_width_m": 4.0,
+      "floors_visible": 3,
+      "window_style": "georgian_regency_sash",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "Grade II listed 327-333 Oxford Road terrace in painted white-cream stucco matching OSM building:colour=white, featuring Doric column porches, rectangular fanlights, and ordered Georgian/Victorian sash windows."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#525861",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Traditional double-depth grey Welsh slate pitched roof (OSM roof:colour=grey) running parallel to Oxford Road."
+    }
+  },
+  "M50": {
+    "id": "M50",
+    "name": "Dover Street Building",
+    "verified_sources": [
+      "https://manchestervictorianarchitects.org.uk/buildings/high-school-for-girls-dover-street-chorlton-on-medlock",
+      "https://manchesterhistory.net/manchester/tours/tour10/doverstreet.html",
+      "https://commons.wikimedia.org/wiki/File:Dover_House,_Manchester.jpg",
+      "OSM manc.osm WAY 135920469 (addr:street=Dover Street, building:levels=4, name=Dover Street Building)"
+    ],
+    "real_summary": "Originally built in 1879–1881 (extended 1886) by Mills & Murgatroyd as the Grade II listed Manchester High School for Girls (correcting earlier misattribution as midcentury brick), Dover Street Building is an ornate four-storey Victorian Gothic red-brick academic building. Its Dover Street elevation features rich red brickwork, buff sandstone window mullions and string courses, tall Gothic sash bays, and steep pitched Welsh slate roofs with gables.",
+    "massing_type": "victorian_gothic_redbrick",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey Grade II Victorian Gothic red-brick main school range facing Dover Street",
+      "Steeply gabled institutional wings with stone dressings and dormered slate roofs (original 1886 pyramidal tower truncated in 1960s)"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#9C493A",
+      "wall_hex2": "#863E31",
+      "trim_hex": "#CFC4AD",
+      "plinth_hex": "#7D7466",
+      "glass_hex": "#2D3B46",
+      "mullion_hex": "#C8BEA8",
+      "wwr": 0.28,
+      "bay_width_m": 4.4,
+      "floors_visible": 4,
+      "window_style": "victorian_gothic_sash",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": false,
+      "special_details": "1879-81 Mills & Murgatroyd Victorian Gothic red-brick facade with weathered sandstone string courses, Gothic pointed/mullioned tall windows, and gabled attic dormers."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4A5058",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Steep Victorian dark-grey Welsh slate pitched and gabled roofs contrasting sharply with the flat 1967 Carys Bannister block attached to the east."
+    }
+  },
+  "M51": {
+    "id": "M51",
+    "name": "Michael Smith Building",
+    "verified_sources": [
+      "https://www.placenorthwest.co.uk/shimmering-facade-for-michael-smith-building/",
+      "https://manchesterhistory.net/manchester/tours/tour10/michaelsmith.html",
+      "https://commons.wikimedia.org/wiki/File:University_of_Manchester_-_Michael_Smith_Building_-_geograph.org.uk_-_2884432.jpg",
+      "OSM manc.osm RELATION 1839027 (building:levels=3.75, addr:street=Upper Brook Street)"
+    ],
+    "real_summary": "Designed by Sheppard Robson (opened 2004–2008; correcting earlier misattribution as modern terracotta), the Michael Smith Building is a four-storey biomedical research quadrangle wrapping a central landscaped courtyard off Upper Brook Street. Its signature shimmering exterior is clad in roughly 7,500 individual anodised silver aluminium rainscreen tiles arranged in a randomized patchwork of four finishes (mirror-polished to matte-etched), pierced by crisp recessed lab windows and topped by a flat plant-heavy lab roof.",
+    "massing_type": "aluminium_patchwork_quad",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey rectangular biomedical perimeter quadrangle enclosing a central open courtyard (1 inner ring)",
+      "Crisp razor-edged silver anodised aluminium rainscreen box with deeply recessed window reveals",
+      "Extensive louvered laboratory rooftop plant deck and fume-hood exhaust stacks"
+    ],
+    "facade": {
+      "primary_material": "anodised_aluminium_tiles",
+      "wall_hex": "#C6CCD1",
+      "wall_hex2": "#9DA5AD",
+      "trim_hex": "#DCE0E4",
+      "plinth_hex": "#5C636B",
+      "glass_hex": "#2F4758",
+      "mullion_hex": "#464E56",
+      "wwr": 0.32,
+      "bay_width_m": 4.8,
+      "floors_visible": 4,
+      "window_style": "vertical_slit_patchwork",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": false,
+      "special_details": "Sheppard Robson & James & Taylor Senses rainscreen: ~7,500 individual silver anodised aluminium square/rectangular tiles in 4 randomized mirror-to-matte reflectivity finishes creating a shimmering metallic patchwork around clean lab window bays."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#848A91",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Large 4-wing quadrangle flat pale-grey roof enclosing central courtyard, packed with long rectangular louvered laboratory plant enclosures and stainless fume flues."
+    }
+  },
+  "M52": {
+    "id": "M52",
+    "name": "Vaughan House",
+    "verified_sources": [
+      "https://www.manchester.ac.uk/about/news/vaughan-house-refurbishment/",
+      "https://manchestervictorianarchitects.org.uk/buildings/presbytery-church-of-the-holy-name-portsmouth-street",
+      "OSM manc.osm WAY 136502871 + 5 building:part ways (637909137, 637909141, 637909148, 637909150, 637910746)"
+    ],
+    "real_summary": "Built in 1875 as the Grade II listed Victorian Gothic presbytery for Holy Name Church on Portsmouth Street (refurbished in 2014; correcting earlier misattribution as midcentury brick), Vaughan House is a richly articulated multi-wing red-brown brick building with weathered stone dressings and steep gabled slate roofs. Five contained OSM building:part sub-polygons capture its exact stepped 1.75-storey gabled wings, 2.25-storey central range, and 3-storey corner bays.",
+    "massing_type": "victorian_gothic_redbrick",
+    "use_osm_parts": true,
+    "parts_override": [
+      "OSM w/637910746: 2.25-storey main Victorian red-brick presbytery central range (324 m2)",
+      "OSM w/637909137 & w/637909150: 1.75-storey gabled slate-roofed side wings (232 m2 + 54 m2, roof:shape=gabled)",
+      "OSM w/637909141 & w/637909148: twin 3-storey corner stair/chimney bay projections"
+    ],
+    "facade": {
+      "primary_material": "red_brown_brick",
+      "wall_hex": "#944A3C",
+      "wall_hex2": "#7E3E32",
+      "trim_hex": "#C7BDA8",
+      "plinth_hex": "#6E5A4C",
+      "glass_hex": "#2C3944",
+      "mullion_hex": "#DCD6C9",
+      "wwr": 0.26,
+      "bay_width_m": 4.0,
+      "floors_visible": 3,
+      "window_style": "victorian_gothic_sash",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "1875 Grade II Victorian presbytery in load-bearing red-brown brick with stone sills, Gothic arched/vertical sash openings, lead gutters, and sensitive 2014 upper extension."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4A5058",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Multi-gabled dark Welsh slate pitched roofs stepping between 1.75F, 2.25F, and 3F volumes per OSM building:part geometry."
+    }
+  },
+  "M53": {
+    "id": "M53",
+    "name": "Avila House（大学天主教牧灵中心）",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour10/avilahouse.html",
+      "OSM manc.osm WAY 136502878 (name=Avila House RC Chaplaincy, building:levels=3)"
+    ],
+    "real_summary": "Built in 1960 by Mather & Nutter as the Universities' Roman Catholic Chaplaincy directly adjacent to Holy Name Church on Oxford Road (correcting earlier misattribution as Edwardian brick), Avila House is a compact three-storey mid-century modernist block combining structural concrete framing and exposed warm brickwork. Its defining aerial and street landmark is its distinctive north-light sawtooth roof profile.",
+    "massing_type": "sawtooth_modernist_chapel",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-storey mid-century modernist concrete-and-brick rectangular chaplaincy block facing Oxford Road",
+      "Distinctive multi-bay industrial-modernist north-light sawtooth roof crown"
+    ],
+    "facade": {
+      "primary_material": "red_brick_and_concrete",
+      "wall_hex": "#9B5845",
+      "wall_hex2": "#B8B3A9",
+      "trim_hex": "#CBC6BC",
+      "plinth_hex": "#6E6A63",
+      "glass_hex": "#304452",
+      "mullion_hex": "#464C52",
+      "wwr": 0.32,
+      "bay_width_m": 4.5,
+      "floors_visible": 3,
+      "window_style": "industrial_northlight_ribbon",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "1960 Mather & Nutter modernist RC Chaplaincy featuring clean concrete frame slabs, warm exposed brickwork, recessed modernist windows, and unmistakable jagged sawtooth roofline."
+    },
+    "roof": {
+      "shape": "sawtooth_northlight",
+      "roof_hex": "#5E646C",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Distinctive parallel dark-grey metal/felt sawtooth roof ridges with glazed north-facing clerestory faces visible directly beside Holy Name Church."
+    }
+  },
+  "M54": {
+    "id": "M54",
+    "name": "Holy Name Church",
+    "verified_sources": [
+      "User photo-verified Wikimedia Commons street photograph (board #16 ground truth)",
+      "https://en.wikipedia.org/wiki/Church_of_the_Holy_Name_of_Jesus,_Manchester",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1271296",
+      "OSM manc.osm WAY 79713960 (building:colour=#A29467, listed_status=Grade I) + 4 building:part ways (1341138714, 1341138715, 1341591486, 1343601065)"
+    ],
+    "real_summary": "Photo-verified Grade I listed Jesuit Gothic Revival landmark (1869–71 Joseph Hansom; 1928 tower by Adrian Gilbert Scott): NOT red brick, but warm buff-ochre Yorkshire sandstone (80–85% solid masonry) on the lower Oxford Road frontage with ONLY 2+2 tall paired Gothic lancets above a pointed triangular portal gable and a projecting front-left 5-sided baptistery chapel plus conical slate stair turret. Rising behind is the darker grey-brown 1928 OCTAGONAL crossing tower with a FLAT crenellated parapet, 8 slender corner pinnacles, and Crucifixion/rose window, flanked by steep dark charcoal-grey Welsh slate pitched nave, transept, and pent aisle roofs (4 real OSM building:part polygons).",
+    "massing_type": "gothic_church_octagonal_tower",
+    "use_osm_parts": true,
+    "parts_override": [
+      "OSM w/1341138714: 1928 darker grey-brown sandstone OCTAGONAL tower (~44-48m true height; raw OSM height=56 should normalize cleanly) with FLAT crenellated parapet (NO spire!), 8 slender corner pinnacles, and high rose/Crucifixion window",
+      "OSM w/1341591486: steep dark charcoal-slate gabled nave (~26-28m true ridge; raw OSM height=43/roof=15) over warm buff-ochre sandstone clerestory and lower pent side aisles",
+      "OSM w/1343601065 & w/1341138715: steep gabled cross-transept and half-hipped chancel (dir=320 deg) in dark Welsh slate",
+      "Oxford Road front-left 5-sided projecting baptistery chapel + conical slate stair turret + triangular entrance portal gable with ONLY 2+2 paired lancets above"
+    ],
+    "facade": {
+      "primary_material": "buff_ochre_sandstone",
+      "wall_hex": "#B59E74",
+      "wall_hex2": "#7D7466",
+      "trim_hex": "#C7B48E",
+      "plinth_hex": "#8F7E5F",
+      "glass_hex": "#242D35",
+      "mullion_hex": "#9E8D6B",
+      "wwr": 0.16,
+      "bay_width_m": 6.0,
+      "floors_visible": 1,
+      "window_style": "gothic_paired_lancets",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": true,
+      "special_details": "Photo-verified (#16): 80-85% solid warm buff-ochre sandstone lower block (#A29467-#B59E74) with ONLY 2+2 tall paired lancets above pointed portal gable, front-left 5-sided baptistery + conical slate turret, and contrasting darker grey-brown 1928 octagonal tower (#7D7466) with flat crenellated parapet + 8 corner pinnacles + Crucifixion/rose window."
+    },
+    "roof": {
+      "shape": "gothic_pitched_slate_octagonal_tower",
+      "roof_hex": "#3F454D",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Steep dark charcoal-grey Welsh slate gabled nave/transept and half-hipped chancel roofs framing the unmistakable flat-topped octagonal stone tower with 8 corner pinnacles."
+    }
+  },
+  "M55": {
+    "id": "M55",
+    "name": "AV Hill Building",
+    "verified_sources": [
+      "https://wilsonmason.co.uk/project/av-hill-biomedical-research-facility-university-of-manchester/",
+      "https://manchesterhistory.net/manchester/tours/tour10/avhill.html",
+      "https://www.worldconstructionnetwork.com/projects/av-hill-building-manchester/",
+      "OSM manc.osm WAY 136502873 (addr:street=Upper Brook Street, name=AV Hill Building)"
+    ],
+    "real_summary": "Completed in autumn 2008 by Wilson Mason for neuroscience and immunology research on Upper Brook Street, the five-to-six-storey AV Hill Building is clad in sleek pre-weathered grey-blue zinc metal rainscreen panels (not terracotta) paired with disciplined dark-framed laboratory glazing bays. Organized around a tall glazed central atrium lightwell, it connects via enclosed 3rd-floor steel-and-glass sky-bridges to Michael Smith and Stopford buildings under a flat roof with atrium skylight and louvered plant penthouse.",
+    "massing_type": "modern_zinc_atrium_lab",
+    "use_osm_parts": false,
+    "parts_override": [
+      "5-to-6-storey rectilinear zinc-clad biomedical research block organized around a central daylit atrium",
+      "3rd-floor enclosed glazed steel sky-bridges linking westward toward Stopford and northward toward Michael Smith",
+      "Setback louvered rooftop laboratory plant enclosure flanking central glazed atrium skylight"
+    ],
+    "facade": {
+      "primary_material": "zinc_metal_cladding",
+      "wall_hex": "#6F7982",
+      "wall_hex2": "#8B949C",
+      "trim_hex": "#B5BCC2",
+      "plinth_hex": "#4E555C",
+      "glass_hex": "#2D4657",
+      "mullion_hex": "#3C444C",
+      "wwr": 0.38,
+      "bay_width_m": 4.8,
+      "floors_visible": 5,
+      "window_style": "curtain_wall_mullions",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "Wilson Mason 2008 biomedical lab clad in cool blue-grey zinc rainscreen panels with crisp dark curtain-wall bands, central skylight atrium, and elevated 3F link bridges."
+    },
+    "roof": {
+      "shape": "flat_atrium_skylight",
+      "roof_hex": "#7A8188",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Clean modern flat grey membrane roof bisected by a prominent central glazed atrium lightwell and screened rooftop biomedical HVAC plant."
+    }
+  },
+  "M56": {
+    "id": "M56",
+    "name": "AQA",
+    "verified_sources": [
+      "https://www.merlinarc.com/projects/aqa-devas-street-manchester",
+      "https://www.claremontgi.com/work/aqa-manchester-office-refurbishment/",
+      "OSM manc.osm WAY 135919796 (addr:street=Dilworth Street, name=AQA) + WAY 1341616764 (building:part=yes, roof:colour=olive, roof:shape=pyramidal)"
+    ],
+    "real_summary": "Built in 1962 by Playne & Lacey on Devas/Dilworth Street as the Northern Headquarters of AQA, this distinctive mid-century landmark centers on an eight-sided octagonal block ('The Octagon') in warm red-brown brick and pale precast concrete mullions. Rising prominently above lower surrounding office wings is its unmistakable pointed olive-green pyramidal roof (explicitly tagged in OSM as building:part roof:shape=pyramidal, roof:colour=olive).",
+    "massing_type": "octagonal_pyramidal_roof",
+    "use_osm_parts": true,
+    "parts_override": [
+      "OSM w/1341616764: iconic 8-sided octagonal central volume (700 m2) crowned by a pointed olive-green pyramidal roof",
+      "Lower rectangular 1960s brick-and-concrete perimeter office wings wrapping the octagonal drum"
+    ],
+    "facade": {
+      "primary_material": "red_brick_and_concrete",
+      "wall_hex": "#9C5442",
+      "wall_hex2": "#C4BEB2",
+      "trim_hex": "#D2CCC0",
+      "plinth_hex": "#6E6A63",
+      "glass_hex": "#304452",
+      "mullion_hex": "#454A50",
+      "wwr": 0.32,
+      "bay_width_m": 4.6,
+      "floors_visible": 5,
+      "window_style": "horizontal_ribbon_concrete",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": false,
+      "special_details": "1962 Playne & Lacey octagonal mid-century exam-board HQ featuring 8 faceted brick-and-concrete faces, regular banded office glazing, and signature olive-green pointed pyramidal roof."
+    },
+    "roof": {
+      "shape": "pyramidal_olive",
+      "roof_hex": "#6B7352",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Unmistakable 8-faceted olive-green pyramidal roof (OSM roof:colour=olive, roof:shape=pyramidal) dominating the surrounding flat-roofed 1960s wings."
+    }
+  },
+  "M57": {
+    "id": "M57",
+    "name": "Ellen Wilkinson Building",
+    "verified_sources": [
+      "https://modernmooch.com/2020/08/18/ellen-wilkinson-building-university-of-manchester/",
+      "https://manchesterhistory.net/manchester/tours/tour10/ellenwilkinson.html",
+      "https://www.accessable.co.uk/the-university-of-manchester/access-guides/ellen-wilkinson-building",
+      "OSM manc.osm WAY 79819871 (name=Ellen Wilkinson Building, roof:colour=grey)"
+    ],
+    "real_summary": "Originally built in the 1960s as the Humanities Building by G.G. Baines of Building Design Partnership (BDP; correcting earlier misattribution as midcentury brick), Ellen Wilkinson is a five-storey post-war modernist complex arranged around an open courtyard off Oxford Road and Devas Street. Its interlinked blocks are constructed in signature pink-grey precast and bush-hammered concrete exposing Derbyshire gravel aggregate, accented by William Mitchell's sculpted abstract concrete relief panels on solid gable ends and systematic dark-framed clear/tinted window grids.",
+    "massing_type": "brutalist_textured_concrete",
+    "use_osm_parts": false,
+    "parts_override": [
+      "5-storey interlinked L/U-shaped precast pink-grey concrete academic blocks framing an open landscaped courtyard",
+      "Solid bush-hammered concrete end gables and low-rise wall panels sculpted with William Mitchell abstract reliefs",
+      "Flat rooftop plant and lift-motor housings"
+    ],
+    "facade": {
+      "primary_material": "pink_grey_bushhammered_concrete",
+      "wall_hex": "#AFA5A0",
+      "wall_hex2": "#9A908C",
+      "trim_hex": "#C4BBB6",
+      "plinth_hex": "#7D7673",
+      "glass_hex": "#283640",
+      "mullion_hex": "#2E3236",
+      "wwr": 0.34,
+      "bay_width_m": 4.8,
+      "floors_visible": 5,
+      "window_style": "modular_concrete_grid",
+      "ground_floor": "piloti_stilts",
+      "solid_end_walls": true,
+      "special_details": "BDP 1960s pink-grey bush-hammered concrete exposing Derbyshire gravel aggregate, dark-charcoal framed clear/tinted modular windows, and landmark William Mitchell moulded abstract concrete reliefs on gable ends and plinth walls."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7B7D80",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Interlinked flat grey asphalt/gravel roofs (OSM roof:colour=grey) with clean concrete parapet edges and compact rooftop plant rooms."
+    }
+  },
+  "M58": {
+    "id": "M58",
+    "name": "The Academy（Manchester Academy）",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Manchester_Academy",
+      "https://manchesterhistory.net/manchester/tours/tour10/academy.html",
+      "https://www.mdmarchive.co.uk/artefact/19242/MANCHESTER_ACADEMY_PHOTOGRAPH_1989",
+      "OSM manc.osm WAY 172821403 (building:levels=2) + 4 building:part ways (1352231339 red brick, 1354291345 turquoise, 1354292450 #bbbbbb, 1354291344 glass)"
+    ],
+    "real_summary": "Opened in October 1990 adjoining the Students' Union as Manchester's 2,600-capacity Academy 1 live music venue, The Academy is a chunky post-modern multi-volume concert box with almost windowless acoustic walls. Four exact OSM building:part sub-polygons detail its distinctive patchwork massing: a 1-storey red-brick lower hall fronting Oxford Road, a bold turquoise-clad upper acoustic hall box and pale silver-grey backstage block both under bright white/light-grey roofs, plus a small glazed box-office entrance foyer.",
+    "massing_type": "music_venue_multipart_box",
+    "use_osm_parts": true,
+    "parts_override": [
+      "OSM w/1352231339: 1-storey red-brick front/west concert hall base volume (497 m2, building:colour=red, material=brick)",
+      "OSM w/1354291345: tall turquoise/teal clad upper acoustic auditorium box (266 m2, colour=turquoise, roof:colour=white)",
+      "OSM w/1354292450: pale silver-grey (#bbbbbb) rear stage/loading volume (214 m2, roof:colour=white)",
+      "OSM w/1354291344: compact glazed street-front entrance foyer (35 m2, material=glass)"
+    ],
+    "facade": {
+      "primary_material": "red_brick_and_metal_cladding",
+      "wall_hex": "#A34C3B",
+      "wall_hex2": "#469A9C",
+      "trim_hex": "#BBBBBB",
+      "plinth_hex": "#7D3E32",
+      "glass_hex": "#2E4554",
+      "mullion_hex": "#3B4248",
+      "wwr": 0.2,
+      "bay_width_m": 6.0,
+      "floors_visible": 2,
+      "window_style": "acoustic_solid_box_foyer",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "1990 purpose-built live music venue with largely windowless sound-insulated red-brick lower walls, contrasting turquoise and pale-grey upper metal-clad hall boxes, and small glazed Oxford Road ticket foyer."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#D8DCE0",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Distinctive bright off-white/light-grey single-ply acoustic membrane roofs (OSM roof:colour=white on turquoise and #bbbbbb parts) stepping down to lower red-brick foyer wings."
+    }
+  },
+  "M59": {
+    "id": "M59",
+    "name": "Stopford Building",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Stopford_Building",
+      "https://manchesterhistory.net/manchester/tours/tour10/stopford.html",
+      "https://modernmooch.com/2018/06/29/stopford-building-antony-holloway/",
+      "OSM manc.osm RELATION 1839023 (building:colour=brown, building:levels=4, building:material=brick, wikidata=Q7619840)"
+    ],
+    "real_summary": "Constructed 1969–1972 (opened 1973) by H.S. Fairhurst & Son for the Medical School, the vast 14,531 m² Stopford Building is a monumental fortress-like brutalist-modernist megastructure enclosing a large central courtyard on Oxford Road. It is faced in dark brown-red brick deeply striated by bold projecting light precast concrete horizontal floor slab bands, chamfered brick window reveals, solid brick stair cores, and Antony Holloway's sculpted cast-concrete frieze running around the roofline.",
+    "massing_type": "brutalist_brick_concrete_slabs",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Monumental 4-main-storey (+ high-ceilinged lab/plant levels, 25.4m) fortress-like brown-brick perimeter megastructure enclosing a central courtyard (1 inner ring)",
+      "Bold continuously projecting light-grey precast concrete horizontal floor-slab bands and Antony Holloway decorative cast-concrete upper roof frieze",
+      "Projecting blank brown-brick stair/service towers and recessed ground-level podium/undercroft along Oxford Road",
+      "Heavy rooftop biomedical laboratory plant housings and fume exhaust clusters"
+    ],
+    "facade": {
+      "primary_material": "brown_red_brick",
+      "wall_hex": "#7C4B3B",
+      "wall_hex2": "#6B4032",
+      "trim_hex": "#C8C5BC",
+      "plinth_hex": "#625D56",
+      "glass_hex": "#283640",
+      "mullion_hex": "#363A3E",
+      "wwr": 0.28,
+      "bay_width_m": 5.4,
+      "floors_visible": 4,
+      "window_style": "chamfered_recessed_bays",
+      "ground_floor": "piloti_stilts",
+      "solid_end_walls": true,
+      "special_details": "Fairhurst 1972 monumental brown-brick facades (OSM building:colour=brown) with chamfered brick jambs, deep horizontal shadow slots, bold projecting light concrete floor bands, and Antony Holloway's sculpted rooftop concrete frieze."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7A7D80",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Massive square-donut flat grey gravel/asphalt roof enclosing a central courtyard, crowded with multiple rectangular biomedical HVAC plant rooms and duct arrays."
+    }
+  },
+  "M60": {
+    "id": "M60",
+    "name": "Horniman House",
+    "verified_sources": [
+      "https://www.manchester.ac.uk/study/experience/accommodation/halls/horniman-house/",
+      "https://www.accessable.co.uk/the-university-of-manchester/access-guides/horniman-house",
+      "https://manchesterhistory.net/manchester/tours/tour10/hornimanhouse.html",
+      "OSM manc.osm WAY 136502879 (addr:housename=Horniman House, building:colour=red, building:levels=4, building:material=brick)"
+    ],
+    "real_summary": "Located at 66 Grafton Street near the Oxford Road corner beside Stopford Building, Horniman House is a compact four-storey (confirmed by UoM, AccessAble, and OSM building:levels=4) postgraduate residence housing 39 flats. Its utilitarian late-20th-century exterior features plain red-brown brick masonry, modest regularly spaced domestic windows, solid brick end walls, and a flat roof hidden behind low brick parapets.",
+    "massing_type": "simple_box_brick",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey compact rectangular red-brick residential block fronting Grafton Street",
+      "Blank brick gable/stair end walls and low parapet roof edge"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#9E4F3E",
+      "wall_hex2": "#8A4335",
+      "trim_hex": "#C8C2B8",
+      "plinth_hex": "#6E4A3E",
+      "glass_hex": "#2E3F4C",
+      "mullion_hex": "#E0DDD6",
+      "wwr": 0.28,
+      "bay_width_m": 3.8,
+      "floors_visible": 4,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "Understated 4-storey postgraduate residential red-brick block (OSM building:colour=red, levels=4) with modest domestic windows and plain parapet roofline."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7B7E82",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Simple compact flat weathered grey gravel/felt roof behind brick parapet walls."
+    }
+  },
+  "M61": {
+    "id": "M61",
+    "name": "Manchester Incubator Building",
+    "verified_sources": [
+      "https://www.pharmaceutical-technology.com/projects/coretechnologyfacility/",
+      "https://manchesterhistory.net/manchester/tours/tour10/incubator.html",
+      "OSM manc.osm WAY 136502875 (addr:housenumber=48, addr:street=Grafton Street) + WAY 1352219629 (building:part=yes, building:colour=turquoise, building:levels=1, building:material=glass)"
+    ],
+    "real_summary": "Opened around 2003–2004 at 48 Grafton Street and designed by The Fairhursts Design Group for UMIC biotechnology spin-outs, the Manchester Incubator Building is a five-storey contemporary brick, cladding, and glass laboratory block. Its street presence is anchored by a distinctive projecting single-storey turquoise-tinted glass atrium/reception wing along the Grafton Street frontage (explicitly mapped in OSM building:part w/1352219629), topped by a flat plant-screened biotech roof.",
+    "massing_type": "biotech_brick_turquoise_wing",
+    "use_osm_parts": true,
+    "parts_override": [
+      "5-storey contemporary brick-and-cladding biotech laboratory/office main block",
+      "OSM w/1352219629: projecting 1-storey turquoise-tinted glass atrium/entrance wing on south Grafton Street frontage (382 m2, colour=turquoise, material=glass)",
+      "Screened rooftop laboratory HVAC plant enclosure"
+    ],
+    "facade": {
+      "primary_material": "brick_and_curtain_wall",
+      "wall_hex": "#A65B46",
+      "wall_hex2": "#C4C8CC",
+      "trim_hex": "#CFD4D8",
+      "plinth_hex": "#5E646B",
+      "glass_hex": "#2E7B82",
+      "mullion_hex": "#505860",
+      "wwr": 0.42,
+      "bay_width_m": 4.8,
+      "floors_visible": 5,
+      "window_style": "curtain_wall_mullions",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": false,
+      "special_details": "Fairhursts Design Group biotech hub combining warm brick & light-grey rainscreen bays with a standout 1-storey turquoise-glazed entrance/atrium wing facing Grafton Street (OSM w/1352219629)."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#82878C",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Flat light-grey membrane roof carrying sizable screened biotech ventilation plant, with the projecting turquoise-glazed lower entrance roof on the south side."
+    }
+  },
+  "M62": {
+    "id": "M62",
+    "name": "Whitworth Park",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour10/whitworthpark.html",
+      "https://www.manchester.ac.uk/study/experience/accommodation/halls/whitworth-park/",
+      "OSM manc.osm named dormitory ways (Burleigh, Acomb, Derby, Dilworth, Leamington, Garstang, Aberdeen 3F + Thorncliffe House 2F red brick)"
+    ],
+    "real_summary": "Built in 1973–1974 by Building Design Partnership (BDP) and universally nicknamed 'The Toblerones', Whitworth Park comprises seven dramatic triangular-prism A-frame student blocks (Burleigh, Acomb, Derby, Dilworth, Leamington, Garstang, Aberdeen) whose steep dark-slate roofs plunge almost to ground level with brown-red brick triangular gable ends—NOT rectangular windowed slabs. Along the eastern Oxford Road frontage sits the separate 2-storey red-brick Thorncliffe House (outer ring #8), plus a tiny courtyard hub pavilion (ring #6).",
+    "massing_type": "whitworth_toblerone_aframe",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Outers #0-#5 & #7 (Burleigh, Acomb, Derby, Dilworth, Leamington, Garstang, Aberdeen): 7 iconic steep triangular A-frame 'Toblerone' blocks clad almost ground-to-ridge in dark slate tiles with brown-red brick triangular gable ends and recessed dormer slots",
+      "Outer #8 (Thorncliffe House, 1738 m2 along Oxford Rd): lower 2-storey red-brick stepped terrace block (OSM building:colour=red, levels=2, roof:colour=grey)",
+      "Outer #6 (30 m2): small 1-storey courtyard hub pavilion"
+    ],
+    "facade": {
+      "primary_material": "red_brown_brick_and_slate_aframe",
+      "wall_hex": "#8F503F",
+      "wall_hex2": "#9E4C3B",
+      "trim_hex": "#6E6A63",
+      "plinth_hex": "#7A4537",
+      "glass_hex": "#2A3944",
+      "mullion_hex": "#3E4348",
+      "wwr": 0.18,
+      "bay_width_m": 4.5,
+      "floors_visible": 3,
+      "window_style": "toblerone_gable_dormers",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "BDP 1973-74 iconic 'Toblerone' triangular prism halls: sweeping ~60-degree dark charcoal slate A-frame slopes replace upper walls (punctuated by recessed dormer slits), terminating in solid brown-red brick triangular gable ends; Thorncliffe House on Oxford Rd is 2F red brick."
+    },
+    "roof": {
+      "shape": "toblerone_aframe",
+      "roof_hex": "#3F454C",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Unmistakable zig-zagging cluster of 7 steep dark charcoal-slate triangular A-frame Toblerone roof ridges amid park trees, bordered along Oxford Rd by lower grey-roofed 2F Thorncliffe House."
+    }
+  },
+  "M63": {
+    "id": "M63",
+    "name": "Grove House",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Grove_House,_Manchester",
+      "https://manchesterhistory.net/manchester/tours/tour10/grovehouse.html",
+      "OSM manc.osm WAY 135999847 (building:colour=cream, building:levels=2, heritage=yes, roof:colour=grey, roof:shape=hipped, wikipedia=en:Grove House, Manchester) + WAY 135999840 (Grove House annex)"
+    ],
+    "real_summary": "A Grade II* listed early Victorian/Regency neoclassical villa built 1838–1840 at 316–324 Oxford Road (correcting earlier misattribution as Edwardian red brick), Grove House features smooth scored cream-white stucco over brick, symmetrical multi-pane Georgian sash windows, a classical round-headed doorway with radial fanlight, and a hipped grey Welsh slate roof. Immediately behind it to the west attaches the 1970s Whitworth Park student amenity/bar annex (OSM way/135999840).",
+    "massing_type": "regency_stucco_villa",
+    "use_osm_parts": false,
+    "parts_override": [
+      "2-to-3-storey Grade II* Regency scored cream-stucco villa fronting Oxford Road with classical round-headed portal and hipped Welsh slate roof (OSM w/135999847)",
+      "Attached rear 1970s Whitworth Park amenity/bar brick-and-concrete wing to the west (OSM w/135999840)"
+    ],
+    "facade": {
+      "primary_material": "scored_cream_stucco",
+      "wall_hex": "#E7DFCE",
+      "wall_hex2": "#8F503F",
+      "trim_hex": "#F3EFE5",
+      "plinth_hex": "#C8BFA8",
+      "glass_hex": "#2D3C47",
+      "mullion_hex": "#F2EFE8",
+      "wwr": 0.26,
+      "bay_width_m": 4.2,
+      "floors_visible": 2,
+      "window_style": "georgian_regency_sash",
+      "ground_floor": "standard",
+      "solid_end_walls": false,
+      "special_details": "Grade II* 1838-40 Regency villa in scored cream stucco (OSM building:colour=cream) with symmetrical Georgian sash windows, classical central arched doorway + fanlight, and hipped Welsh slate roof."
+    },
+    "roof": {
+      "shape": "hipped_slate",
+      "roof_hex": "#4C525A",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Crisp hipped grey Welsh slate roof (OSM roof:shape=hipped, roof:colour=grey) over the cream stucco Oxford Rd villa, adjoining lower flat-roofed 1970s rear amenity block."
+    }
+  },
+  "M64": {
+    "id": "M64",
+    "name": "The Whitworth",
+    "verified_sources": [
+      "https://www.dezeen.com/2015/02/13/whitworth-art-gallery-muma-manchester-extension-red-brick-glass/",
+      "https://www.archdaily.com/603891/the-whitworth-muma",
+      "https://en.wikipedia.org/wiki/The_Whitworth",
+      "OSM manc.osm WAY 79713962 (building:levels=3, building:material=brick, wikidata=Q3567825)"
+    ],
+    "real_summary": "Combining J.W. Beaumont's 1889–1908 Neo-Jacobean gallery facing Oxford Road with MUMA's 2015 Stirling Prize-shortlisted park extension, The Whitworth presents two sharply contrasting architectural faces. The west Oxford Road facade is rich dark Accrington red brick and ornate terracotta with sparse/blind gallery bays under steep Welsh slate pitched roofs and glazed roof lights, while the east/north Whitworth Park rear projects two contemporary wings—one bespoke textile-patterned red-brick study wing and one cantilevered stainless-steel & full-height glass Promenade Café hovering among the trees.",
+    "massing_type": "victorian_gallery_glass_wings",
+    "use_osm_parts": false,
+    "parts_override": [
+      "West Oxford Road historic core: 2-to-3-storey 1889-1908 Neo-Jacobean dark red brick & terracotta gallery with mostly solid hanging walls (wwr ~0.22), pedimented portal, and pitched dark Welsh slate roofs + barrel-vault skylights",
+      "East/North MUMA 2015 Park Promenade & Café wing: cantilevered stainless-steel and full-height transparent glass pavilion (~80% glass) extending into Whitworth Park",
+      "East/South MUMA 2015 Landscape Gallery / Study wing: bespoke Northcot 'Whitworth Blend' staggered textile-patterned red-brick wing with large modern glass roof dormer"
+    ],
+    "facade": {
+      "primary_material": "accrington_red_brick",
+      "wall_hex": "#9A4333",
+      "wall_hex2": "#C46A4A",
+      "trim_hex": "#D4886A",
+      "plinth_hex": "#7D372A",
+      "glass_hex": "#335264",
+      "mullion_hex": "#C8CED4",
+      "wwr": 0.32,
+      "bay_width_m": 5.2,
+      "floors_visible": 3,
+      "window_style": "victorian_gallery_blind_arcades",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": true,
+      "special_details": "Split heritage/contemporary landmark: ornate Neo-Jacobean Accrington red brick & sculpted terracotta Oxford Rd front with blind upper gallery walls, paired on the park side with MUMA's 2015 staggered-pattern red-brick wing and gleaming stainless-steel + full-height glass café promenade."
+    },
+    "roof": {
+      "shape": "pitched_slate_glass_wings",
+      "roof_hex": "#484F57",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Steep dark Welsh slate pitched roofs with long glazed gallery barrel-vault skylights on the historic west core, transitioning cleanly into MUMA's flat/low-profile metal-edged modern wing roofs and crisp glazed dormer overlooking Whitworth Park."
+    }
+  },
+  "M65": {
+    "id": "M65",
+    "name": "Core Technology Facility",
+    "verified_sources": [
+      "https://www.pharmaceutical-technology.com/projects/coretechnologyfacility/",
+      "https://manchesterhistory.net/manchester/tours/tour10/ctf.html",
+      "OSM manc.osm WAY 136502890 (building:colour=white, addr:housenumber=46) + 2 building:part ways (1353216825 red brick, 1353216824 green glass 1F skillion roof dir=210)"
+    ],
+    "real_summary": "Completed in 2005–2006 at 46 Grafton Street by Fairhurst Design Group as a 173,000 sq ft biotechnology and life-sciences hub opposite Manchester Royal Infirmary, the four-storey (plus tall lab plant) Core Technology Facility blends white/silver rainscreen panels with a red-brick eastern wing. Its signature exterior accent along Grafton Street is a projecting single-storey green-tinted glass atrium/auditorium wing with a sloping skillion roof (explicitly tagged in OSM building:part w/1353216824, direction=210°).",
+    "massing_type": "biotech_brick_green_atrium",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Main 4-storey (+ high plant) white/silver contemporary rainscreen & glazed laboratory hub (OSM w/136502890, building:colour=white)",
+      "OSM w/1353216825: solid red-brick eastern laboratory wing (533 m2, colour=red, material=brick)",
+      "OSM w/1353216824: signature projecting 1-storey green-tinted glass atrium/meeting pod wing on south Grafton St frontage (127 m2, colour=green, material=glass, roof:shape=skillion, dir=210 deg)"
+    ],
+    "facade": {
+      "primary_material": "rainscreen_and_red_brick",
+      "wall_hex": "#DCE0E3",
+      "wall_hex2": "#A34C3B",
+      "trim_hex": "#C4C9CE",
+      "plinth_hex": "#5E646B",
+      "glass_hex": "#3B8B6C",
+      "mullion_hex": "#4A5258",
+      "wwr": 0.4,
+      "bay_width_m": 5.0,
+      "floors_visible": 4,
+      "window_style": "curtain_wall_mullions",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": false,
+      "special_details": "Fairhurst Design Group biotech hub combining crisp white/silver cladding, a red-brick east wing (OSM w/1353216825), and a standout green-glass skillion-roofed atrium/auditorium projecting toward Grafton Street (OSM w/1353216824)."
+    },
+    "roof": {
+      "shape": "skillion_green_atrium_flat",
+      "roof_hex": "#858B92",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Expansive pale-grey flat laboratory roof with large screened biotech HVAC plant decks, accented on the south edge by the angled skillion roof over the green-glass atrium."
+    }
+  },
+  "M66": {
+    "id": "M66",
+    "name": "Denmark Road Building",
+    "verified_sources": [
+      "https://cinematreasures.org/theaters/41856",
+      "https://manchesterhistory.net/manchester/tours/tour10/denmarkbuilding.html",
+      "OSM manc.osm WAY 136502872 (name=Denmark Building) & RELATION 2519806 (building:colour=red, building:material=brick, roof:colour=grey)"
+    ],
+    "real_summary": "Standing on Denmark Road opposite The Whitworth, the Denmark Building is a quiet adaptive reuse of the former 1,110-seat Rivoli Cinema converted into university office and estates accommodation. Retaining its chunky early-20th-century picture-house proportions, it presents large expanses of plain load-bearing red brick with sparse, later-inserted office windows and a grey large-span auditorium roof tucked behind brick parapets.",
+    "massing_type": "redbrick_cinema_reuse",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Large-span chunky former cinema auditorium red-brick volume with mostly blank side walls",
+      "Parapet-screened grey wide-span roof shell over original auditorium structure"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#9C4B3B",
+      "wall_hex2": "#874032",
+      "trim_hex": "#C8C0B2",
+      "plinth_hex": "#6E4438",
+      "glass_hex": "#2D3B46",
+      "mullion_hex": "#D8D4CC",
+      "wwr": 0.2,
+      "bay_width_m": 5.5,
+      "floors_visible": 3,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Converted former Rivoli Cinema retaining heavy, sparsely fenestrated red-brick auditorium walls (OSM building:colour=red, material=brick) and utilitarian brick parapets."
+    },
+    "roof": {
+      "shape": "barrel_truss_parapet",
+      "roof_hex": "#676C73",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Wide-span shallow grey roof (OSM roof:colour=grey) spanning the former cinema auditorium inside rectangular brick parapets."
+    }
+  },
+  "M67": {
+    "id": "M67",
+    "name": "Carys Bannister Building",
+    "verified_sources": [
+      "https://manchesterhistory.net/manchester/tours/tour10/doverstreet.html",
+      "https://wilsonmason.co.uk/project/carys-bannister-building-university-of-manchester/",
+      "https://www.accessable.co.uk/the-university-of-manchester/access-guides/carys-bannister-building",
+      "OSM manc.osm WAY 216684285 (addr:street=Dover Street, name=Carys Bannister Building)"
+    ],
+    "real_summary": "Originally constructed in 1966–1967 by Cruikshank & Seward as the five-to-six-storey 'New Wing' beside Dover Street Building and refurbished in 2010–2011 by Wilson Mason for Optometry (correcting earlier misattribution as a 2009 all-glass new-build), Carys Bannister contrasts starkly with its Victorian Gothic neighbor. Its crisp mid-1960s slab exterior pairs white precast/board-marked concrete spandrel panels and brickwork with continuous horizontal rows of refurbished modern dark-framed windows under a flat plant roof.",
+    "massing_type": "midcentury_white_concrete_brick",
+    "use_osm_parts": false,
+    "parts_override": [
+      "5-to-6-storey rectilinear 1967 Cruikshank & Seward slab wing adjoining Victorian Dover Street Building",
+      "Alternating white precast concrete horizontal spandrel panels, brick core walls, and continuous modernized window bands",
+      "Flat institutional roof with rooftop plant enclosure"
+    ],
+    "facade": {
+      "primary_material": "white_precast_concrete_brick",
+      "wall_hex": "#DDD9CE",
+      "wall_hex2": "#9E5342",
+      "trim_hex": "#EAE6DC",
+      "plinth_hex": "#7D7A74",
+      "glass_hex": "#2E4352",
+      "mullion_hex": "#3D434A",
+      "wwr": 0.36,
+      "bay_width_m": 4.6,
+      "floors_visible": 5,
+      "window_style": "horizontal_ribbon_concrete",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "1967 Cruikshank & Seward white precast concrete & brick slab refurbished 2010-11 by Wilson Mason, featuring crisp horizontal concrete spandrel bands and modernized thermal ribbon windows."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7E8185",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean rectangular flat grey membrane/gravel roof with centered mechanical plant room contrasting against Dover Street Building's pitched slate roofs next door."
+    }
+  },
+  "M70": {
+    "id": "M70",
+    "name": "McDougall Centre",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Burlington_Street_Drill_Hall",
+      "https://commons.wikimedia.org/wiki/File:McDougall_Centre_-_geograph.org.uk_-_4212667.jpg",
+      "https://manchesterhistory.net/manchester/tours/tour10/mcdougall.html",
+      "OSM manc.osm RELATION 17477744 (building=yes)"
+    ],
+    "real_summary": "Originally opened in 1885 as the Burlington Street Military Drill Hall and substantially rebuilt in 1938 before J.S. Beaumont's conversion into a University sports hall and swimming pool (now an Islamic Prayer Hall), the McDougall Centre is a substantial three-storey interwar/Art Deco civic red-brick block. Its Burlington Street frontage presents disciplined solid red brickwork with pale stone dressings and tall vertical interwar window bays masking a massive clear-span drill hall roof behind.",
+    "massing_type": "artdeco_drill_hall_brick",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-storey 1938 Art Deco/interwar red-brick civic frontage wing along Burlington Street with stone coping and portal trim",
+      "Large clear-span arched/trussed former drill-hall and pool roof enclosure behind the street block"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#9A4A3B",
+      "wall_hex2": "#853E31",
+      "trim_hex": "#D4CCB8",
+      "plinth_hex": "#786E62",
+      "glass_hex": "#2D3B46",
+      "mullion_hex": "#E2DED4",
+      "wwr": 0.22,
+      "bay_width_m": 5.2,
+      "floors_visible": 3,
+      "window_style": "artdeco_vertical_bays",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": true,
+      "special_details": "1938 rebuilt Burlington Street Drill Hall in robust interwar/Art Deco red brick with pale stone trim, restrained vertical multi-pane windows, and large solid side walls enclosing the main hall."
+    },
+    "roof": {
+      "shape": "barrel_truss_parapet",
+      "roof_hex": "#656A70",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Wide-span curved/pitched grey metal-and-slate drill-hall truss roof with linear skylights tucked behind a flat-roofed red-brick Burlington Street front block."
+    }
+  },
+  "M73": {
+    "id": "M73",
+    "name": "Denmark Road Hall",
+    "verified_sources": [
+      "https://www.steelconstruction.info/Ducie_Court,_Manchester",
+      "https://yugo.com/en-gb/global/united-kingdom/manchester/denmark-road",
+      "OSM manc.osm WAY 1310468677 (building=residential)"
+    ],
+    "real_summary": "Designed by Hodder + Partners (originally developed as Ducie Court and operated as Denmark Road student residence), this contemporary six-storey steel-frame hall on the south edge of Whitworth Park is clad predominantly in contextual Manchester red brick. Clean punched student-flat windows with dark grey framing and vertical stairwell brick core accents give it a crisp modern collegiate rhythm beneath a flat parapet roof.",
+    "massing_type": "modern_redbrick_student_hall",
+    "use_osm_parts": false,
+    "parts_override": [
+      "6-storey contemporary red-brick steel-frame residential block along Denmark Road",
+      "Slightly proud vertical brick stair-core towers articulating the long street facade",
+      "Clean dark-coped flat parapet roof"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#A04E3C",
+      "wall_hex2": "#8B4232",
+      "trim_hex": "#52585E",
+      "plinth_hex": "#6E4A3E",
+      "glass_hex": "#2E404D",
+      "mullion_hex": "#3B4046",
+      "wwr": 0.3,
+      "bay_width_m": 4.2,
+      "floors_visible": 6,
+      "window_style": "modern_recessed_punch",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "Hodder + Partners contextual Manchester red-brick PBSA block with disciplined dark-grey metal window surrounds, vertical brick circulation cores, and crisp parapet coping."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7A7D82",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean rectangular flat mid-grey single-ply membrane roof with dark metal coping and minimal low vents."
+    }
+  },
+  "M75": {
+    "id": "M75",
+    "name": "NIHR / Wellcome Trust Clinical Research Facility",
+    "verified_sources": [
+      "https://mft.nhs.uk/clinical-research-facility/",
+      "https://www.accessable.co.uk/manchester-university-nhs-foundation-trust/access-guides/nihr-wellcome-trust-clinical-research-facility",
+      "OSM manc.osm WAY 172944652 (building=hospital, name=The Wellcome Trust Clinical Research Facility)"
+    ],
+    "real_summary": "Situated at 29 Grafton Street between the Core Technology Facility and Manchester Royal Infirmary (opened 2001/2006 alongside the Nowgen Centre), this compact three-storey clinical research hub pairs warm buff-red institutional brick with pale modern cladding panels. Structured multi-storey glazed bays are shaded by projecting horizontal solar-screen canopies beneath a flat grey clinical plant roof.",
+    "massing_type": "clinical_brick_glass_hub",
+    "use_osm_parts": false,
+    "parts_override": [
+      "3-storey linear early-2000s clinical research block fronting Grafton Street",
+      "Projecting horizontal external solar-screen canopies over glazed clinical bays",
+      "Rooftop clinical ventilation and HVAC enclosure"
+    ],
+    "facade": {
+      "primary_material": "brick_and_cladding",
+      "wall_hex": "#B68468",
+      "wall_hex2": "#CFD2D4",
+      "trim_hex": "#D8DCDE",
+      "plinth_hex": "#6E6A64",
+      "glass_hex": "#304858",
+      "mullion_hex": "#4B525A",
+      "wwr": 0.36,
+      "bay_width_m": 4.6,
+      "floors_visible": 3,
+      "window_style": "curtain_wall_mullions",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": false,
+      "special_details": "Early-2000s NHS/UoM clinical research block combining warm institutional brick, light grey composite panels, large clinical glazing, and functional external brise-soleil canopies."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#80848A",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Narrow rectangular flat grey membrane roof with neat screened clinical air-handling plant."
+    }
+  },
+  "M79": {
+    "id": "M79",
+    "name": "Christabel Pankhurst Institute",
+    "verified_sources": [
+      "https://www.adp-architecture.com/projects/christabel-pankhurst-building/",
+      "https://www.pankhurst.manchester.ac.uk/",
+      "https://oxfordroadcorridor.com/spaces/christabel-pankhurst-institute/",
+      "OSM manc.osm WAY 1033973070 (name=Christabel Pankhurst Building, building:colour=red, building:levels=4)"
+    ],
+    "real_summary": "Opened in 2021 on Dover/Portsmouth Street beside William Kay House and designed by ADP Architecture (BREEAM Excellent; correcting earlier misattribution as generic all-glass), the Christabel Pankhurst Building is a crisp four-storey contemporary red-brick health-technology innovation hub (matching OSM building:colour=red, levels=4). Its contextually crafted red-brick facade frames deep-set dark-bronze/charcoal vertical window bays above a transparent collaborative ground-floor foyer, capped by a flat sustainable plant roof.",
+    "massing_type": "modern_redbrick_innovation_hub",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey contemporary BREEAM Excellent red-brick health-tech block linking into the Dover/Portsmouth Street historic precinct",
+      "Transparent glazed ground-floor collaborative lobby and deep-set upper window reveals",
+      "Flat low-energy roof with screened plant and PV array"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#9E4838",
+      "wall_hex2": "#8A3E30",
+      "trim_hex": "#464B52",
+      "plinth_hex": "#4A4E54",
+      "glass_hex": "#2E4656",
+      "mullion_hex": "#363B42",
+      "wwr": 0.38,
+      "bay_width_m": 4.5,
+      "floors_visible": 4,
+      "window_style": "modern_recessed_punch",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": false,
+      "special_details": "ADP Architecture 2021 contemporary red-brick innovation building (OSM building:colour=red, levels=4) balancing heritage red masonry with crisp deep-set charcoal-framed glazing and open glazed ground lobby."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7A7F85",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Compact 4-storey flat mid-grey membrane roof with neat screened BREEAM mechanical plant and solar PV panels."
+    }
+  }
+}

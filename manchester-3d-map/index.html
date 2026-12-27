@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="day">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>University of Manchester · 3D Interactive Campus Map (曼彻斯特大学 3D 交互式校园地图)</title>
+  <link rel="stylesheet" href="app.css" />
+</head>
+<body>
+  <!-- Branded Loading Overlay -->
+  <div id="loader-screen" aria-label="Loading University of Manchester 3D Campus Map">
+    <div class="loader-emblem">
+      <svg width="46" height="46" viewBox="0 0 48 48" fill="none">
+        <path d="M24 5L40 13V24C40 34.2 33.1 41.5 24 44C14.9 41.5 8 34.2 8 24V13L24 5Z" stroke="#f7df9c" stroke-width="2.4" fill="rgba(255,255,255,0.08)"/>
+        <path d="M16 30V18L24 25L32 18V30" stroke="#ffffff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="24" cy="14" r="2.2" fill="#f7df9c"/>
+      </svg>
+    </div>
+    <div class="loader-wordmark">THE UNIVERSITY OF MANCHESTER</div>
+    <div class="loader-eyebrow">INTERACTIVE 3D CAMPUS MAP · 实测边界 89.0 万㎡</div>
+    <div class="loader-bar-wrap"><div id="loader-bar" class="loader-bar"></div></div>
+    <div id="loader-status" class="loader-status">0% · Initializing campus…</div>
+  </div>
+
+  <!-- Full-Viewport 3D Map Root -->
+  <div id="map-root">
+    <canvas id="webgl-canvas"></canvas>
+    <div id="overlay-layer"></div>
+  </div>
+
+  <!-- Sidebar Re-open Pill -->
+  <button id="sidebar-reopen" class="glass" title="Open campus directory">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6"/></svg>
+    <span>University of Manchester</span>
+  </button>
+
+  <!-- Left Floating Sidebar (#ui-shell) -->
+  <aside id="ui-shell" aria-label="Campus Directory & Controls">
+    <header class="ui-shell__header">
+      <div>
+        <div class="ui-eyebrow">INTERACTIVE CAMPUS MAP</div>
+        <h1 class="ui-title">University of Manchester</h1>
+        <div class="ui-subtitle">
+          <span class="dot-live"></span>
+          <span>曼彻斯特大学 · 终版实测边界 89.0 万㎡</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="theme-switch" class="theme-switch" title="Toggle Day / Night Mode (日间/夜景切换)" aria-label="Toggle Day or Night Theme">
+          <span class="theme-switch__thumb"></span>
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+        <button id="btn-collapse" class="icon-btn-sm" title="Collapse sidebar (收起侧栏)" aria-label="Collapse sidebar">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Primary Tabs + Quick Map Layer Switches (Matching Rice University Layout) -->
+    <div class="ui-toolbar">
+      <div class="seg-tabs" role="tablist">
+        <button id="tab-places" class="seg-tab is-active" role="tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          <span>Places</span>
+        </button>
+        <button id="tab-transit" class="seg-tab" role="tab">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="14" rx="3"/><path d="M4 11h16M8 18v2M16 18v2M8 15h.01M16 15h.01"/></svg>
+          <span>Transit</span>
+        </button>
+      </div>
+      <div class="quick-toggles">
+        <button id="btn-boundary-toggle" class="q-toggle is-on" title="Measured Campus Boundary Overlay (终版实测校园边界线)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="4 6 12 3 20 7 18 19 6 20 4 6" stroke-dasharray="3 2"/></svg>
+        </button>
+        <button id="btn-utils-toggle" class="q-toggle is-on" title="Accessible / SafeZone / Campus Entrances (无障碍与安保点位)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="4.5" r="2"/><path d="M12 8.5v5h4.5l1.5 5M9.5 13a4.5 4.5 0 1 0 5.3 4.4"/></svg>
+        </button>
+        <button id="btn-zoning-toggle" class="q-toggle" title="Toggle Architectural Realism / 7-Category Zoning Colors (建筑材质/功能分区着色)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg>
+        </button>
+        <button id="btn-parking-toggle" class="q-toggle" title="Highlight Surface Parking Lots (高亮停车场)">
+          <span style="font-size:13px;font-weight:800;line-height:1;">P</span>
+        </button>
+        <button id="btn-transit-pill" class="bus-pill-btn is-on" title="Toggle Campus Bus / Shuttle Corridors (校巴与牛津路公交走廊)">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="13" rx="3"/><path d="M4 11h16M8 17v2M16 17v2"/></svg>
+          <span class="bus-pill-track"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Measured Campus Enclave Quick-Jump Strip -->
+    <div id="zone-strip" class="zone-strip"></div>
+
+    <!-- Search Bar + Typeahead -->
+    <div id="search-wrap" class="search-wrap">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+        <input id="search-input" class="search-input" type="text" placeholder="Search buildings, codes (M01-M84), 中文名…" autocomplete="off" />
+        <button id="search-clear" class="search-clear" title="Clear search">✕</button>
+      </div>
+      <div id="search-dropdown" class="search-dropdown"></div>
+    </div>
+
+    <!-- Category Filter Chips -->
+    <div id="cat-strip" class="cat-strip"></div>
+
+    <!-- Scrollable Directory / Transit / Directions Content -->
+    <div id="ui-shell-body"></div>
+  </aside>
+
+  <!-- Selected Building Floating Detail Card (.pc-card) -->
+  <section id="pc-card" class="glass" aria-label="Selected Building Details">
+    <div class="pc-banner">
+      <div id="pc-banner-art" style="width:100%;height:100%;"></div>
+      <span id="pc-code-pill" class="pc-code-pill">M31</span>
+      <button id="pc-close" class="pc-close" title="Close" aria-label="Close detail card">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+      <button id="pc-orbit-btn" class="pc-orbit-btn" title="360° Architectural Orbit (360°环绕浏览)">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/></svg>
+        <span>360°</span>
+      </button>
+    </div>
+    <div class="pc-body">
+      <div id="pc-chips" class="pc-chips"></div>
+      <h2 id="pc-title" class="pc-title">Whitworth Hall</h2>
+      <div id="pc-title-cn" class="pc-title-cn">惠特沃思大礼堂</div>
+      <div id="pc-metrics" class="pc-metrics"></div>
+      <div id="pc-desc" class="pc-desc"></div>
+      <div id="pc-evo" class="pc-evo"></div>
+      <button id="pc-more-btn" class="pc-more-btn">More ▾</button>
+      <div class="pc-actions">
+        <button id="pc-dir-btn" class="btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+          <span>Directions 导航</span>
+        </button>
+        <button id="pc-copy-btn" class="pc-copy-btn" title="Copy direct 3D camera link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Right Floating Map Control Capsules (.mc-stack) -->
+  <nav class="mc-stack" aria-label="3D Camera Controls">
+    <div class="mc-capsule glass">
+      <div class="mc-label">ZOOM</div>
+      <button id="btn-zoom-in" class="mc-btn" title="Zoom in (+)">+</button>
+      <button id="btn-zoom-out" class="mc-btn" title="Zoom out (−)">−</button>
+    </div>
+
+    <div class="mc-capsule glass">
+      <div class="mc-label">ROTATE</div>
+      <div id="mc-compass-wrap" class="mc-compass-wrap">
+        <button id="btn-reset-north" class="mc-btn" style="width:100%" title="Reset North (R)">
+          <svg id="compass-needle" class="compass-needle" viewBox="0 0 24 24" fill="none">
+            <polygon points="12,3 15.5,12 12,10.5 8.5,12" fill="#dc2626"/>
+            <polygon points="12,21 15.5,12 12,13.5 8.5,12" fill="var(--ink-3)"/>
+          </svg>
+        </button>
+      </div>
+      <button id="btn-rot-left" class="mc-btn" title="Rotate Counter-Clockwise">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+      </button>
+      <button id="btn-rot-right" class="mc-btn" title="Rotate Clockwise">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>
+      </button>
+    </div>
+
+    <div class="mc-capsule glass">
+      <div class="mc-label">VIEW</div>
+      <div class="mc-view-btns">
+        <button id="btn-view-3d" class="mc-view-btn is-active" title="3D Perspective (3)">3D</button>
+        <button id="btn-view-2d" class="mc-view-btn" title="2D Top-Down Plan (2)">2D</button>
+      </div>
+      <div class="mc-tilt-wrap">
+        <div class="mc-tilt-lbl">TILT</div>
+        <div class="tilt-slider-box">
+          <input id="tilt-range" class="tilt-range" type="range" min="0" max="66" step="1" value="56" aria-label="Camera Tilt Pitch" />
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Bottom-Right Scale Bar & Measured Estate Attribution -->
+  <div class="bottom-right-meta">
+    <div class="scale-pill glass">
+      <span id="scale-text" class="scale-text">100 m</span>
+      <div id="scale-bar-line" class="scale-bar-line"></div>
+    </div>
+    <div class="attrib-pill glass">
+      <span>UoM 3D Map · 实测边界 89.0 ha · Data © OpenStreetMap</span>
+      <button id="attrib-info-btn" class="attrib-info-btn" title="View Measured Campus Boundary Summary">i</button>
+    </div>
+  </div>
+
+  <!-- Measured Campus Boundary Breakdown Popover -->
+  <div id="boundary-popover" class="glass">
+    <h4>
+      <span>曼彻斯特大学 · 终版实测边界口径</span>
+      <button id="bp-close" class="icon-btn-sm" style="width:24px;height:24px;">✕</button>
+    </h4>
+    <div>地图覆盖范围严格遵循前次终版项目对曼彻斯特大学市区四大片区的 WGS84 / OSM 实测边界：</div>
+    <table class="bp-table">
+      <thead><tr><th>片区</th><th>说明</th><th>实测用地</th></tr></thead>
+      <tbody>
+        <tr><td>牛津路与萨克维尔街</td><td>在用主校区（扣 Sister 8.0 ha）</td><td>53.3 ha</td></tr>
+        <tr><td>Sister 创新区界线</td><td>原 UMIST 北区划转（虚线标示）</td><td>8.0 ha</td></tr>
+        <tr><td>法洛菲尔德片区</td><td>OSM way 289948104（阿米蒂奇+宿舍）</td><td>28.9 ha</td></tr>
+        <tr><td>维多利亚公园片区</td><td>Brook + 4大历史宿舍群</td><td>6.9 ha</td></tr>
+        <tr><td>丁斯盖特特藏馆</td><td>约翰·赖兰兹研究图书馆</td><td>0.1 ha</td></tr>
+        <tr><td><strong>在用实测合计</strong></td><td><strong>84 项核心建筑 + 14 项飞地组团</strong></td><td><strong>89.0 ha</strong></td></tr>
+      </tbody>
+    </table>
+    <div style="margin-top:8px;font-size:11px;color:var(--ink-3);">
+      全校建筑基底约 24.71 万㎡｜估算总建面约 101.4 万㎡｜建筑覆盖率约 27.8%｜估算容积率约 1.12。
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast"></div>
+
+  <script src="three.min.js"></script>
+  <script src="arch_engine.js"></script>
+  <script src="arch_landmarks_heritage.js"></script>
+  <script src="arch_landmarks_modern.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

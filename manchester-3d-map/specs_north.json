@@ -1,0 +1,964 @@
+{
+  "M01": {
+    "id": "M01",
+    "name": "Weston Hall",
+    "verified_sources": [
+      "https://www.manchester.ac.uk (UMIST North Campus architectural history — 1991 Weston Hall, extended 2000, light brick with pitched roofs & gables)",
+      "OSM manc.osm way/135912656 (building=dormitory, building:levels=4, old_name=Charles Street Hall)",
+      "https://www.placenorthwest.co.uk (Weston Hall / Sackville Street redevelopment context)"
+    ],
+    "real_summary": "Built in 1991 and extended in 2000 as a domestic-scale 4-storey student hall wrapping a stepped, jagged courtyard plan between Sackville Street and Charles Street. Unlike neighbouring brutalist UMIST blocks, it uses warm light/buff-red brick walls with small regular punched study-bedroom windows and pitched dark-slate/tile roofs with repeating gables.",
+    "massing_type": "domestic_brick_courtyard_pitched",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey stepped saw-tooth/courtyard residential wings matching OSM serrated footprint",
+      "pitched domestic gables running along each residential wing",
+      "solid masonry gable end walls between staircase cores"
+    ],
+    "facade": {
+      "primary_material": "light_buff_red_brick",
+      "wall_hex": "#B88468",
+      "wall_hex2": "#A36F55",
+      "trim_hex": "#D4C6B4",
+      "plinth_hex": "#7D594A",
+      "glass_hex": "#3B4B59",
+      "mullion_hex": "#E2DFD9",
+      "wwr": 0.26,
+      "bay_width_m": 3.6,
+      "floors_visible": 4,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Domestic-scale 1991/2000 residential brickwork in warm pale buff-red tones with projecting brick bays, white/cream window frames, pitched gables, and low-rise human scale contrasting with adjacent Sackville St towers."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4B525B",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Multi-wing pitched dark grey tiled/slate roofs stepping around the serrated courtyard plan with intersecting ridges and gables (NOT a flat modernist slab)."
+    }
+  },
+  "M02": {
+    "id": "M02",
+    "name": "Manchester Conference Centre and Pendulum Hotel",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Weston_Building (built 1991-92 by UMIST, red-brick hotel & conference centre, lower foyer pendulum)",
+      "OSM manc.osm way/135912649 (Pendulum Hotel, old_name=Days Hotel Manchester, Sackville Street)",
+      "https://www.visitmanchester.com & hotel exterior listings (red brick 6-storey block + courtyard glazed conservatory bar/lounge)"
+    ],
+    "real_summary": "Originally opened in 1991–92 as UMIST's Weston Building, this 6-storey hotel and conference block on Sackville Street is faced in warm 1990s red brick with crisp horizontal trim bands and regular punched hotel bedroom windows. At ground level on the courtyard side, a bright glazed conservatory lounge and modern glass entranceway open onto a paved garden terrace beneath flat parapet roofs.",
+    "massing_type": "modern_brick_hotel_conservatory",
+    "use_osm_parts": false,
+    "parts_override": [
+      "6-storey L/Z-plan red-brick hotel & conference main volume",
+      "ground-floor projecting glazed conservatory lounge on courtyard elevation",
+      "flat parapet roof with setback mechanical plant boxes"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#A25341",
+      "wall_hex2": "#8C4536",
+      "trim_hex": "#CFC8BE",
+      "plinth_hex": "#6E4B42",
+      "glass_hex": "#3C5162",
+      "mullion_hex": "#4B5056",
+      "wwr": 0.34,
+      "bay_width_m": 4.0,
+      "floors_visible": 6,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "1990s institutional red-brick cladding with subtle horizontal string courses, glazed ground-level conservatory bar facing the courtyard garden, and glazed main conference entrance canopy on Sackville Street."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7B7F82",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Flat membrane/gravel roof concealed behind brick parapets with central conference HVAC plant enclosures and glazed conservatory roof at lower courtyard level."
+    }
+  },
+  "M03": {
+    "id": "M03",
+    "name": "John Garside Building",
+    "verified_sources": [
+      "https://www.stantec.com (Anshen + Allen / Stantec 2006 MIB project — limestone office wing with street glazing + copper-clad laboratory block + DNA electrophoretic north fenestration)",
+      "https://manchesterhistory.net/manchester/tours/tour11/area11page5.html (John Garside Building / MIB, 5 storeys + 6th-floor plant room, central atrium)",
+      "https://en.wikipedia.org/wiki/Manchester_Institute_of_Biotechnology",
+      "OSM manc.osm way/135912655 (131 Princess Street, building:levels=6)"
+    ],
+    "real_summary": "Completed in 2006 by Anshen + Allen (Stantec) as the Manchester Institute of Biotechnology on Princess Street, this 6-storey science block deliberately splits its exterior material palette into a pale buff limestone office/support wing with generous street glazing and a patinated bronze-brown/green-weathered copper-clad laboratory volume. Its north facade features iconic irregular horizontal/vertical window spacing mimicking an electrophoretic DNA gel band pattern, topped by a recessed sixth-floor plant storey.",
+    "massing_type": "split_limestone_copper_biotech",
+    "use_osm_parts": false,
+    "parts_override": [
+      "5-storey pale limestone curved/angled office & support wing along Princess Street",
+      "5-storey dark bronze-brown weathered copper-clad modular laboratory block",
+      "full-height central glazed atrium slot separating office and lab wings",
+      "setback 6th-floor metallic louvered plant room penthouse"
+    ],
+    "facade": {
+      "primary_material": "buff_limestone",
+      "wall_hex": "#D2C8B6",
+      "wall_hex2": "#6B5242",
+      "trim_hex": "#5C646B",
+      "plinth_hex": "#8B847B",
+      "glass_hex": "#466378",
+      "mullion_hex": "#3B4046",
+      "wwr": 0.38,
+      "bay_width_m": 4.8,
+      "floors_visible": 6,
+      "window_style": "electrophoretic_band_slits",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "Dual-material civic science facade: pale buff limestone cladding on street-facing offices contrasted against weathered brown-bronze copper rainscreen panels on the laboratory block, with DNA electrophoretic-band slit windows on the north elevation."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#6E7377",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Prominent 6th-floor louvered metallic mechanical plant penthouse running along the lab block roof plus glazed linear skylight over the full-height central atrium."
+    }
+  },
+  "M04": {
+    "id": "M04",
+    "name": "George Begg Building",
+    "verified_sources": [
+      "https://manchesterhistory.net (George Begg Building, 1974 by Harry S. Fairhurst & Son, utilitarian reinforced/precast concrete 3-storey MACE engineering labs)",
+      "https://www.manchester.ac.uk (Fairhurst 1960s-70s Sackville Street campus precast concrete buildings)",
+      "OSM manc.osm way/135912652 (Drover Lane, building:levels=3)"
+    ],
+    "real_summary": "Designed by Harry S. Fairhurst & Son and completed in 1974 for Mechanical Engineering, George Begg is a low-slung, chunky 3-storey brutalist-utilitarian slab west of Faraday Tower. Built in weathered grey-buff reinforced and exposed-aggregate precast concrete panels with heavy horizontal spandrel bands, recessed dark-framed strip windows, and largely solid concrete lab walls, it sits under a flat plant-studded roof.",
+    "massing_type": "brutalist_concrete_lab_block",
+    "use_osm_parts": false,
+    "parts_override": [
+      "low 3-storey heavy rectilinear reinforced-concrete laboratory block",
+      "deep recessed dark strip window bands alternating with thick precast concrete spandrels",
+      "solid concrete end cores and elevated walkway link deck"
+    ],
+    "facade": {
+      "primary_material": "precast_concrete",
+      "wall_hex": "#A9A59B",
+      "wall_hex2": "#8E8A81",
+      "trim_hex": "#74716B",
+      "plinth_hex": "#6A6864",
+      "glass_hex": "#2D3842",
+      "mullion_hex": "#33363A",
+      "wwr": 0.28,
+      "bay_width_m": 5.5,
+      "floors_visible": 3,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Utilitarian 1974 Fairhurst brutalist concrete box with heavy exposed-aggregate precast panels, deep concrete floor spandrels, high solid-to-void ratio over basement/ground engineering labs, and stark rectilinear massing."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7D7F80",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Flat weathered grey asphalt/gravel roof with clustered rectangular ventilation ducts and low concrete parapet edge."
+    }
+  },
+  "M05": {
+    "id": "M05",
+    "name": "Masdar Building（石墨烯工程创新中心）",
+    "verified_sources": [
+      "https://www.rvapc.com (Rafael Vinoly Architects 2018 GEIC — two modular double-height lab floor plates, heavily glazed street-facing facade along Mancunian Way, projecting glazed staircases)",
+      "https://www.placenorthwest.co.uk (Laing O'Rourke + FK Group facade/cladding package)",
+      "OSM manc.osm way/419465660 (Graphene Engineering Innovation Centre, Sackville Street)"
+    ],
+    "real_summary": "Designed by Rafael Viñoly Architects and completed in 2018 alongside the Mancunian Way, the 3-storey Masdar Building (GEIC) houses two stacked modular double-height pilot-production laboratory plates. Its street-facing elevations showcase expansive transparent curtain-wall glazing and projecting glazed stair enclosures, contrasted against clean dark-grey/silver-grey industrial metal cladding panels and precast concrete plinth sections on the solid lab flanks.",
+    "massing_type": "glazed_industrial_lab_box",
+    "use_osm_parts": false,
+    "parts_override": [
+      "two stacked double-height industrial laboratory volumes (3 storeys, 16m high)",
+      "expansive clear glazed showcase curtain wall along Mancunian Way / Sackville St frontage",
+      "projecting glazed external staircase and upper office overlook bays",
+      "solid dark-grey/metallic industrial lab enclosure on rear/service wings"
+    ],
+    "facade": {
+      "primary_material": "curtain_wall_glass",
+      "wall_hex": "#585E66",
+      "wall_hex2": "#8F969E",
+      "trim_hex": "#343940",
+      "plinth_hex": "#6E7175",
+      "glass_hex": "#4E6E85",
+      "mullion_hex": "#2B3036",
+      "wwr": 0.48,
+      "bay_width_m": 6.0,
+      "floors_visible": 3,
+      "window_style": "double_height_glazed_front",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": true,
+      "special_details": "Rafael Vinoly high-tech modular lab box: tall double-height clear glass showcase front revealing cleanroom/pilot-plant interiors along Mancunian Way, framed by crisp dark charcoal/silver-grey metal cladding panels and precast concrete base."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#6A7076",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean flat industrial roof with generous rooftop mechanical plant screen, cleanroom exhaust stacks, and integrated photovoltaic solar arrays."
+    }
+  },
+  "M06": {
+    "id": "M06",
+    "name": "Sugden Sports Centre",
+    "verified_sources": [
+      "https://www.manchester.ac.uk & https://www.better.org.uk (114 Grosvenor Street, opened 1998 jointly by UMIST & MMU, 2-storey large-span multi-court sports halls)",
+      "https://www.accessable.co.uk (two-storey sports complex on Grosvenor Street / Sidney Street)",
+      "OSM manc.osm way/26508327 (114 Grosvenor Street, Sugden Sports Centre)"
+    ],
+    "real_summary": "Opened in 1998 at 114 Grosvenor Street next to the Mancunian Way, Sugden Sports Centre is a bulky, large-span 2-storey civic sports complex housing double-height multi-court sports halls and squash courts. Because indoor sports halls require glare-free blank walls, its exterior is overwhelmingly solid warm red-brown brick and dark metal upper fascia cladding with minimal punched windows concentrated near the glazed Grosvenor Street entrance and fitness suite.",
+    "massing_type": "solid_brick_sports_hall",
+    "use_osm_parts": false,
+    "parts_override": [
+      "large-span windowless 2-storey double-height sports hall box",
+      "lower glazed entrance foyer and gym front on Grosvenor Street",
+      "deep flat/truss-spanned industrial roof with metal perimeter fascia"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#9E5544",
+      "wall_hex2": "#545C66",
+      "trim_hex": "#454D56",
+      "plinth_hex": "#6E483E",
+      "glass_hex": "#3B5263",
+      "mullion_hex": "#32383F",
+      "wwr": 0.16,
+      "bay_width_m": 6.5,
+      "floors_visible": 2,
+      "window_style": "solid_cladding_slits",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "Mostly windowless large-span 1998 red-brick sports hall volume with dark grey-blue metal fascia trim and recessed glazed lobby along Grosvenor Street (avoid fake multi-storey office window grids!)."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#757A80",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Large-span flat/very low-pitch metal-deck sports hall roof over structural trusses with linear rooftop air-handling units."
+    }
+  },
+  "M07": {
+    "id": "M07",
+    "name": "Oddfellows Hall",
+    "verified_sources": [
+      "Historic England Grade II listing & Wikipedia (97 Grosvenor Street, c. 1915-16 Edwardian Baroque white/cream glazed terracotta, Ionic colonnade, 2 storeys + attic, 6x4 + 3 chamfered corner bays, slate roof & domed 3-bay open Ionic pavilion)",
+      "https://manchesterhistory.net (97 Grosvenor Street — Oddfellows Hall white terracotta facade & Ionic colonnade)",
+      "https://commons.wikimedia.org/wiki/File:97_Grosvenor_Road,_Manchester.jpg",
+      "OSM manc.osm way/135916334 (97 Grosvenor Street, Oddfellows Hall)"
+    ],
+    "real_summary": "A gleaming Grade II listed Edwardian Baroque gem (c. 1915–16) at 97 Grosvenor Street, completely unlike the erroneous red-brick tag in v2: its entire exterior is clad in ornate cream-white glazed terracotta (faience) featuring a rusticated ground storey, giant fluted Ionic colonnade, decorative swags, keystones, and balustraded parapet. Standing 2 principal storeys plus an attic (6 bays × 4 bays plus a 3-bay chamfered corner), it is crowned by dark slate pitched roofs and a 3-bay open Ionic corner pavilion with a small dome.",
+    "massing_type": "edwardian_white_terracotta_baroque",
+    "use_osm_parts": false,
+    "parts_override": [
+      "2-storey plus attic ornate cream-white glazed terracotta Edwardian Baroque block (6x4 bays + 3 chamfered corner bays)",
+      "rusticated ground-floor arcade plinth with fluted giant-order Ionic columns above",
+      "pitched dark slate roof set behind balustraded terracotta parapet",
+      "3-bay open Ionic corner pavilion capped by a compact Edwardian cupola dome"
+    ],
+    "facade": {
+      "primary_material": "glazed_white_terracotta",
+      "wall_hex": "#EAE3D2",
+      "wall_hex2": "#DDD4C0",
+      "trim_hex": "#F4EFE4",
+      "plinth_hex": "#C8BFA9",
+      "glass_hex": "#2E3C47",
+      "mullion_hex": "#EAE3D2",
+      "wwr": 0.28,
+      "bay_width_m": 4.5,
+      "floors_visible": 3,
+      "window_style": "edwardian_arched_sash",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": false,
+      "special_details": "CORRECTION from v2 red-brick error: glistening cream-white glazed terracotta/faience Edwardian Baroque palace with rusticated base, giant fluted Ionic colonnade, carved swags, balustraded parapet, and domed 3-bay open Ionic corner pavilion."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#444B52",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Dark blue-grey Welsh slate pitched roof enclosed behind an ornate cream-white balustraded parapet, punctuated by the domed corner pavilion and central lightwell/skylight."
+    }
+  },
+  "M08": {
+    "id": "M08",
+    "name": "Nancy Rothwell Building",
+    "verified_sources": [
+      "Wikimedia Commons street photo audit (#22): matte charcoal-black metal cladding & closely spaced vertical black aluminium fins, double-height glazed lobby + 5-6 fin-screened ribbon levels, flat terraced roof + long open black steel space-frame pergola",
+      "https://www.mecanoo.nl (MECD / Engineering Building A — Mecanoo + BDP, 2022, vertical metal slats, dark brick accents, transparent ground maker-space plinth, green roof terraces)",
+      "https://www.archdaily.com & https://www.dezeen.com (MECD 'building as an engine')",
+      "OSM manc.osm way/419460176 (Nancy Rothwell Building, building:levels=8)"
+    ],
+    "real_summary": "Photo-verified flagship of Mecanoo & BDP's 2022 MECD campus: a monumental 190m-long engineering hall wrapped in matte charcoal-black metal cladding and closely spaced vertical black aluminium fins screening 5–6 upper levels of horizontal ribbon glazing above a transparent double-height clear-glazed maker-space ground lobby. Crucially (correcting v2), it does NOT have giant cyan sawtooth domes on the roof—instead it is topped by flat terraced green sedum roofs and a long open black steel space-frame pergola canopy.",
+    "massing_type": "mecd_charcoal_fin_terrace",
+    "use_osm_parts": false,
+    "parts_override": [
+      "transparent double-height clear glazed ground-floor plinth and arcaded maker spaces",
+      "5-to-6-storey upper slab wrapped in matte charcoal-black vertical aluminium fins over horizontal ribbon glass",
+      "stepped internal courtyard voids and cascading upper terrace decks",
+      "flat terraced green roof crowned by a long open black steel space-frame pergola canopy (NO cyan sawtooth domes)"
+    ],
+    "facade": {
+      "primary_material": "dark_metal_vertical_fins",
+      "wall_hex": "#2A2D32",
+      "wall_hex2": "#3B3E44",
+      "trim_hex": "#1E2126",
+      "plinth_hex": "#3A3735",
+      "glass_hex": "#4B687D",
+      "mullion_hex": "#1D2024",
+      "wwr": 0.48,
+      "bay_width_m": 6.0,
+      "floors_visible": 7,
+      "window_style": "vertical_fin_screened_ribbons",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": false,
+      "special_details": "PHOTO-VERIFIED CORRECTION from v2: matte charcoal-black metal envelope with dense rhythmic vertical black aluminium fins over horizontal glass bands, double-height transparent ground maker-space plinth, dark brick secondary plinth accents, and long open black steel space-frame rooftop pergola."
+    },
+    "roof": {
+      "shape": "stepped_terrace",
+      "roof_hex": "#5E6B58",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": true,
+      "satellite_notes": "Flat stepped/terraced roof combining sedum green-roof beds, linear glazed atrium roof lights, screened dark mechanical plant zones, and an open black steel space-frame pergola canopy along the crest — NO sawtooth roof."
+    }
+  },
+  "M09": {
+    "id": "M09",
+    "name": "Engineering Building B",
+    "verified_sources": [
+      "https://www.mecanoo.nl (MECD Engineering Building B / Upper Brook Street Building — dark brick facade, pronounced heavy vertical brick piers & deep structural bands for double-height heavy labs, linked via 2F bridge to Building A)",
+      "https://www.c-sgroup.co.uk (integrated acoustic & rain-defence architectural louvres with curtain wall frames)",
+      "https://www.bdp.com (MECD technical delivery)",
+      "OSM manc.osm way/419460177 (Upper Brook Street, Engineering Building B)"
+    ],
+    "real_summary": "Part of Mecanoo & BDP's 2022 MECD complex along Upper Brook Street, Engineering Building B is a robust 5-storey heavy-duty laboratory block faced in dark charcoal-brown waterstruck brick with pronounced wide masonry piers and deep horizontal brick spandrel bands corresponding to its double-height internal labs. Large recessed dark-framed industrial glazing bays and integrated dark acoustic ventilation louvres break up the heavy masonry beneath a flat green/louvre-screened roof.",
+    "massing_type": "mecd_dark_brick_lab_block",
+    "use_osm_parts": false,
+    "parts_override": [
+      "5-storey heavy dark-brick rectilinear laboratory block along Upper Brook Street",
+      "wide vertical dark-brick structural piers framing deep double-height lab windows and louvre bays",
+      "elevated 2nd-floor glazed bridge linking west to M08 Nancy Rothwell Building",
+      "flat green roof with perimeter acoustic plant louvre screen"
+    ],
+    "facade": {
+      "primary_material": "dark_waterstruck_brick",
+      "wall_hex": "#453E3B",
+      "wall_hex2": "#353231",
+      "trim_hex": "#282A2E",
+      "plinth_hex": "#332F2D",
+      "glass_hex": "#3E5668",
+      "mullion_hex": "#22252A",
+      "wwr": 0.30,
+      "bay_width_m": 6.5,
+      "floors_visible": 5,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Heavy-duty MECD laboratory block in dark textured charcoal-brown brick with oversized masonry piers, deep spandrel bands, integrated dark metallic ventilation louvre panels, and flat green/plant roof (NO sawtooth domes)."
+    },
+    "roof": {
+      "shape": "flat_green_sedum",
+      "roof_hex": "#626E5B",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": true,
+      "satellite_notes": "Flat sedum green roof paired with dark grey acoustic-louvre mechanical plant enclosures serving heavy materials & engineering laboratories."
+    }
+  },
+  "M10": {
+    "id": "M10",
+    "name": "Booth Street East Building",
+    "verified_sources": [
+      "https://www.timeshighereducation.com & https://en.wikipedia.org (designed by ORMS after 1994 competition, completed 1997 as UMIST Manchester School of Management / MBS East, modern steel & glass aesthetic)",
+      "https://www.ngbailey.com & https://www.manchester.ac.uk (2023-24 fabric-first zero-emissions deep retrofit with roof-mounted air-source heat pumps)",
+      "https://commons.wikimedia.org/wiki/File:Booth_Street_East_-_geograph.org.uk_-_8415452.jpg",
+      "OSM manc.osm way/79819305 (Oxford Road / Booth Street East Building)"
+    ],
+    "real_summary": "CORRECTION from v2's midcentury_stone tag: designed by ORMS Architects and completed in 1997 as UMIST's Manchester School of Management, this 5-storey building at Oxford Road and Booth Street East has a crisp late-1990s steel-and-glass contemporary facade with light silver-grey metal cladding/structural frames and generous curtain-wall glazing. Recently deep-retrofitted as the University's first zero-emissions building, its flat roof carries prominent modern air-source heat pump plant arrays.",
+    "massing_type": "modern_steel_glass_atrium",
+    "use_osm_parts": false,
+    "parts_override": [
+      "5-storey late-1990s steel-framed and curtain-walled academic corner block",
+      "glazed full-height entrance and atrium frontage on Oxford Road / Booth Street East",
+      "flat parapet roof carrying 2023-24 air-source heat pump plant enclosures"
+    ],
+    "facade": {
+      "primary_material": "curtain_wall_glass",
+      "wall_hex": "#AEB5BC",
+      "wall_hex2": "#7E8790",
+      "trim_hex": "#4B525A",
+      "plinth_hex": "#6E7379",
+      "glass_hex": "#4B6D84",
+      "mullion_hex": "#3B424A",
+      "wwr": 0.52,
+      "bay_width_m": 4.8,
+      "floors_visible": 5,
+      "window_style": "curtain_wall_mullions",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": false,
+      "special_details": "CORRECTION from v2 midcentury_stone: 1997 ORMS late-modernist steel-and-glass composition with crisp silver-grey metal panels, expressed steel mullions, and roof-mounted zero-carbon air-source heat pumps."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7E8387",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Flat grey membrane roof fitted with newly installed rooftop air-source heat pump enclosures and central atrium daylight rooflight."
+    }
+  },
+  "M11": {
+    "id": "M11",
+    "name": "York Street Building",
+    "verified_sources": [
+      "https://www.mecanoo.nl (MECD York Street Building — Extra High Voltage Lab, heritage-referencing dark/industrial brick facade, box-in-box Faraday cage, massive showcase windows fitted with heavy steel RF roller shutters)",
+      "https://www.bdp.com (MECD executive design)",
+      "OSM manc.osm way/886050223 (York Street Building, faculty=materials_science)"
+    ],
+    "real_summary": "Completed in 2022 as part of MECD to house the University's Extra High Voltage Laboratory, the York Street Building is a monumental 'box-in-box' industrial brick hall designed as an electromagnetic Faraday cage. Rather than repeating office window grids, most of its tall 22m envelope is solid dark industrial brick accented by dark metal louvres, punctured dramatically by huge double/triple-height showcase windows equipped with heavy steel RF roller shutters revealing the lightning generator inside.",
+    "massing_type": "mecd_brick_hv_showcase_box",
+    "use_osm_parts": false,
+    "parts_override": [
+      "tall 22m solid industrial dark-brick Faraday cage high-voltage test hall",
+      "oversized multi-storey showcase viewing windows fitted with external steel RF roller shutters",
+      "flat industrial roof with acoustic & mechanical plant screening"
+    ],
+    "facade": {
+      "primary_material": "dark_waterstruck_brick",
+      "wall_hex": "#4B3F3B",
+      "wall_hex2": "#313439",
+      "trim_hex": "#25282D",
+      "plinth_hex": "#36312F",
+      "glass_hex": "#3D5566",
+      "mullion_hex": "#23262B",
+      "wwr": 0.22,
+      "bay_width_m": 7.0,
+      "floors_visible": 4,
+      "window_style": "double_height_glazed_front",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Monumental high-voltage laboratory hall in dark industrial brick with very low overall window density (predominantly solid brick Faraday cage walls) punctuated by massive showcase lab windows with retractable steel RF shutters."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#666B70",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean industrial flat roof over the high-bay 10-ton gantry crane hall with recessed dark metallic plant enclosures."
+    }
+  },
+  "M12": {
+    "id": "M12",
+    "name": "Alliance Manchester Business School",
+    "verified_sources": [
+      "Wikimedia Commons street photo audit (#22): front 4-storey Oxford Rd cantilevered dark-framed glass box (~80% glass) accented with vertical PURPLE, MAGENTA, AMBER & ORANGE-RED translucent glass fins, interlocked with 1970s warm orange-red brick wings (~35-40% ribbon windows) and 8-10F red-brick rear tower topped by a cylindrical red-brick rooftop drum",
+      "https://www.bdp.com & https://www.zza.co.uk (BDP £85m AMBS redevelopment unifying 1970s Cruickshank & Seward + Wilson & Womersley blocks with new 4F glazed Oxford Rd atrium & University Green retail plinth)",
+      "OSM manc.osm way/369586586 (Alliance Manchester Business School, Booth Street West)"
+    ],
+    "real_summary": "Photo-verified major correction from v2's pale limestone assumption: AMBS is a bold hybrid of BDP's 2019 cantilevered 4-storey dark-framed Oxford Road glass pavilion (~80% glass) accented by vibrant vertical purple, magenta, amber, and orange-red translucent glass fins, seamlessly interlocked with retained 1970s warm orange-red brick academic wings (~35–40% horizontal ribbon windows). Behind the active double-height Oxford Road retail/cafe frontage rises an 8–10 storey red-brick rear tower uniquely crowned by a cylindrical red-brick rooftop drum.",
+    "massing_type": "ambs_glass_fins_and_redbrick_wings",
+    "use_osm_parts": false,
+    "parts_override": [
+      "4-storey cantilevered dark-framed glass atrium box on Oxford Road (~80% glass) with vertical purple/magenta/amber/orange-red translucent glass fins",
+      "double-height glazed ground-floor retail & University Green public frontage",
+      "interlocked 5-to-6-storey retained 1970s warm orange-red brick linear wings with horizontal ribbon windows",
+      "8-to-10-storey red-brick rear tower crowned by a cylindrical red-brick rooftop drum"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#B45A42",
+      "wall_hex2": "#2E333A",
+      "trim_hex": "#8B3B6B",
+      "plinth_hex": "#5E433B",
+      "glass_hex": "#3E5D73",
+      "mullion_hex": "#252930",
+      "wwr": 0.48,
+      "bay_width_m": 5.2,
+      "floors_visible": 7,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED CORRECTION (NOT pale limestone!): front Oxford Rd 4F cantilevered dark-framed glass box (~80% glass) with colourful vertical purple (#7B3B7E), magenta (#A83268), amber (#D48A2C) & orange-red (#C94C32) translucent glass fins, fused to 1970s warm orange-red brick wings (~36% ribbon windows) and an 8-10F red-brick rear tower with a cylindrical red-brick roof drum."
+    },
+    "roof": {
+      "shape": "stepped_terrace",
+      "roof_hex": "#72767A",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Stepped flat roofs combining crisp metallic-coping canopies and large atrium skylights over the 2019 Oxford Rd glass block, flat membrane roofs over the 1970s red-brick wings, and a distinctive cylindrical red-brick rooftop drum crowning the taller rear tower."
+    }
+  },
+  "M13": {
+    "id": "M13",
+    "name": "Crawford House",
+    "verified_sources": [
+      "OSM manc.osm relation/5491708 (building:colour=red, building:material=brick) + part way/1340879516 (building:levels=7, area=958m2)",
+      "https://manchesterhistory.net (Crawford House, Booth Street East, designed by Wilson & Womersley as part of Manchester Education Precinct)",
+      "Manchester Precinct Centre architectural archive (reinforced concrete frame clad externally in red Accrington brick and red ceramic tiles, up to 7-8 storeys)",
+      "https://commons.wikimedia.org/wiki/File:Crawford_House_2.jpg"
+    ],
+    "real_summary": "CORRECTION from v2's midcentury_stone error: designed by Wilson & Womersley as part of the 1970s Manchester Education Precinct, Crawford House is clad externally in deep red Accrington brick and red ceramic tiles over a reinforced concrete frame (explicitly tagged building:colour=red, building:material=brick in OSM). A wider lower 2–4 storey red-brick podium and former elevated walkway deck supports a stepped 7-storey red-brick upper slab (captured by OSM part way/1340879516) with deeply recessed horizontal window bands and solid brick end walls.",
+    "massing_type": "brutalist_redbrick_podium_tower",
+    "use_osm_parts": true,
+    "parts_override": [
+      "wider 3-to-4-storey red Accrington brick lower podium & Precinct deck base",
+      "7-storey red-brick upper block matching OSM building:part way/1340879516 (958 m2)",
+      "solid red-brick end stair/service cores and elevated link bridge stubs"
+    ],
+    "facade": {
+      "primary_material": "red_accrington_brick",
+      "wall_hex": "#9E4637",
+      "wall_hex2": "#863A2D",
+      "trim_hex": "#B5ADA2",
+      "plinth_hex": "#6E352B",
+      "glass_hex": "#2F3D48",
+      "mullion_hex": "#303338",
+      "wwr": 0.32,
+      "bay_width_m": 4.8,
+      "floors_visible": 7,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "CORRECTION from v2 midcentury_stone: Wilson & Womersley 1970s Precinct architecture clad in rich red Accrington brickwork and red ceramic tiles (matching OSM building:colour=red) with deep recessed dark horizontal strip windows and solid brick stair towers."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#76797B",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Stepped flat gravel/asphalt roofs across the lower podium and 7-storey OSM sub-volume with red-brick parapet edges and rooftop lift-motor/HVAC housings."
+    }
+  },
+  "M14": {
+    "id": "M14",
+    "name": "Crawford House Lecture Theatres",
+    "verified_sources": [
+      "https://manchesterhistory.net (Wilson & Womersley Crawford House / Booth Street East tiered lecture theatres)",
+      "https://www.manchester.ac.uk (Theatre 1 ~400 seats & Theatre 2 tiered lecture block adjoining Crawford House)",
+      "OSM manc.osm relation/5491708 (same Wilson & Womersley Precinct red brick material family)"
+    ],
+    "real_summary": "The low-rise 2-storey tiered lecture theatre block adjoining Crawford House (formerly Federal School Lecture Theatre), designed by Wilson & Womersley in the same 1970s red Accrington brick and red ceramic tile Precinct palette as M13. Because it encloses two large raked indoor auditoria, its upper facades are almost completely solid blank red brickwork with minimal narrow glazing only at the foyer/entrance level.",
+    "massing_type": "solid_redbrick_lecture_box",
+    "use_osm_parts": false,
+    "parts_override": [
+      "low 2-storey monumental windowless red-brick lecture auditorium block",
+      "recessed dark-framed ground foyer glazing on access side",
+      "flat asphalt/gravel roof with low brick parapet"
+    ],
+    "facade": {
+      "primary_material": "red_accrington_brick",
+      "wall_hex": "#9B4435",
+      "wall_hex2": "#82382C",
+      "trim_hex": "#ADA59B",
+      "plinth_hex": "#6B342A",
+      "glass_hex": "#2D3944",
+      "mullion_hex": "#2E3136",
+      "wwr": 0.15,
+      "bay_width_m": 6.0,
+      "floors_visible": 2,
+      "window_style": "solid_cladding_slits",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "CORRECTION from v2 midcentury_stone: matches M13's Wilson & Womersley red Accrington brick & red ceramic tile palette; almost completely solid windowless upper walls enclosing tiered auditoria."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#75787A",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Simple flat gravel/bitumen roof over the 2-storey lecture theatre volume with small ventilation cowls."
+    }
+  },
+  "M15": {
+    "id": "M15",
+    "name": "Prospect House",
+    "verified_sources": [
+      "OSM manc.osm way/136999048 (Prospect House, Oxford Road, building:colour=grey)",
+      "Manchester City Council planning ref 143983/FO/2025 via plota.co.uk (approved Nov 2025: replacement of all glazing & curtain walling, replacement flat roofs, folding perimeter edge protection & external downpipes)",
+      "https://manchesterhistory.net (Prospect House — former HECSU / Graduate Prospects institutional office block)"
+    ],
+    "real_summary": "MAJOR CORRECTION from v2's edwardian_redbrick error: Prospect House is a compact 4-storey mid-to-late 20th-century functionalist grey institutional office building (explicitly tagged building:colour=grey in OSM), NOT an Edwardian red-brick building. Its rectilinear facade pairs light/mid-grey concrete framing and composite spandrel panels with horizontal curtain-wall glazing bands beneath a flat roof upgraded with perimeter safety rails.",
+    "massing_type": "midcentury_grey_curtain_block",
+    "use_osm_parts": false,
+    "parts_override": [
+      "compact 4-storey rectangular mid-century grey concrete & curtain-walled office block",
+      "solid grey concrete/panel end gable walls",
+      "flat replacement roof with light-grey parapet and folding perimeter edge protection"
+    ],
+    "facade": {
+      "primary_material": "precast_concrete",
+      "wall_hex": "#A6ABB0",
+      "wall_hex2": "#8B9197",
+      "trim_hex": "#C4C8CC",
+      "plinth_hex": "#70757B",
+      "glass_hex": "#3C5364",
+      "mullion_hex": "#343940",
+      "wwr": 0.44,
+      "bay_width_m": 4.2,
+      "floors_visible": 4,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "MAJOR CORRECTION from v2 edwardian_redbrick: mid-late 20th-century grey concrete & curtain-wall glazed office block (verified via OSM building:colour=grey and Manchester planning ref 143983/FO/2025)."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#7D8287",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean rectangular flat grey membrane roof with modest rooftop plant units and perimeter edge-protection railing."
+    }
+  },
+  "M68": {
+    "id": "M68",
+    "name": "James Chadwick Building",
+    "verified_sources": [
+      "https://manchesterhistory.net (James Chadwick Building, 2011-12 by Halliday Meecham Architects for Chemical Engineering & Analytical Science pilot plant, Booth Street East / Upper Brook Street)",
+      "Wikimedia Commons & Alamy exterior photos (brick and muted grey/silver modern rainscreen cladding, dark-framed regular vertical lab windows, integrated mechanical louvres)",
+      "OSM manc.osm way/79819297 (Booth Street East, department=chemical_engineering)"
+    ],
+    "real_summary": "Completed in 2011–12 by Halliday Meecham Architects at Booth Street East and Upper Brook Street, the 5-storey James Chadwick Building houses Chemical Engineering pilot plants and analytical laboratories. Its exterior combines warm contemporary brickwork with muted grey/silver rainscreen metal cladding panels, rhythmic dark-framed vertical laboratory glazing bays, and large sections of solid wall and acoustic louvres enclosing the multi-storey pilot plant hall.",
+    "massing_type": "modern_brick_metal_pilot_plant",
+    "use_osm_parts": false,
+    "parts_override": [
+      "5-storey contemporary brick and grey-silver metal rainscreen laboratory block",
+      "tall semi-solid chemical engineering pilot-plant hall bay with acoustic ventilation louvres",
+      "flat parapet roof with rooftop chemical-lab fume extract flues and plant screen"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#9C5B4B",
+      "wall_hex2": "#8C939B",
+      "trim_hex": "#454B52",
+      "plinth_hex": "#5E5A58",
+      "glass_hex": "#3F5A6E",
+      "mullion_hex": "#2B3036",
+      "wwr": 0.32,
+      "bay_width_m": 5.0,
+      "floors_visible": 5,
+      "window_style": "tall_vertical_slits",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": true,
+      "special_details": "Halliday Meecham 2011 industrial-academic hybrid: warm contemporary brickwork paired with muted silver-grey rainscreen panels, dark anthracite vertical window frames, and prominent mechanical ventilation louvres for chemical engineering pilot plants."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#72777C",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Flat parapet roof with screened laboratory plant enclosure and grouped vertical chemical fume-extract stacks."
+    }
+  },
+  "M69": {
+    "id": "M69",
+    "name": "National Graphene Institute",
+    "verified_sources": [
+      "Wikimedia Commons street photo audit (#22): glossy jet-black solid metal panel prism (~25-30% WWR: mostly solid black panels carved by crisp horizontal recessed window bands + corner ground glass), crowned by a sloping pale SILVER-GREY perforated steel roof plant veil rising diagonally + cylindrical silver exhaust stacks",
+      "https://www.jesticowhiles.com & https://www.archdaily.com (Jestico + Whiles 2015 — Rimex perforated black stainless steel veil with graphene equations, angled ground cleanroom showcase window, biodiverse wildflower/sedum roof terrace)",
+      "OSM manc.osm way/172821442 (building:colour=black, building:material=glass)"
+    ],
+    "real_summary": "Photo-verified iconic 2015 prism by Jestico + Whiles on Booth Street East: a sharp, glossy jet-black perforated stainless-steel box (engraved with graphene equations) where solid black metal panels dominate (~70–75% solid), carved cleanly by a few recessed horizontal window bands and an angled lower-ground cleanroom showcase window. Crowning the top floor is a signature sloping pale silver-grey perforated steel plant veil rising diagonally beside cylindrical silver exhaust stacks and a biodiverse wildflower/sedum roof terrace.",
+    "massing_type": "ngi_black_veil_glass",
+    "use_osm_parts": false,
+    "parts_override": [
+      "5-storey glossy jet-black perforated stainless steel prism (~70-75% solid black facade)",
+      "crisp horizontal recessed glazing bands + corner & angled lower-ground cleanroom viewing window",
+      "sloping pale silver-grey perforated steel roof plant veil rising diagonally on roof",
+      "cylindrical silver-grey cleanroom exhaust stacks and biodiverse sedum/wildflower roof terrace"
+    ],
+    "facade": {
+      "primary_material": "perforated_black_steel",
+      "wall_hex": "#1B1E22",
+      "wall_hex2": "#B8BEC5",
+      "trim_hex": "#121417",
+      "plinth_hex": "#22252A",
+      "glass_hex": "#3B5E78",
+      "mullion_hex": "#181B1F",
+      "wwr": 0.28,
+      "bay_width_m": 6.0,
+      "floors_visible": 5,
+      "window_style": "black_veil_cutouts",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED: predominantly solid glossy jet-black Rimex stainless steel veil (only ~28% glazing in crisp horizontal slot cutouts + angled street-level cleanroom window), topped by a contrasting diagonally sloping pale silver-grey perforated steel roof veil and silver exhaust stacks."
+    },
+    "roof": {
+      "shape": "flat_green_sedum",
+      "roof_hex": "#667A59",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": true,
+      "satellite_notes": "Distinctive top-down signature: diagonally sloping pale silver-grey perforated metal roof plant veil over half the roof, cylindrical silver fume stacks, glazed seminar pavilion, and lush biodiverse wildflower/sedum roof garden terrace."
+    }
+  },
+  "M76": {
+    "id": "M76",
+    "name": "Hyatt Regency Manchester",
+    "verified_sources": [
+      "Manchester City Council planning approval docs (manchester.gov.uk) & Leach Rhodes Walker (55 Booth Street West, 19-storey dual-branded tower: dark grey & opaque grey rainscreen cladding with light grey fritting, bronze-toned curtain walling with projecting aluminium mullion caps)",
+      "https://www.manchester.ac.uk & https://www.studiomoren.co.uk (19-storey 'double-decker' Hyatt Regency lower 12F + Hyatt House upper floors + 18/19F roof terrace)",
+      "OSM manc.osm way/452432847 (55 Booth Street West, Hyatt Regency Manchester)"
+    ],
+    "real_summary": "Rising 19 storeys (~61m) at 55 Booth Street West as part of the AMBS masterplan, this Leach Rhodes Walker-designed dual-branded hotel tower (Hyatt Regency on the lower 12 floors, Hyatt House above) features a crisp modern grid of dark-grey and opaque mid-grey rainscreen cladding panels paired with bronze-toned curtain walling, light-grey fritted spandrels, and projecting aluminium mullion caps. Floor-to-ceiling guestroom windows form clean vertical bays rising to a stepped 18th/19th-floor setback terrace and screened roof crown.",
+    "massing_type": "stepped_highrise_tower",
+    "use_osm_parts": false,
+    "parts_override": [
+      "2-storey glazed & dark-grey stone hotel lobby podium along Booth Street West",
+      "12-storey lower hotel shaft (Hyatt Regency) accented in dark-grey rainscreen cladding & bronze-tinted curtain wall",
+      "6-to-7-storey upper aparthotel shaft (Hyatt House) with light-grey fritted glazing & aluminium mullion caps",
+      "18th/19th-floor stepped rooftop terrace & screened mechanical crown"
+    ],
+    "facade": {
+      "primary_material": "dark_grey_rainscreen_bronze_glass",
+      "wall_hex": "#4A4E54",
+      "wall_hex2": "#7C8086",
+      "trim_hex": "#8D7966",
+      "plinth_hex": "#3B3E44",
+      "glass_hex": "#455B6C",
+      "mullion_hex": "#6E6054",
+      "wwr": 0.54,
+      "bay_width_m": 4.2,
+      "floors_visible": 19,
+      "window_style": "curtain_wall_mullions",
+      "ground_floor": "recessed_glass",
+      "solid_end_walls": false,
+      "special_details": "Verified from Manchester City Council planning spec: dark-grey lower rainscreen panels and lighter opaque grey fritted upper panels combined with bronze-toned curtain walling and projecting aluminium mullion caps across 19 storeys."
+    },
+    "roof": {
+      "shape": "stepped_terrace",
+      "roof_hex": "#64696F",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Stepped 19-storey high-rise roof with 18th/19th-level terrace setback and dark-grey louvered rooftop HVAC penthouse screen."
+    }
+  },
+  "M77": {
+    "id": "M77",
+    "name": "Alliance Manchester Business School Executive Education Centre",
+    "verified_sources": [
+      "https://www.bdp.com & https://www.manchester.ac.uk (2019 AMBS Executive Education Centre directly adjoining the Booth Street West hotel complex)",
+      "Manchester City Council planning docs (manchester.gov.uk — contemporary structural glass & grey/stone cladding envelope with louvre-screened roof plant)",
+      "OSM manc.osm way/1041087782 (Alliance Manchester Business School Executive Education Centre)"
+    ],
+    "real_summary": "Completed in 2019 directly adjoining the Hyatt Regency tower on Booth Street West, this 5-storey Executive Education Centre shares the clean modern curtain-wall and opaque grey/warm-grey rainscreen cladding language of the AMBS–Hyatt redevelopment. Full-height structural glazing wraps the lower executive lobby and teaching suites, framed by vertical dark-grey/bronze mullions and capped by a sharp flat parapet with acoustic-louvre plant screening.",
+    "massing_type": "modern_curtain_fins",
+    "use_osm_parts": false,
+    "parts_override": [
+      "5-storey rectilinear executive education block seamlessly linked to M76 Hyatt Regency",
+      "double-height glazed ground reception and seminar frontage",
+      "flat parapet roof with recessed acoustic-louvre plant screen"
+    ],
+    "facade": {
+      "primary_material": "curtain_wall_glass",
+      "wall_hex": "#5E636A",
+      "wall_hex2": "#8A8D91",
+      "trim_hex": "#7D6F62",
+      "plinth_hex": "#45484E",
+      "glass_hex": "#466073",
+      "mullion_hex": "#33373D",
+      "wwr": 0.52,
+      "bay_width_m": 4.8,
+      "floors_visible": 5,
+      "window_style": "curtain_wall_mullions",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": false,
+      "special_details": "Matches the 2019 Booth Street West Hyatt/AMBS architectural palette: mid/dark-grey rainscreen panels, warm bronze-grey metal trim, expansive glazed seminar bays, and acoustic-louvred roof plant screen."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#6E7277",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean flat membrane roof with flush grey acoustic-louvre mechanical plant enclosure."
+    }
+  },
+  "M78": {
+    "id": "M78",
+    "name": "Royce Hub Building",
+    "verified_sources": [
+      "Wikimedia Commons street photo audit (#22): sharp-edged 9-storey vertical BLACK-AND-WHITE 'BARCODE' striped tower (~45-55% WWR alternating pale silver-white composite panels & dark charcoal vertical glass strips) with undercut double-height glazed corner entrance on white cylindrical columns",
+      "https://www.nbbj.com & https://www.architecture.com (NBBJ Architects 2020 Henry Royce Institute, 9 storeys, ~46m, 'Cathedral to Science')",
+      "https://www.windowmaster.com (Inasus UK facade with integrated vertical louvre windows)",
+      "OSM manc.osm way/172821422 (Upper Brook Street, Royce Hub Building)"
+    ],
+    "real_summary": "Photo-verified 2020 landmark by NBBJ Architects rising 9 storeys (46m) on Upper Brook Street: a crisp, sharp-edged rectilinear tower wrapped in an unmistakable high-contrast vertical black-and-white 'barcode' stripe facade alternating pale silver-white composite metal panels with dark charcoal vertical glass and integrated louvre strips. At street level, the main corner is dramatically undercut to form a double-height recessed glazed entrance supported on slender white cylindrical columns.",
+    "massing_type": "royce_barcode_vertical_tower",
+    "use_osm_parts": false,
+    "parts_override": [
+      "undercut double-height clear-glazed corner entrance supported on slender white cylindrical columns",
+      "9-storey sharp-edged vertical black-and-white 'barcode' striped laboratory tower",
+      "flush top-floor louvered mechanical plant zone integrated seamlessly into vertical stripe rhythm"
+    ],
+    "facade": {
+      "primary_material": "white_composite_dark_glass_stripes",
+      "wall_hex": "#E3E6EA",
+      "wall_hex2": "#252930",
+      "trim_hex": "#C8CDD4",
+      "plinth_hex": "#2A2E35",
+      "glass_hex": "#263645",
+      "mullion_hex": "#1E2228",
+      "wwr": 0.50,
+      "bay_width_m": 4.5,
+      "floors_visible": 9,
+      "window_style": "barcode_vertical_stripes",
+      "ground_floor": "piloti_stilts",
+      "solid_end_walls": false,
+      "special_details": "PHOTO-VERIFIED: stark vertical black-and-white 'barcode' striping alternating pale silver-white solid composite metal fins/panels (#E3E6EA) with dark charcoal vertical glazed/louvred strips (#252930), plus undercut double-height glazed entrance corner on white cylindrical columns."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#6E7378",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Sharp rectangular flat roof enclosed by the continuation of the white/charcoal vertical screen parapet hiding dense advanced-materials HVAC plant."
+    }
+  },
+  "M80": {
+    "id": "M80",
+    "name": "Sackville Street Building",
+    "verified_sources": [
+      "Wikimedia Commons street photo audit (#22): deep warm red-orange Victorian brick + moulded red/buff terracotta, ~30-35% WWR paired/tripled vertical sash windows, steeply pitched dark blue-grey Welsh slate roofs with gabled red-brick dormers, pale-green copper cupola, flat-capped stepped square tower",
+      "https://en.wikipedia.org/wiki/Sackville_Street_Building (Grade II listed, 1895-1902 Spalding & Cross French Renaissance/Loire style + 1927-57 Bradshaw Gass & Hope extensions, Burmantofts terracotta, Godlee Observatory dome)",
+      "https://manchesterhistory.net (Burmantofts tawny-red terracotta, slate roofs, Godlee Observatory)",
+      "OSM manc.osm way/135909529 (building:colour=red, building:levels=5, building:material=brick, roof:colour=grey)"
+    ],
+    "real_summary": "Photo-verified Grade II listed French Renaissance palace (1902, Spalding & Cross; extended 1927–57 by Bradshaw Gass & Hope) built in deep warm red-orange Victorian brick richly dressed in moulded tawny-red and buff Burmantofts terracotta with paired and tripled vertical arched/sash windows (~32% WWR). Its grand roofline features steeply pitched dark blue-grey Welsh slate roofs studded with gabled red-brick dormers, the iconic pale-green verdigris copper dome of the Godlee Observatory on the corner, and a flat-capped stepped square tower.",
+    "massing_type": "edwardian_palace_domes",
+    "use_osm_parts": false,
+    "parts_override": [
+      "grand 5-storey rectangular French Renaissance courtyard palace (1902 front + 1927-57 rear extensions)",
+      "steeply pitched dark blue-grey Welsh slate roofs with repeating gabled red-brick dormer windows",
+      "corner pale-green verdigris copper cupola housing the Godlee Observatory",
+      "flat-capped stepped square masonry tower rising above the central roofline"
+    ],
+    "facade": {
+      "primary_material": "edwardian_red_brick_terracotta",
+      "wall_hex": "#A84A34",
+      "wall_hex2": "#C46D48",
+      "trim_hex": "#D8B68C",
+      "plinth_hex": "#7A3D31",
+      "glass_hex": "#2B3A47",
+      "mullion_hex": "#E2DACB",
+      "wwr": 0.32,
+      "bay_width_m": 4.6,
+      "floors_visible": 5,
+      "window_style": "edwardian_arched_sash",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": false,
+      "special_details": "PHOTO-VERIFIED: deep warm red-orange brick and ornate moulded red/buff Burmantofts terracotta with paired/tripled vertical sash windows, steep dark blue-grey Welsh slate mansard/pitched roofs, gabled red-brick dormers, pale-green verdigris copper Godlee Observatory cupola (#7EA695), and flat-capped stepped square tower."
+    },
+    "roof": {
+      "shape": "copper_domes_pitched",
+      "roof_hex": "#454D57",
+      "has_penthouses": true,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Steep dark blue-grey Welsh slate pitched roofs around internal lightwells, punctuated by terracotta-trimmed gables, gabled red-brick dormers, the pale-green copper Godlee Observatory cupola, and the stepped flat-capped square tower."
+    }
+  },
+  "M81": {
+    "id": "M81",
+    "name": "Renold Building",
+    "verified_sources": [
+      "Wikimedia Commons street photo audit (#22): smooth off-white / pale grey-white precast concrete slab (~35-40% WWR 7-bay gridded windows) flanked by wide SOLID WINDOWLESS white end walls and all-glass corner stair shaft, sitting on wide blank horizontal concrete podium (~10% glass), crowned by concave/curved butterfly concrete shell roof ('bow-tie' profile)",
+      "https://c20society.org.uk & https://en.wikipedia.org/wiki/Renold_Building (Grade II listed, 1962 W.A. Gibbon / Cruickshank & Seward, first English lecture block, faceted zigzag acoustic east elevation, Lever House tower-and-podium on birds-mouth beams/stilts, curved Nervi-inspired roof plant room)",
+      "OSM manc.osm way/79707646 + 3 exact building:part ways: 190472761 (7F tower, 890m2), 190472760 & 190474234 (elevated 1F podium with building:min_level=1, 3142m2)"
+    ],
+    "real_summary": "Photo-verified Grade II listed 1962 modernist masterpiece by W.A. Gibbon (Cruickshank & Seward) with exact OSM 3D parts: a slender 7-storey smooth off-white/pale grey-white precast concrete slab (7-bay gridded windows on the main front and faceted zigzag acoustic bays on the east facade, flanked by wide SOLID WINDOWLESS white concrete end walls and an all-glass corner stair tower) rising above a wide blank elevated concrete podium on open piloti stilts (`min_level=1`). Crowning the tower roof is a signature concave curved 'bow-tie' butterfly concrete shell roof.",
+    "massing_type": "brutalist_stilts_zigzag",
+    "use_osm_parts": true,
+    "parts_override": [
+      "wide blank off-white horizontal concrete podium (~10% glass) lifted above open piloti stilts matching OSM parts 190472760 & 190474234 (min_level=1)",
+      "slender 7-storey off-white precast concrete tower matching OSM part 190472761 (890 m2) with 7-bay gridded windows and faceted zigzag acoustic east elevation",
+      "wide SOLID WINDOWLESS white precast concrete end walls and full-height all-glass corner staircase tower",
+      "concave curved butterfly concrete shell roof ('bow-tie' Nervi/Niemeyer-inspired profile) crowning the 7F tower"
+    ],
+    "facade": {
+      "primary_material": "off_white_precast_concrete",
+      "wall_hex": "#E2DFD7",
+      "wall_hex2": "#CFCBC2",
+      "trim_hex": "#F0EDE6",
+      "plinth_hex": "#B8B4AC",
+      "glass_hex": "#3B5263",
+      "mullion_hex": "#3C4045",
+      "wwr": 0.34,
+      "bay_width_m": 5.2,
+      "floors_visible": 7,
+      "window_style": "zigzag_concrete_bays",
+      "ground_floor": "piloti_stilts",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED: smooth off-white/pale grey-white precast concrete tower with 7-bay gridded windows & faceted zigzag acoustic east bays, WIDE SOLID WINDOWLESS white end walls, all-glass corner stair shaft, wide blank elevated horizontal podium (~10% glass) on open piloti stilts, and concave butterfly 'bow-tie' concrete shell roof."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#CCC9C0",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Flat light-grey gravel podium roof contrasting dramatically with the sculptural pale concrete concave curved 'bow-tie' butterfly shell roof crowning the 7-storey tower."
+    }
+  },
+  "M82": {
+    "id": "M82",
+    "name": "Manchester Aquatics Centre",
+    "verified_sources": [
+      "Wikimedia Commons street photo audit (#22): sweeping double-curved standing-seam silver-grey metal wave roof ending in a giant asymmetrical parabolic arched glass gable (~70% glass), flanked at the Oxford Rd entrance by TWIN warm salmon-orange/terracotta brick vertical pylons",
+      "https://faulknerbrowns.com & https://en.wikipedia.org/wiki/Manchester_Aquatics_Centre (FaulknerBrowns 2000 for 2002 Commonwealth Games, asymmetrical curved wave roof peaking over diving boards, 2023-24 £31m decarbonisation retrofit adding rooftop solar panels)",
+      "OSM manc.osm way/187024712 + 33 exact building:part ways (1390053042-1390053074: height 4m/9m/11m/13m/15m/19m, skillion roof slopes & stepped entrance canopies)"
+    ],
+    "real_summary": "Photo-verified 2000 Commonwealth Games landmark by FaulknerBrowns on Oxford Road (captured by 33 OSM 3D sub-parts): an iconic sweeping double-curved standing-seam silver-grey metal wave roof soaring to a 19m asymmetrical apex over the diving pool and terminating in a giant parabolic arched curtain-wall glass gable (~70% glass). Flanking the Oxford Road entrance are distinctive twin vertical warm salmon-orange/terracotta brick pylons contrasting against the metallic wave and lower solid grey-cladding/concrete side walls.",
+    "massing_type": "curved_wave_aquatics",
+    "use_osm_parts": true,
+    "parts_override": [
+      "33 OSM building:part sub-volumes defining the 19m main pool/diving hall (3119 m2), shallower Oxford Rd wing (2250 m2), stepped entrance canopies, and perimeter buttresses (note: OSM skillion parts lack roof:direction so cap cleanly with smooth double-curved wave roof)",
+      "sweeping double-curved standing-seam silver-grey metal wave roof rising asymmetrically to 19m apex",
+      "giant asymmetrical parabolic arched glass gable (~70% glass) on Oxford Road frontage",
+      "TWIN warm salmon-orange/terracotta brick vertical entrance pylons flanking the Oxford Rd entrance"
+    ],
+    "facade": {
+      "primary_material": "standing_seam_metal_glass",
+      "wall_hex": "#B4BCC4",
+      "wall_hex2": "#C97553",
+      "trim_hex": "#8B949E",
+      "plinth_hex": "#7D8287",
+      "glass_hex": "#4B738C",
+      "mullion_hex": "#4D545C",
+      "wwr": 0.42,
+      "bay_width_m": 6.5,
+      "floors_visible": 2,
+      "window_style": "parabolic_arched_glass_gable",
+      "ground_floor": "double_height_showcase",
+      "solid_end_walls": true,
+      "special_details": "PHOTO-VERIFIED: giant asymmetrical parabolic arched glass gable (~70% glass) beneath sweeping double-curved standing-seam silver-grey metal wave roof, flanked at Oxford Road entrance by TWIN warm salmon-orange/terracotta brick vertical pylons (#C97553), with solid pale-grey metal cladding & concrete plinth along flank walls."
+    },
+    "roof": {
+      "shape": "curved_wave_metal",
+      "roof_hex": "#A9B2BC",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Unmistakable ribbed silver-grey standing-seam metallic wave roof curving asymmetrically across the 50m and diving pools (augmented by neat solar PV arrays installed during the 2023-24 refurbishment)."
+    }
+  }
+}

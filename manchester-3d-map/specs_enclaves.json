@@ -1,0 +1,717 @@
+{
+  "M74": {
+    "id": "M74",
+    "name": "Brook Hall",
+    "verified_sources": [
+      "https://www.unitestudents.com/manchester/brook-hall",
+      "https://www.mmu.ac.uk/study/accommodation/brook-hall",
+      "Manchester City Council Upper Brook Street planning context (281 Upper Brook Street, M13 0FZ, formerly Victoria Hall II, 438 rooms)",
+      "Local OSM brook.osm way 1330216573 (building=apartments, building:levels=6) + 3 stepped building:part ways 1418862554 (3F), 1418862555 (4F), 1418862556 (5F)"
+    ],
+    "real_summary": "Mid-2000s purpose-built student accommodation complex (formerly Victoria Hall II) at 281 Upper Brook Street arranged around an internal landscaped social courtyard and car park. Clad predominantly in warm Manchester red-brown facing brick with pale grey-buff render/precast accent bands and modest punched domestic bedroom windows, stepping down cleanly from 6 storeys along Upper Brook Street to 5, 4, and 3 storeys on the eastern residential wings. Topped by flat modern membrane roofs with metal parapets and minimal rooftop extract vents.",
+    "massing_type": "stepped_modern_brick_courtyard",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Main Upper Brook Street (west/south) frontage wing: 6 storeys (way 1330216573, ~19.8m), warm red-brown facing brick with recessed ground-floor glazed reception entry",
+      "SE courtyard wing (OSM building:part way 1418862556): stepped down to 5 storeys (~16.5m) with flat parapet roof",
+      "NW courtyard wing (OSM building:part way 1418862555): stepped down to 4 storeys (~13.2m) with flat parapet roof",
+      "NE courtyard wing bordering Carmoor Road (OSM building:part way 1418862554): stepped down to 3 storeys (~10.0m) with flat parapet roof",
+      "Solid brick end gables and stairwell cores flanking courtyard turns"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#A35844",
+      "wall_hex2": "#8B4938",
+      "trim_hex": "#C9C4BC",
+      "plinth_hex": "#6E5247",
+      "glass_hex": "#3D5263",
+      "mullion_hex": "#434952",
+      "wwr": 0.30,
+      "bay_width_m": 4.2,
+      "floors_visible": 6,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Stepped 3/4/5/6-storey courtyard massing (explicitly mapped in brook.osm building:parts); dark-framed rectangular student-bedroom casements separated by generous solid brick piers and pale precast lintels; small glazed reception entrance off Upper Brook Street."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#5E646B",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean stepped flat membrane roofs at 6F, 5F, 4F, and 3F levels enclosing a central courtyard and surface car park; modest metal coping and small extract vents, no pitched gables."
+    }
+  },
+  "M83": {
+    "id": "M83",
+    "name": "John Rylands Research Institute and Library",
+    "verified_sources": [
+      "https://historicengland.org.uk/listing/the-list/list-entry/1217800 (Grade I Listed, Basil Champneys 1890-1899)",
+      "https://en.wikipedia.org/wiki/John_Rylands_Library",
+      "https://victorianweb.org/art/architecture/champneys/2.html",
+      "https://www.austinsmithlord.com/projects/the-john-rylands-library/ (2007 RIBA Award glass & steel Spinningfields extension)",
+      "https://commons.wikimedia.org/wiki/Category:John_Rylands_Library,_Deansgate",
+      "Local OSM rylands.osm way 29460499 (architect=Basil Champneys, listed_status=Grade I) + 6 building:part ways: 1435704919 & 1435704920 (6F front sandstone lantern towers), 1435704921 & 1435704922 (4F corner turrets), 1435702376 (3F 1912 sandstone rear annex), 1435702377 (4F 2007 glass Spinningfields extension)"
+    ],
+    "real_summary": "Grade I listed Late Victorian Gothic cathedral-like library on Deansgate designed by Basil Champneys (1890-1899) in richly carved deep reddish-brown Cumbrian/Penrith sandstone with historic soot-patinated weathering. The fortress-like Deansgate front comprises a 2-storey 3-bay central porch/reading-room screen flanked by 2-storey 2-bay wings, twin soaring 6-level square sandstone lantern towers, octagonal corner turrets, openwork stone tracery gables, flying buttresses, and sparse Gothic traceried lancets (~78% solid carved masonry). Behind the steep Lake District green-grey slate pitched nave roof sit Champneys' 1912 sandstone annex and Austin-Smith:Lord's contrasting 2007 contemporary 4-storey glass-and-steel Spinningfields extension.",
+    "massing_type": "rylands_gothic_cathedral",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Historic Deansgate core (uom_3d_data outer 53.7x33.8m): monumental 2-storey Gothic front screen (3 central bays + 2 flanking bays) rising into deep-red sandstone clerestory reading hall with steep pitched green-grey slate nave roof and openwork gables",
+      "Twin 6-level square front lantern towers (OSM building:part ways 1435704919 & 1435704920, sandstone, flat lead roofs) crowned by battlemented parapets and crocketed corner pinnacles",
+      "Twin 4-level Deansgate octagonal front corner turrets/wings (OSM building:part ways 1435704921 & 1435704922, sandstone)",
+      "Rear Spinningfields extensions (present in full rylands.osm way 29460499 west of historic footprint): 1912 3-storey sandstone NW annex (way 1435702376, flat light roof) and 2007 Austin-Smith:Lord 4-storey transparent glass-and-steel entrance atrium wing (way 1435702377, flat grey roof)"
+    ],
+    "facade": {
+      "primary_material": "red_sandstone",
+      "wall_hex": "#8A4C3E",
+      "wall_hex2": "#6B3B31",
+      "trim_hex": "#A25E4D",
+      "plinth_hex": "#5E342B",
+      "glass_hex": "#2D3B47",
+      "mullion_hex": "#945445",
+      "wwr": 0.22,
+      "bay_width_m": 6.2,
+      "floors_visible": 4,
+      "window_style": "gothic_lancet_tracery",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": true,
+      "special_details": "Deep Cumbrian/Penrith red sandstone (75-80% solid carved stonework); recessed arched Deansgate entrance porch with wrought-iron railings; tall stone-traceried Gothic reading-room windows & carved oriels; openwork tracery screen gables, flying buttresses, gargoyles, and twin square lantern towers with crocketed pinnacles; contrasting modern glass-and-steel rear extension on the Spinningfields side."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4A5652",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Steeply pitched Lake District green-grey slate and lead nave roof set behind carved red sandstone openwork parapet gables; flat light-grey lead/stone roofs on the twin 6F front towers and corner turrets; flat grey roofs over the 1912 sandstone annex and 2007 Austin-Smith:Lord glass atrium wing."
+    }
+  },
+  "M84": {
+    "id": "M84",
+    "name": "Armitage Sports Centre",
+    "verified_sources": [
+      "https://www.sport.manchester.ac.uk/sport-and-activity/facilities/armitage-sports-centre/",
+      "https://www.visitmanchester.com/listing/armitage-sports-centre/31288101/",
+      "Manchester City Council planning records & Alamy architectural documentation (Moseley Road, Fallowfield — external structural steel exoskeleton frame supporting double sports hall)",
+      "Local OSM armitage.osm way 77910776 (57.2x56.6m, building=sports_centre)"
+    ],
+    "real_summary": "Large-span late-20th-century indoor sports complex on Moseley Road housing a double sports hall, squash courts, and split-level fitness suite within a deep 57m x 57m footprint. Distinguished by an expressed external structural steel exoskeleton frame spanning across predominantly solid, windowless utilitarian red-brown brick and profiled silver-grey steel cladding walls (to prevent glare inside the courts). Glazing is tightly localized to the front entrance reception pavilion, split-level gym windows, and sparse high-level clerestory slits.",
+    "massing_type": "sports_hall_exoskeleton_box",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Main double-height indoor sports hall & squash court box (~75% of footprint, ~13-14.5m tall): solid windowless red-brown brick lower walls and profiled grey metal upper cladding braced by expressed external steel portal columns/trusses",
+      "Front reception & split-level fitness suite wing (Moseley Road / north-west frontage, 2 storeys, ~8-9m): localized glazed entrance canopy and horizontal gym windows",
+      "Flat long-span industrial metal deck roof with exposed structural steel roof-truss ribs and rooftop ventilation plant enclosure"
+    ],
+    "facade": {
+      "primary_material": "metal_cladding",
+      "wall_hex": "#9C5543",
+      "wall_hex2": "#7C858E",
+      "trim_hex": "#B8C0C8",
+      "plinth_hex": "#734237",
+      "glass_hex": "#3E5668",
+      "mullion_hex": "#3A414A",
+      "wwr": 0.15,
+      "bay_width_m": 6.8,
+      "floors_visible": 2,
+      "window_style": "solid_cladding_slits",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "85% solid brick-and-metal-cladding sports hall enclosure with external steel exoskeleton portal bracing; three flank/rear elevations are virtually windowless with only narrow high clerestory bands, while glass is concentrated at the reception lobby and split-level gym front."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#69727B",
+      "has_penthouses": true,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Expansive flat/very-low-slope profiled grey metal long-span roof deck spanning the double sports hall, accented by regular external structural steel beam/exoskeleton ribs and neat rooftop HVAC plant units."
+    }
+  },
+  "VP01": {
+    "id": "VP01",
+    "name": "Hulme Hall",
+    "verified_sources": [
+      "https://historicengland.org.uk/listing/the-list/list-entry/1246448 (Grade II Listed Original Portion / Houldsworth, Sir Percy Scott Worthington 1907)",
+      "https://manchestervictorianarchitects.org.uk (Percy Scott Worthington — local common red brick, Alderley sandstone dressings, stone/green slate roofs)",
+      "https://mainstreammodern.co.uk (Hulme Hall Chapel, Jan 1968 by J.R.G. Seward of Cruickshank & Seward — curvilinear dark engineering brick)",
+      "https://en.wikipedia.org/wiki/Hulme_Hall,_Manchester (1968 Bernard Taylor & Partners residential blocks)",
+      "Local OSM brook.osm 11 building polygons: ways 79716224 (Hulme Hall Chapel), 188055741 (Houldsworth), 188055736 (Birley), 188055737 (Plymouth), 188055738 (Oaklands), 188055739 (Christie), 188055740 (John Hartshorne Centre), 188055743 (Greenwood), 193934899, 559748638, 916582395"
+    ],
+    "real_summary": "Sprawling 11-building collegiate residence compound in leafy Victoria Park anchored by Sir Percy Scott Worthington's 1907 Grade II Arts & Crafts Houldsworth quadrangle in common red brick with Alderley buff sandstone dressings, coupled gables, ground-floor cloister arcade, 3-storey embattled tower with octagonal stair turret, and distinctive green-grey stone/Westmorland slate pitched roofs. Complemented by Bernard Taylor & Partners' 1968 3-storey red/dark engineering brick residential blocks (Birley, Plymouth, Oaklands, Christie, Greenwood) and J.R.G. Seward's sculptural 1968 curvilinear dark engineering-brick Chapel with monolithic windowless curved walls.",
+    "massing_type": "arts_crafts_redbrick_quad",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Outer #6 Houldsworth (way 188055741, 88.5x115.9m): Grade II 1907 Percy Worthington Arts & Crafts quadrangle — predominantly 2 storeys (~9.5m eaves) with short 3-storey embattled stone-parapet tower (~14m), octagonal stair turret, coupled gables, 2-storey stone oriels, ground cloister arcade, tall chimneys, and pitched green-grey slate roofs",
+      "Outer #0 Hulme Hall Chapel (way 79716224, 18.9x21.7m, 36-pt curvilinear polygon): 1968 J.R.G. Seward sculptural circular/offset-arc dark purple-brown engineering brick chapel (~9-10m) with monolithic windowless curved brick walls and single east feature window",
+      "Outers #1-#5 & #7 (Birley, Plymouth, Oaklands, Christie, John Hartshorne Centre, Greenwood): 1968 Bernard Taylor & Partners 3-storey (~10.5-11.5m) red/dark engineering brick wings with restrained domestic casement bays and low-pitched/flat roofs",
+      "Outers #8-#10 (ancillary hall/gymnastics pavilions): 1-to-2-storey brick ancillary structures"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#9E4B3B",
+      "wall_hex2": "#5E3832",
+      "trim_hex": "#D5C7AE",
+      "plinth_hex": "#723A30",
+      "glass_hex": "#364957",
+      "mullion_hex": "#D8CEBC",
+      "wwr": 0.26,
+      "bay_width_m": 4.4,
+      "floors_visible": 3,
+      "window_style": "edwardian_mullioned_casement",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": true,
+      "special_details": "1907 Houldsworth features Alderley sandstone window mullions, transomed casements, 2-storey stone oriels, ground-floor cloister arcade, embattled tower parapet, and tall brick chimney stacks; 1968 Chapel (Outer #0) is almost completely blank curvilinear dark engineering brick."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#5A6B5E",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Signature weathered green-grey stone/Westmorland slate pitched roofs with paired Arts & Crafts gables, valleys, and tall chimney stacks across Houldsworth; darker slate/flat roofs on the 1968 Bernard Taylor blocks and stepped flat/curved roof on the circular Chapel."
+    }
+  },
+  "VP02": {
+    "id": "VP02",
+    "name": "Dalton-Ellis Hall",
+    "verified_sources": [
+      "https://historicengland.org.uk/listing/the-list/list-entry/1208904 (Grade II Listed Dalton Hall, G.T. Redmayne 1881-1882)",
+      "https://manchestervictorianarchitects.org.uk (G.T. Redmayne — stock & red brick, terracotta panels, stone dressings, 8 gables)",
+      "https://en.wikipedia.org/wiki/Dalton-Ellis_Hall",
+      "https://commons.wikimedia.org/wiki/Category:Dalton_Ellis_Hall",
+      "Local OSM brook.osm 11 wings with explicit roof:shape & building:levels: Sutherland (w113811508, 3F gabled), Eaglesfield (w113811513, 3F hipped), Nellies (w113811554, 2F hipped), Dalton Hall (w113811557, 3F gabled), Graham (w113811585, 3F gabled), Ewings (w178408908, 3F gabled), Squash Court (w187319366, 2F), Canteen (w187319367, 1F pyramidal), Sunnyside (w188491493, 2F gabled), Gallery (w281166163, 2F), Fiddes (w281349130, 3F;1F flat)"
+    ],
+    "real_summary": "England's first purpose-built university hall of residence (1881-1882), consisting of 11 distinct named wings set in mature Victoria Park gardens. The Grade II listed Main Dalton Hall by G.T. Redmayne is a 3-storey-plus-basement Victorian Gothic/Domestic Revival composition in stock and red brick with decorative terracotta panels, moulded brick sill bands, stone dressings, pointed-arch entrance, eight prominent front gables, and dark slate pitched roofs with sprocketed eaves. Surrounding wings (Sutherland, Eaglesfield, Nellies, Graham, Ewings, Sunnyside, Gallery, 1F pyramidal Canteen, and 3F/1F flat-roofed Fiddes) preserve exact individual heights and gabled/hipped/pyramidal/flat roofs mapped in OSM.",
+    "massing_type": "victorian_gabled_hall_compound",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Outer #3 Dalton Hall main block (way 113811557, 3F + basement, gabled): Grade II 1882 stock/red brick & terracotta facade with 8 front gables and pointed-arch stone entrance",
+      "Outer #0 Sutherland (w113811508, 3F gabled), Outer #4 Graham (w113811585, 3F gabled), Outer #5 Ewings (w178408908, 3F gabled): 3-storey traditional brick gabled dormitory wings",
+      "Outer #1 Eaglesfield (w113811513, 3F hipped) & Outer #2 Nellies (w113811554, 2F hipped): historic Victorian villa/pub-clubhouse blocks with hipped slate roofs",
+      "Outer #7 Dalton-Ellis Hall Canteen (w187319367, 1F pyramidal) & Outer #6 Squash Court (w187319366, 2F solid windowless brick box)",
+      "Outer #8 Sunnyside (w188491493, 2F gabled), Outer #9 Gallery (w281166163, 2F), and Outer #10 Fiddes (w281349130, 3F/1F modern flat-roofed brick wing)"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#A8543F",
+      "wall_hex2": "#B88B68",
+      "trim_hex": "#D8CEBC",
+      "plinth_hex": "#7A4235",
+      "glass_hex": "#364857",
+      "mullion_hex": "#DFD9CE",
+      "wwr": 0.26,
+      "bay_width_m": 4.2,
+      "floors_visible": 3,
+      "window_style": "victorian_sash_stone_lintels",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Stock-and-red brick polychromy with terracotta relief panels, moulded brick sill bands, pale stone dressings, pointed-arch doorway with inscribed stone lintel, and eight gables along Dalton Hall; windowless brick walls on the 2F squash court."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4A5058",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Varied historic roofscape explicitly tagged per wing in brook.osm: multi-gabled dark Welsh slate roofs with sprocketed eaves and brick chimneys on Dalton Hall/Sutherland/Graham/Ewings/Sunnyside, hipped slate roofs on Eaglesfield & Nellies, pyramidal 1F roof on the Canteen, and flat roof on Fiddes."
+    }
+  },
+  "VP03": {
+    "id": "VP03",
+    "name": "Saint Anselm Hall",
+    "verified_sources": [
+      "https://historicengland.org.uk/listing/the-list/list-entry/1197934 (Grade II Listed Kent House, c. 1840 — white-painted stucco on brick with hipped slate roof)",
+      "https://en.wikipedia.org/wiki/St_Anselm_Hall,_Manchester",
+      "https://stanselmhallarchive.com & Slems Association (1927 Dewar Wing; 1958-1961 Manor & Summerfield Wings + Dining Hall + 1961 Octagonal Chapel by H.S. Fairhurst & Son)",
+      "https://commons.wikimedia.org/wiki/Category:St_Anselm_Hall"
+    ],
+    "real_summary": "Grade II listed collegiate hall on Kent Road East uniting three distinct architectural eras around a leafy quadrangle: the original c. 1840 Kent House (Schuster Wing) in white-painted stucco over brick with tall classical sash windows and a hipped Welsh slate roof; the 1927 traditional red-brick Dewar Wing with pitched slate roof; and H.S. Fairhurst & Son's 1958-1961 mid-century red-brown brick Manor/Summerfield wings, Dining Hall, and distinctive freestanding 1961 octagonal Chapel with continuous high clerestory glazing above a sculpted frieze.",
+    "massing_type": "stucco_villa_brick_wings_chapel",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Historic Kent House / Schuster Wing core (Grade II c. 1840, 2 storeys): white-painted stucco villa with classical proportions, tall white-framed sash windows, and hipped dark slate roof",
+      "Dewar Wing (1927, 3 storeys): traditional warm red-brick collegiate block with pitched Welsh slate roof",
+      "Manor & Summerfield Wings + Dining Hall (1958-1961 by H.S. Fairhurst & Son, 3 storeys): clean mid-century red-brown brick courtyard wings with modest punched study-room windows and low-pitched/flat roofs",
+      "1961 Octagonal Chapel (by Harry S. Fairhurst, projecting south polygon in footprint): single-storey octagonal masonry base with sculpted frieze and continuous clerestory window band beneath an octagonal pitched/copper-trimmed roof"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#A15342",
+      "wall_hex2": "#E6E0D3",
+      "trim_hex": "#DDD5C7",
+      "plinth_hex": "#7A463B",
+      "glass_hex": "#394C5C",
+      "mullion_hex": "#E5E2DA",
+      "wwr": 0.26,
+      "bay_width_m": 4.4,
+      "floors_visible": 3,
+      "window_style": "georgian_sash_and_collegiate_brick",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "Key two-material contrast: Grade II c. 1840 Kent House core is white-painted stucco (#E6E0D3) with hipped slate roof, while 1927 Dewar and 1958-61 Fairhurst wings are warm collegiate red-brown brick (#A15342); projecting 1961 octagonal Chapel features continuous clerestory glass below its octagonal roof."
+    },
+    "roof": {
+      "shape": "hipped_slate",
+      "roof_hex": "#4D535B",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Hipped dark grey Welsh slate roof over white-stucco Kent House, pitched slate roofs over Dewar Wing, low-pitched/flat roofs on 1960s Manor & Summerfield wings, and an octagonal roof over the 1961 Chapel."
+    }
+  },
+  "VP04": {
+    "id": "VP04",
+    "name": "Canterbury Court",
+    "verified_sources": [
+      "https://www.manchester.ac.uk/study/accommodation/student-accommodation/search/canterbury-court/ (4 blocks: Cobden, Pankhurst, Burgess, Allworthy)",
+      "https://www.accessable.co.uk/the-university-of-manchester/accessibility-infomation/canterbury-court (verified 3 floors: Ground to Level 2, no lifts, stepped/ramped double-door block entrances)",
+      "Slems Association & Wikipedia (built and opened 1992 alongside St Anselm Hall)"
+    ],
+    "real_summary": "Built in 1992 opposite St Anselm Hall on Kent Road East, Canterbury Court comprises four low-rise 3-storey residential blocks (Cobden, Pankhurst, Burgess, and Allworthy) grouped into two clean linear footprints. Executed in warm early-1990s red-orange residential facing brick with pale precast stone lintels/sills, conservative white-framed punched domestic windows (~28% WWR), solid brick gable ends, and dark slate-grey pitched tiled roofs harmonized with the Victoria Park Conservation Area.",
+    "massing_type": "modern_redbrick_pitched_blocks",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Outer #0 north-east pair (58.6x31.0m, Cobden & Pankhurst blocks): 3 storeys (G-2, ~9.5m eaves / ~12.5m ridge), warm red-orange brick with pitched grey tiled roof",
+      "Outer #1 south-west pair (54.8x30.0m, Burgess & Allworthy blocks): 3 storeys (G-2, ~9.5m eaves / ~12.5m ridge), warm red-orange brick with pitched grey tiled roof and pitched entrance canopies"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#AC5C48",
+      "wall_hex2": "#934E3D",
+      "trim_hex": "#DBD4C8",
+      "plinth_hex": "#78463B",
+      "glass_hex": "#3E5365",
+      "mullion_hex": "#DCDAD4",
+      "wwr": 0.28,
+      "bay_width_m": 4.0,
+      "floors_visible": 3,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "Strictly 3 storeys (G-2 verified via AccessAble, correcting earlier 4F assumption); restrained early-1990s domestic red brick with pale stone lintel/sill bands, white-framed casements, and blank brick gable ends."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#535860",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Clean dual-pitched dark grey concrete/slate-effect tiled roofs across both linear blocks, with simple gable ends and zero rooftop plant clutter."
+    }
+  },
+  "VP05": {
+    "id": "VP05",
+    "name": "Burkhardt House",
+    "verified_sources": [
+      "https://www.manchester.ac.uk/study/accommodation/student-accommodation/search/burkhardt-house/",
+      "Kiddle / UoM Hulme Hall historical records (built and opened 1992, 129 rooms, named after George Norman Burkhardt)",
+      "Local OSM brook.osm way 188055742 (addr:street=Oxford Place, building=dormitory, building:levels=3)"
+    ],
+    "real_summary": "Opened in 1992 directly north of Hulme Hall on Oxford Place, Burkhardt House is a contextual 3-storey L-shaped self-catered brick residence (OSM confirms 3 levels rather than 4). Finished in warm reddish-brown facing brick to harmonize with neighboring Grade II Hulme Hall, featuring pale stone sills and lintels, regularly spaced white-framed domestic bedroom windows, solid brick end walls, and a pitched dark slate-grey tiled roof.",
+    "massing_type": "modern_redbrick_pitched_blocks",
+    "use_osm_parts": false,
+    "parts_override": [
+      "L-shaped articulated 3-storey brick residence block (46.5x40.3m, OSM way 188055742 building:levels=3, ~10m eaves / ~13m ridge) with pitched/hipped dark slate-grey tiled roof and modest projecting entrance bays"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#A65643",
+      "wall_hex2": "#8D4838",
+      "trim_hex": "#D7CFC2",
+      "plinth_hex": "#734237",
+      "glass_hex": "#3D5263",
+      "mullion_hex": "#D8D6D0",
+      "wwr": 0.28,
+      "bay_width_m": 4.0,
+      "floors_visible": 3,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "Confirmed 3 full storeys in brook.osm (built 1992, contemporary with Canterbury Court); warm reddish-brown contextual brick with subtle brick string courses, pale lintels, and domestic white-framed casements."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#50565E",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Pitched dark slate-grey tiled roof wrapping the L-shaped footprint with hipped/gabled turns consistent with Victoria Park Conservation Area character."
+    }
+  },
+  "FF01": {
+    "id": "FF01",
+    "name": "Ashburne Hall",
+    "verified_sources": [
+      "https://historicengland.org.uk/listing/the-list/list-entry/1401670 (Grade II Listed Ashburne Hall — Lees, Mary Worthington, Ward & Central wings by Sir Percy Scott Worthington 1910-1933, Lodge & Alice Barlow Gates by Sir John Hubert Worthington 1924-1926)",
+      "https://en.wikipedia.org/wiki/Ashburne_Hall",
+      "https://manchestervictorianarchitects.org.uk (Percy Scott Worthington — 'great Cotswold farmhouse' Arts & Crafts red-brown brick & stone dressings)",
+      "https://commons.wikimedia.org/wiki/File:Ashburne_Hall_-_geograph.org.uk_-_4349193.jpg",
+      "Doorstep Stories / UoM Archives (Behrens House / The Oaks c. 1830 Regency stucco villa with Ionic columned portico)",
+      "Local OSM armitage.osm ways 77837267 (Ashburne Hall, 41.2x153.1m) & 77837341 (Behrens House, 89.2x47.7m)"
+    ],
+    "real_summary": "Grade II listed Edwardian women's hall complex on Old Hall Lane uniting two architectural gems across mature lawns. The sweeping 153m main range (Lees, Mary Worthington, Ward, and Central blocks by Sir Percy Scott Worthington, 1910-1933) showcases Arts & Crafts / neo-Georgian warm thin red-brown brick with buff sandstone dressings, white multi-pane sliding sash windows, tall brick chimney stacks, projecting gables, and steep pitched dark slate roofs. Linked to the north-west is Behrens House, preserving the c. 1830 Regency cream-stucco villa ('The Oaks') with its classical Ionic columned portico alongside matching red-brick dining and library ranges.",
+    "massing_type": "edwardian_redbrick_villa_quad",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Outer #0 Ashburne Hall main range (way 77837267, 41.2x153.1m): 2-to-3-storey Sir Percy Worthington Arts & Crafts red-brown brick collegiate wings with projecting gables, stone dressings, tall brick chimney stacks, and steeply pitched dark Welsh slate roofs",
+      "Outer #1 Behrens House (way 77837341, 89.2x47.7m): incorporates the c. 1830 Regency cream-stucco villa ('The Oaks') featuring a classical Ionic columned entrance portico and hipped slate roof, fused with Worthington's 2-to-3-storey red-brick dining hall and library wings"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#A14E3D",
+      "wall_hex2": "#E3DAC9",
+      "trim_hex": "#DCD1BF",
+      "plinth_hex": "#784034",
+      "glass_hex": "#364857",
+      "mullion_hex": "#EAE6DD",
+      "wwr": 0.26,
+      "bay_width_m": 4.5,
+      "floors_visible": 3,
+      "window_style": "edwardian_sash_mullioned",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Thin warm Edwardian red-brown brick with pale stone quoins/bands, crisp white multi-pane sliding sash windows, stone-mullioned hall bays, tall clustered brick chimneys, and Regency cream-stucco villa with classical Ionic portico on Behrens House (Outer #1)."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4C525A",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Expansive steep-pitched dark Welsh slate roofs (with subtle clay ridge/tile accents) punctuated by projecting cross-gables, dormers, and prominent red-brick chimney stacks along both Ashburne Hall and Behrens House."
+    }
+  },
+  "FF02": {
+    "id": "FF02",
+    "name": "Sheavyn House",
+    "verified_sources": [
+      "https://www.manchester.ac.uk/study/accommodation/student-accommodation/search/sheavyn-house/ (Darbishire, Alexander, Stephen blocks)",
+      "https://en.wikipedia.org/wiki/Ashburne_Hall (Sheavyn House constructed 1994 as self-catered annex to Ashburne Hall)",
+      "Manchester City Council Fallowfield contextual design records",
+      "Local OSM armitage.osm way 77836046 (107.7x30.9m)"
+    ],
+    "real_summary": "Constructed in 1994 immediately south-west of Ashburne Hall as its self-catered en-suite annex (comprising Darbishire, Alexander, and Stephen sections), Sheavyn House is a 108m articulated linear residential range designed to harmonize with Worthington's historic brickwork. It presents 3 full warm red-brown brick storeys plus attic gables tucked beneath a continuous pitched dark-grey tiled/slate roof, with pale precast stone lintels, domestic white-framed casement windows, and solid brick gable ends.",
+    "massing_type": "modern_redbrick_pitched_blocks",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Elongated stepped 107.7x30.9m residential range (way 77836046): 3 full red-brown brick storeys plus pitched attic level (~10.5m eaves / ~14.0m ridge), broken into three linked bays (Darbishire, Alexander, Stephen) with projecting gable features and solid end walls"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#A85542",
+      "wall_hex2": "#914837",
+      "trim_hex": "#DDD5C7",
+      "plinth_hex": "#7A4437",
+      "glass_hex": "#3E5365",
+      "mullion_hex": "#E0DDD6",
+      "wwr": 0.28,
+      "bay_width_m": 4.2,
+      "floors_visible": 3,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "1994 contextual warm red-brown facing brick harmonizing with Ashburne Hall; regular domestic white-framed casement windows with pale stone lintel/sill detailing and pitched gable breaks."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#50565E",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Stepped pitched dark-grey slate-effect tiled roof running the 108m length with cross-gables breaking the facade massing and clean ridges."
+    }
+  },
+  "FF03": {
+    "id": "FF03",
+    "name": "Unsworth Park Residences",
+    "verified_sources": [
+      "https://www.taylormaxwell.co.uk/case-studies/unsworth-park (MHA Architects, Vinci Construction, completed 2019 — Wienerberger St Ives Cream Rustica textured cream brick, double-stacked soldier courses, projecting headers, anthracite detailing)",
+      "https://www.wienerberger.co.uk (St Ives Cream Rustica facing bricks, 2020 Best Student Accommodation Award)",
+      "https://www.barbourproductsearch.info (Kingspan light-gauge steel framing)",
+      "https://www.manchester.ac.uk/study/accommodation/student-accommodation/search/unsworth-park/",
+      "Local OSM armitage.osm 8 named blocks with exact building:levels: Tawny (w770681939, 6F), Bumble (w770681938, 4F), Heath (w770681940, 4F), Honey (w770681941, 4F), Bilberry (w770681944, 4F over 1F The Meadow Amenity Building w956120933), Marsham (w770681942, 4F), Carder (w770681943, 4F), Mason (w839293263, 4F)"
+    ],
+    "real_summary": "Award-winning Phase 1 Fallowfield Campus redevelopment designed by MHA Architects and completed in 2019, comprising eight crisp contemporary courtyard blocks (seven 4-storey blocks plus central 6-storey Tawny and the 1-storey Meadow Amenity Hub beneath Bilberry). Distinctively clad in Taylor Maxwell / Wienerberger 'St Ives Cream Rustica' textured pale cream-buff facing brick with double-stacked soldier courses and projecting brick headers, contrasted against sharp dark anthracite-grey aluminium window frames, reveals, and coping. Clean flat parapet roofs crown every block with restrained modern residential fenestration (~36% WWR).",
+    "massing_type": "cream_brick_courtyard_blocks",
+    "use_osm_parts": true,
+    "parts_override": [
+      "Outer #0 Tawny (way 770681939, 75.2x47.0m): landmark 6-storey (~19.8m) cream-brick courtyard block with flat parapet roof",
+      "Outers #1, #2, #3, #5, #6, #7 (Bumble, Heath, Honey, Marsham, Carder, Mason): uniform crisp 4-storey (~13.5m) textured cream-brick courtyard blocks with anthracite window reveals and flat parapet roofs",
+      "Outer #4 Bilberry (way 770681944, 4F) rising above The Meadow Amenity Building (way 956120933, 1F glazed communal/reception podium)"
+    ],
+    "facade": {
+      "primary_material": "cream_brick",
+      "wall_hex": "#D8CCB5",
+      "wall_hex2": "#C4B69D",
+      "trim_hex": "#3A3F46",
+      "plinth_hex": "#A89C87",
+      "glass_hex": "#384E60",
+      "mullion_hex": "#2D3238",
+      "wwr": 0.36,
+      "bay_width_m": 4.2,
+      "floors_visible": 4,
+      "window_style": "contemporary_anthracite_punched",
+      "ground_floor": "standard",
+      "solid_end_walls": false,
+      "special_details": "Verified Wienerberger 'St Ives Cream Rustica' pale textured cream-buff brick (#D8CCB5) — NOT red brick! Features double-stacked brick soldier courses, projecting headers, tall punched windows with dark anthracite-grey metal reveals/spandrel panels, and crisp anthracite parapet coping."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#626870",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Uniform crisp flat grey membrane roofs framed by clean cream-brick parapets and dark anthracite metal coping across all eight courtyard blocks (6F on Tawny, 4F on the other seven)."
+    }
+  },
+  "FF04": {
+    "id": "FF04",
+    "name": "Richmond Park Residences",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Richmond_Park,_Manchester (built 1994 on former Fallowfield Stadium site)",
+      "https://www.manchester.ac.uk/study/accommodation/student-accommodation/search/richmond-park/ (Willow Court & Poplar Court)",
+      "https://www.accessable.co.uk/the-university-of-manchester/accessibility-infomation/richmond-park (residential courts Ground-Level 3 = 3-4 storeys; Fallowfield Reception & Richmond Park Amenity Building is 1 single storey)",
+      "Local OSM armitage.osm way 77910530 (building:levels=1, Fallowfield Reception and Richmond Park Amenity Building) + manofficial.geojson 6 residential court polygons"
+    ],
+    "real_summary": "Constructed in 1994 on the former Fallowfield Stadium site off Whitworth Lane, Richmond Park comprises six 3-to-4-storey courtyard residential blocks (Willow Court and Poplar Court) plus the single-storey Fallowfield Reception & Amenity Building on the south edge. Built in warm 1990s red-orange residential facing brick accented by subtle buff-cream horizontal string courses, white-framed domestic punched bedroom windows, blank brick gable ends, and pitched dark slate-grey tiled roofs.",
+    "massing_type": "modern_redbrick_pitched_blocks",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Outer #0 Fallowfield Reception and Richmond Park Amenity Building (OSM way 77910530, 36.2x28.5m): single-storey (1F, ~4.5-6.0m to pitched ridge) brick & glazed reception pavilion with ramped entry",
+      "Outers #1-#6 Willow Court & Poplar Court residential blocks: 3-to-4-storey (G-3 per AccessAble, ~11.5m eaves / ~14.0m ridge) warm red-orange brick courtyard blocks with pitched dark-grey tiled roofs and solid brick gable ends"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#AD5B47",
+      "wall_hex2": "#C8B093",
+      "trim_hex": "#DAD3C7",
+      "plinth_hex": "#7B463A",
+      "glass_hex": "#3E5365",
+      "mullion_hex": "#E0DDD7",
+      "wwr": 0.28,
+      "bay_width_m": 4.0,
+      "floors_visible": 4,
+      "window_style": "sparse_punched_rect",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "Outer #0 (Reception/Amenity) is strictly 1 storey (OSM building:levels=1), while Outers #1-#6 (Willow & Poplar Courts) are 3-4 storey 1994 warm red-orange brick blocks with buff brick accent bands and white-framed domestic casements."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#52575F",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Pitched dark slate-grey concrete tiled roofs across all six Willow/Poplar Court blocks and the low 1-storey Reception/Amenity building."
+    }
+  },
+  "FF05": {
+    "id": "FF05",
+    "name": "Uttley House & Woolton Residences",
+    "verified_sources": [
+      "https://historicengland.org.uk/listing/the-list/list-entry/1270605 (Grade II Listed The Firs / Uttley House, Edward Walters 1850-1851 — Italianate stucco on brick with hipped slate roof)",
+      "https://historicengland.org.uk/listing/the-list/list-entry/1254834 (Grade II Listed Lodge of The Firs, Edward Walters 1851)",
+      "https://en.wikipedia.org/wiki/Uttley_House (1997 Chancellors Hotel & Conference Centre modern extension, converted to Uttley House student hall)",
+      "https://en.wikipedia.org/wiki/Woolton_Hall (Sir Hubert Worthington 1959 collegiate quadrangle — Main Hall + Lindsay, Spencer, Morley, Cavendish blocks)",
+      "https://commons.wikimedia.org/wiki/Category:Woolton_Hall & Category:Uttley_House",
+      "Local OSM armitage.osm 6 outers: ways 77342820 (Uttley House, 100.6x67.2m), 77706258 (Woolton Hall), 77706260 (Lindsay), 77706259 (Spencer), 77706263 (Morley), 77706262 (Cavendish)"
+    ],
+    "real_summary": "Historic Fallowfield residential cluster pairing Edward Walters' Grade II listed 1850 Italianate cream-stucco villa 'The Firs' (built for Sir Joseph Whitworth, later Vice-Chancellor's residence and expanded in 1997 into the red-brick, slate-roofed Chancellors Hotel / Uttley House conference-and-residence complex) with Sir Hubert Worthington's 1959 neo-Georgian red-brown brick Woolton Hall quadrangle (Main Hall plus Lindsay, Spencer, Morley, and Cavendish houses). Across both sub-complexes, restrained traditional multi-pane white sash/casement windows (~26% WWR), pale stone trim, and hipped/pitched dark Welsh slate roofs define the low-rise 2-to-3-storey parkland aesthetic.",
+    "massing_type": "victorian_villa_redbrick_quad",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Outer #0 Uttley House / The Firs (way 77342820, 100.6x67.2m): Grade II 1850 Edward Walters Italianate pale cream-stucco villa core (2-3F, hipped Welsh slate roof, classical portico) fused with the 1997 2-to-3-storey warm red-brick & pitched-slate hotel/residence wings",
+      "Outer #1 Woolton Hall Main Block (way 77706258, 44.2x49.9m): 1959 Sir Hubert Worthington neo-Georgian red-brown brick dining/library/common hall with pitched Welsh slate roof and cupola/weathervanes",
+      "Outers #2-#5 (Lindsay, Spencer, Morley, Cavendish Houses): 2-to-3-storey 1959 Worthington red-brown brick quadrangle blocks with pitched dark Welsh slate roofs, white multi-pane timber windows, and solid brick gable ends"
+    ],
+    "facade": {
+      "primary_material": "red_brick",
+      "wall_hex": "#A15342",
+      "wall_hex2": "#E3DAC8",
+      "trim_hex": "#DCD3C3",
+      "plinth_hex": "#784337",
+      "glass_hex": "#394C5C",
+      "mullion_hex": "#E8E4DC",
+      "wwr": 0.26,
+      "bay_width_m": 4.4,
+      "floors_visible": 3,
+      "window_style": "georgian_sash_collegiate",
+      "ground_floor": "standard",
+      "solid_end_walls": true,
+      "special_details": "Two-material historical pairing: Grade II 1850 Edward Walters Italianate villa core of Uttley House is pale cream stucco (#E3DAC8) with bracketed eaves & hipped slate roof, while 1997 Uttley wings and 1959 Hubert Worthington Woolton Hall blocks are warm red-brown brick (#A15342) with white multi-pane timber sashes and stone sills."
+    },
+    "roof": {
+      "shape": "pitched_slate",
+      "roof_hex": "#4D535B",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Hipped dark Welsh slate roof on the 1850 Italianate villa core of Uttley House and crisp pitched dark Welsh slate roofs across the 1997 Uttley wings and 1959 Woolton Hall quadrangle blocks."
+    }
+  },
+  "FF06": {
+    "id": "FF06",
+    "name": "Oak House Courts (Redevelopment Site)",
+    "verified_sources": [
+      "https://en.wikipedia.org/wiki/Oak_House,_Manchester (built c. 1973)",
+      "https://www.manchester.ac.uk (Fallowfield Campus Redevelopment Project — Sycamore, Beech, Maple, Holly, Chestnut Courts & Carill House)",
+      "Manchester City Council planning records & Confidentials Manchester",
+      "Local OSM armitage.osm 6 outers: ways 77808315 (Sycamore), 77808312 (Beech), 77808251 (Maple), 77808242 (Holly), 77808248 (Chestnut), 77808244 (Carill House)"
+    ],
+    "real_summary": "Sprawling early-1970s (c. 1973) utilitarian high-density student accommodation complex on Moseley Road comprising five linked 3-to-4-storey residential courts (Sycamore, Beech, Maple, Holly, and Chestnut) plus the smaller 2-storey Carill House. Constructed in muted brown-red 1970s facing brick banded by exposed pale-grey precast concrete floor slab edges, deep dark fascias, horizontal strips of modest institutional casement windows (~30% WWR), stark blank brick stairwell end walls, and flat institutional roofs (slated for Passivhaus campus redevelopment).",
+    "massing_type": "brutalist_1970s_brick_courts",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Outers #0-#4 (Sycamore, Beech, Maple, Holly, Chestnut Courts): stepped/linked 3-to-4-storey (~11-13.5m) 1970s utilitarian brown-red brick courtyard blocks with exposed concrete slab bands, blank brick stairwell end walls, and flat felt/gravel roofs",
+      "Outer #5 Carill House (way 77808244, 21.5x16.9m): smaller 2-storey (~7.5m) matching brown-red brick administration/ancillary block with flat roof"
+    ],
+    "facade": {
+      "primary_material": "brown_red_brick",
+      "wall_hex": "#8F4E3E",
+      "wall_hex2": "#794235",
+      "trim_hex": "#C8C0B4",
+      "plinth_hex": "#6C453B",
+      "glass_hex": "#384A58",
+      "mullion_hex": "#3C4047",
+      "wwr": 0.30,
+      "bay_width_m": 4.2,
+      "floors_visible": 4,
+      "window_style": "horizontal_ribbon_band",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "1973 utilitarian functionalist architecture: muted brown-red brick spandrels and piers, continuous exposed pale concrete floor-slab string bands, dark brown/charcoal horizontal window frames, and completely blank brick end gable/staircase walls."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#5E6268",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Extensive flat institutional felt/gravel roofs across all five court blocks and Carill House, bordered by dark fascia trim with modest stairwell roof bulkheads."
+    }
+  },
+  "FF07": {
+    "id": "FF07",
+    "name": "Squirrels Bar & Student Hub",
+    "verified_sources": [
+      "https://www.manchester.ac.uk (Oak House Amenity Building 1 / Squirrels Bar & campus launderette)",
+      "Confidentials Manchester & UK Freshers Guide (early-1970s Oak House social hub & sports bar)",
+      "Local OSM armitage.osm way 77808365 (36.9x34.7m, amenity=bar, name=Squirrels Bar)"
+    ],
+    "real_summary": "Low-slung 2-storey early-1970s brutalist/utilitarian student social pavilion (Oak House Amenity Building 1) housing Squirrels Bar, gig/social spaces, and the lower-level launderette. Matching the adjacent Oak House courts in muted brown-red 1970s brick with bold exposed precast concrete horizontal roof beams and deep fascias, combining mostly solid brick utility flank walls with wide horizontal bar glazing facing the entrance court beneath a flat roof.",
+    "massing_type": "lowrise_1970s_brick_hub",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Low 2-storey 36.9x34.7m (~8.0m) 1970s brick-and-concrete amenity pavilion with recessed ground-floor bar/launderette entry, heavy exposed concrete roof fascia band, solid brick service flank walls, and flat roof"
+    ],
+    "facade": {
+      "primary_material": "brown_red_brick",
+      "wall_hex": "#935140",
+      "wall_hex2": "#7C4436",
+      "trim_hex": "#CCC4B7",
+      "plinth_hex": "#6D463B",
+      "glass_hex": "#3D5162",
+      "mullion_hex": "#383D44",
+      "wwr": 0.28,
+      "bay_width_m": 5.0,
+      "floors_visible": 2,
+      "window_style": "horizontal_ribbon_concrete",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": true,
+      "special_details": "Matching 1970s Oak House muted brown-red brick with bold projecting precast concrete roof fascia/beams; solid brick service/launderette side walls and horizontal glazed bar front."
+    },
+    "roof": {
+      "shape": "flat_gravel_plant",
+      "roof_hex": "#5C6168",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Flat 1970s institutional membrane/gravel roof with bold concrete perimeter fascia and modest kitchen/bar ventilation flues."
+    }
+  },
+  "FF08": {
+    "id": "FF08",
+    "name": "Firs Pavilion",
+    "verified_sources": [
+      "https://manchestervictorianarchitects.org.uk (Firs Athletic Ground Pavilion, designed by J.W. Beaumont 1898-1900 — red brick, half-timbering, red tiled roof, octagonal clock tower & viewing terrace)",
+      "https://www.pitchcare.com (confirms traditional brick & half-timbered 'Magpie' vernacular clubhouse still stands at Fallowfield)",
+      "https://www.manchester.ac.uk (Owens College Fallowfield Athletic Ground / Armitage Sports Grounds, Moseley Road)",
+      "Local OSM armitage.osm way 77910799 (48.9x19.3m, building=pavilion, name=Firs Pavilion)"
+    ],
+    "real_summary": "Historic late-Victorian/Edwardian cricket and athletics clubhouse designed by J.W. Beaumont and opened in 1900 for the Owens College Fallowfield Athletic Ground — NOT a contemporary grey-roofed building. Built in classic Cheshire/Lancashire 'Magpie' vernacular style combining a warm red-brick ground floor and covered pitch-facing spectator veranda with black-and-white half-timbered upper gables (cream plaster infill with dark oak timber framing), crowned by a steep pitched red clay tiled roof and a distinctive central octagonal clock tower/cupola.",
+    "massing_type": "edwardian_halftimber_pavilion",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Ground storey (48.9x19.3m, ~4.0m): warm Victorian red-brick changing-room core fronted by a deep covered pitch-facing timber-and-brick spectator viewing veranda",
+      "Upper storey & projecting gables (~4.0-7.5m): cream roughcast plaster panels framed in dark oak half-timbering ('Magpie' mock-Tudor vernacular) with multi-pane white casement windows",
+      "Steeply pitched red-terracotta clay tiled roof (~8.5m ridge) centered on a signature octagonal timber-and-tile clock tower/cupola"
+    ],
+    "facade": {
+      "primary_material": "red_brick_and_halftimber",
+      "wall_hex": "#A84E3B",
+      "wall_hex2": "#EAE3D4",
+      "trim_hex": "#3A2B22",
+      "plinth_hex": "#7B3D30",
+      "glass_hex": "#394D5C",
+      "mullion_hex": "#E5E1D8",
+      "wwr": 0.24,
+      "bay_width_m": 4.6,
+      "floors_visible": 2,
+      "window_style": "edwardian_timber_casement",
+      "ground_floor": "stone_arcade",
+      "solid_end_walls": true,
+      "special_details": "Major correction: authentic 1900 J.W. Beaumont 'Magpie' pavilion featuring red brick ground storey, covered spectator veranda, cream-plaster & dark-oak half-timbered upper floor/gables, red clay tiled roof, and central octagonal clock cupola."
+    },
+    "roof": {
+      "shape": "pitched_terracotta",
+      "roof_hex": "#9C4C38",
+      "has_penthouses": false,
+      "has_skylights": false,
+      "has_green_roof": false,
+      "satellite_notes": "Distinctive steep-pitched weathered red-terracotta clay tile roof with cross-gables, brick chimneys, and central octagonal clock cupola overlooking the Firs grass pitches."
+    }
+  },
+  "FF09": {
+    "id": "FF09",
+    "name": "Firs Botanical Grounds & Greenhouses",
+    "verified_sources": [
+      "https://www.manchester.ac.uk/research/environment/facilities/firs-environmental-research-station/ (Firs Environmental Research Station, Living Plant Collection, research glasshouses & biomes)",
+      "British Bryological Society & Exotic Fern Group (historic Moss House & glasshouse ranges)",
+      "Local OSM armitage.osm 2 greenhouse outers: way 958956795 (Elizabeth G. Cutter Greenhouse, 61.5x11.8m, building=greenhouse) & way 958956797 (The Range, 44.2x6.9m, building=greenhouse, building:levels=1)"
+    ],
+    "real_summary": "Single-storey botanical research glasshouse complex at the Firs Environmental Research Station comprising the modern multi-bay pitched aluminium-and-clear-glass Elizabeth G. Cutter Greenhouse (61.5m long) and the adjacent traditional pitched glasshouse range ('The Range', 44.1m long). Both structures are genuinely ~82% transparent glazing framed by crisp white/silver aluminium glazing bars and ridge vents sitting atop low ~0.9m red-brick dwarf base walls — the sole all-glass greenhouse complex in the enclave shard.",
+    "massing_type": "botanical_glasshouse_range",
+    "use_osm_parts": false,
+    "parts_override": [
+      "Outer #0 Elizabeth G. Cutter Greenhouse (way 958956795, 61.5x11.8m, 1F): modern multi-bay pitched transparent aluminium-framed research glasshouse (~5.5-6.5m to glass ridge) on low ~0.9m red-brick/concrete dwarf plinth",
+      "Outer #1 The Range (way 958956797, 44.1x7.0m, 1F): narrow traditional pitched botanical glasshouse range (~4.5-5.0m to glass ridge) with crisp white/silver glazing bars on low red-brick dwarf wall"
+    ],
+    "facade": {
+      "primary_material": "greenhouse_glass",
+      "wall_hex": "#BBD7E2",
+      "wall_hex2": "#9AC2D1",
+      "trim_hex": "#E5ECEB",
+      "plinth_hex": "#9C5340",
+      "glass_hex": "#AED1DE",
+      "mullion_hex": "#DFE7E6",
+      "wwr": 0.82,
+      "bay_width_m": 3.8,
+      "floors_visible": 1,
+      "window_style": "botanical_glasshouse_grid",
+      "ground_floor": "solid_brick_plinth",
+      "solid_end_walls": false,
+      "special_details": "Authentic transparent botanical research greenhouses with fine white/silver aluminium glazing bars, opening roof ridge vents, fully glazed gable ends, and low ~0.9m red-brick dwarf base walls."
+    },
+    "roof": {
+      "shape": "pitched_glass_greenhouse",
+      "roof_hex": "#C5E0EA",
+      "has_penthouses": false,
+      "has_skylights": true,
+      "has_green_roof": false,
+      "satellite_notes": "Highly reflective bright pitched transparent glass roofs with fine white/silver glazing ribs and ridge vents running along both greenhouse ranges."
+    }
+  }
+}
