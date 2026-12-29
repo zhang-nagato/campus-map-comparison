@@ -1,6 +1,6 @@
 # Campus Map Comparison（高校校园平面与三维地图对比集）
 
-本项目收录八组同比例尺高校校园平面地图对比、历史演进与三维交互校园地图研究的完整成果，包括交互式 2D/3D HTML 地图、高分辨率主图与分图索引、矢量 SVG、PDF 图册、校园占地面积/建筑面积/容积率估算报告与 Excel 明细表，以及制图与三维引擎源码。
+本项目收录九组同比例尺高校校园平面地图对比、历史演进与三维交互校园地图研究的完整成果，包括交互式 2D/3D HTML 地图、高分辨率主图与分图索引、矢量 SVG、PDF 图册、校园占地面积/建筑面积/容积率估算报告与 Excel 明细表，以及制图与三维引擎源码。
 
 ## 🌐 在线预览（GitHub Pages）
 
@@ -13,6 +13,7 @@
 - **项目六 · 曼彻斯特大学与原 VUM / UMIST 历史演进与对照（终版互动地图）**：https://zhang-nagato.github.io/campus-map-comparison/manchester-campus-history/
 - **项目七 · 台湾大学（校总区）vs 东京大学（本乡地区）校园地图对比**：https://zhang-nagato.github.io/campus-map-comparison/ntu-vs-utokyo/
 - **项目八 · 曼彻斯特大学 3D 交互式校园地图**：https://zhang-nagato.github.io/campus-map-comparison/manchester-3d-map/
+- **项目九 · 英国六校校园对比（曼大与伦敦五校：UCL / KCL / LSE / SOAS / LSHTM）**：https://zhang-nagato.github.io/campus-map-comparison/uk-six-universities/
 
 ---
 
@@ -40,11 +41,17 @@
 - **主成果**：`ntu_utokyo_campus_comparison.html`（及 `index.html`）、同比例尺 PNG 与无损矢量 SVG、`data/`（`ntu_osm.json`、`utokyo_osm.json`）
 
 ### 8. [`manchester-3d-map/`](./manchester-3d-map/) — 曼彻斯特大学 3D 交互式校园地图
-- **在线应用与单文件包**
-  - [`index.html`](./manchester-3d-map/index.html)（模块化 WebGL / Three.js 3D 交互式校园地图，实测边界 89.0 万㎡，覆盖 98 栋核验建筑）
-  - [`曼彻斯特大学3D交互式校园地图.html`](./manchester-3d-map/曼彻斯特大学3D交互式校园地图.html)（单文件自包含离线版本）
-- **三维引擎与前端源码**
-  - `app.js`、`app.css`、`arch_engine.js`、`arch_landmarks_heritage.js`、`arch_landmarks_modern.js`、`materials_and_arch.js`、`three.min.js`
-- **数据构建与打包脚本及建筑档案**
-  - `build_map_data.py`、`bundle.py`
-  - `uom_3d_data.json`、`arch_dossier.json`、`verified_98_specs.json`、`specs_core.json`、`specs_north.json`、`specs_south.json`、`specs_enclaves.json`
+- **主成果**：`index.html`（模块化 WebGL/Three.js 版）、`曼彻斯特大学3D交互式校园地图.html`（单文件离线版）、三维引擎源码、98 栋核验建筑数据与构建脚本
+
+### 9. [`uk-six-universities/`](./uk-six-universities/) — UK Six Universities Campus Comparison（曼大与伦敦五校校园对比 · 终版）
+- **终版主成果**
+  - [`曼大与伦敦五校校园平面地图对比_终版.html`](./uk-six-universities/曼大与伦敦五校校园平面地图对比_终版.html)（亦作为目录默认首页 `index.html`）
+  - [`曼大与伦敦五校校园平面地图对比_终版.pdf`](./uk-six-universities/曼大与伦敦五校校园平面地图对比_终版.pdf)（三页 A2 同比例尺对照图册）
+  - [`曼大与伦敦五校校园平面对比_01_同比例三板块主图.png`](./uk-six-universities/曼大与伦敦五校校园平面对比_01_同比例三板块主图.png)
+  - [`曼大与伦敦五校校园平面对比_02_伦敦双板块核心放大与汇总.png`](./uk-six-universities/曼大与伦敦五校校园平面对比_02_伦敦双板块核心放大与汇总.png)
+  - [`曼大与伦敦五校校园平面对比_03_六校全建筑分类索引.png`](./uk-six-universities/曼大与伦敦五校校园平面对比_03_六校全建筑分类索引.png)
+  - [`曼大与伦敦五校校园建筑清单与空间布局对比报告.md`](./uk-six-universities/曼大与伦敦五校校园建筑清单与空间布局对比报告.md)
+  - [`曼大与伦敦五校主要建筑与空间指标对照.xlsx`](./uk-six-universities/曼大与伦敦五校主要建筑与空间指标对照.xlsx)
+- **代码与结构化数据（`code/`）**
+  - 全部 10 个 Python 源码脚本（`fetch_london_data.py`、`inspect_london_osm.py`、`dump_audit.py`、`find_targets.py`、`check_geometries.py`、`verify_remaining.py`、`build_dataset.py`、`render_london_svgs.py`、`build_excel_and_report.py`、`build_plates_and_web.py`）
+  - 结构化数据与矢量底图：`six_schools_data.json`、`parsed/`（Bloomsbury & Strand 目录与几何 JSON）、`svgs/`（1:4000 / 1:8000 双板块矢量底图）
