@@ -1,6 +1,6 @@
 # Campus Map Comparison（高校校园平面与三维地图对比集）
 
-本项目收录十一组同比例尺高校校园平面地图对比、历史演进与三维交互校园地图研究的完整成果，包括交互式 2D/3D HTML 地图、高分辨率主图与分图索引、矢量 SVG、PDF 图册、校园占地面积/建筑面积/容积率估算报告与 Excel 明细表，以及制图与三维引擎源码。
+本项目收录十二组同比例尺高校校园平面地图对比、历史演进与三维交互校园地图研究的完整成果，包括交互式 2D/3D HTML 地图、高分辨率主图与分图索引、矢量 SVG、PDF 图册、校园占地面积/建筑面积/容积率估算报告与 Excel 明细表，以及制图与三维引擎源码。
 
 ## 🌐 在线预览（GitHub Pages）
 
@@ -16,6 +16,7 @@
 - **项目九 · 英国六校校园对比（曼大与伦敦五校）**：https://zhang-nagato.github.io/campus-map-comparison/uk-six-universities/
 - **项目十 · 三校建筑与空间布局对比（曼大 vs 匹兹堡大学 & 卡内基梅隆大学）**：https://zhang-nagato.github.io/campus-map-comparison/manchester-vs-pitt-cmu/
 - **项目十一 · 曼彻斯特大学 vs 波士顿双校（波士顿大学 BU + 麻省理工学院 MIT）**：https://zhang-nagato.github.io/campus-map-comparison/manchester-vs-bu-mit/
+- **项目十二 · 曼彻斯特大学 vs 伊利诺伊大学香槟分校（UIUC）**：https://zhang-nagato.github.io/campus-map-comparison/manchester-vs-uiuc/
 
 ---
 
@@ -31,13 +32,14 @@
 8. [`manchester-3d-map/`](./manchester-3d-map/) — 曼彻斯特大学 3D 交互式校园地图
 9. [`uk-six-universities/`](./uk-six-universities/) — 曼彻斯特大学与伦敦五校（UCL / KCL / LSE / SOAS / LSHTM）
 10. [`manchester-vs-pitt-cmu/`](./manchester-vs-pitt-cmu/) — 曼彻斯特大学与匹兹堡双校（Pitt & CMU）
-11. [`manchester-vs-bu-mit/`](./manchester-vs-bu-mit/) — 曼彻斯特大学与波士顿双校（波士顿大学 BU + 麻省理工学院 MIT）
+11. [`manchester-vs-bu-mit/`](./manchester-vs-bu-mit/) — 曼彻斯特大学与波士顿双校（BU + MIT）
+12. [`manchester-vs-uiuc/`](./manchester-vs-uiuc/) — 曼彻斯特大学与伊利诺伊大学香槟分校（UIUC）
     - **终版主成果**：
-      - [`曼大与波士顿双校校园平面地图对比_终版.html`](./manchester-vs-bu-mit/曼大与波士顿双校校园平面地图对比_终版.html)（及目录默认首页 `index.html`）
-      - [`曼大与波士顿双校校园平面地图对比_终版.pdf`](./manchester-vs-bu-mit/曼大与波士顿双校校园平面地图对比_终版.pdf)
-      - [`曼大与波士顿双校校园平面对比_01_同比例双板块主图.png`](./manchester-vs-bu-mit/曼大与波士顿双校校园平面对比_01_同比例双板块主图.png)
-      - [`曼大与波士顿双校校园平面对比_02_BU与MIT核心放大与汇总.png`](./manchester-vs-bu-mit/曼大与波士顿双校校园平面对比_02_BU与MIT核心放大与汇总.png)
-      - [`曼大与波士顿双校校园平面对比_03_三校全建筑分类索引.png`](./manchester-vs-bu-mit/曼大与波士顿双校校园平面对比_03_三校全建筑分类索引.png)
-      - [`曼大与波士顿双校校园建筑清单与空间布局对比报告.md`](./manchester-vs-bu-mit/曼大与波士顿双校校园建筑清单与空间布局对比报告.md)
-      - [`曼大与波士顿双校主要建筑与空间指标对照.xlsx`](./manchester-vs-bu-mit/曼大与波士顿双校主要建筑与空间指标对照.xlsx)
-    - **代码与结构化数据（`code/`）**：全部 8 个 Python 源码脚本、`three_schools_data.json`、`parsed/`（`boston_catalog.json`、`boston_geoms.json`）、`svgs/`（1:6000 / 1:10000 矢量底图）
+      - [`曼大与UIUC校园平面地图对比_终版.html`](./manchester-vs-uiuc/曼大与UIUC校园平面地图对比_终版.html)（及目录默认首页 `index.html`）
+      - [`曼大与UIUC校园平面地图对比_终版.pdf`](./manchester-vs-uiuc/曼大与UIUC校园平面地图对比_终版.pdf)
+      - [`曼大与UIUC校园平面对比_01_同比例双校主图.png`](./manchester-vs-uiuc/曼大与UIUC校园平面对比_01_同比例双校主图.png)
+      - [`曼大与UIUC校园平面对比_02_UIUC双核放大与指标汇总.png`](./manchester-vs-uiuc/曼大与UIUC校园平面对比_02_UIUC双核放大与指标汇总.png)
+      - [`曼大与UIUC校园平面对比_03_两校全建筑分类索引.png`](./manchester-vs-uiuc/曼大与UIUC校园平面对比_03_两校全建筑分类索引.png)
+      - [`曼大与UIUC校园建筑清单与空间布局对比报告.md`](./manchester-vs-uiuc/曼大与UIUC校园建筑清单与空间布局对比报告.md)
+      - [`曼大与UIUC主要建筑与空间指标对照.xlsx`](./manchester-vs-uiuc/曼大与UIUC主要建筑与空间指标对照.xlsx)
+    - **代码与结构化数据（`code/`）**：全部 6 个 Python 源码脚本、`two_schools_data.json`、`parsed/`（`uiuc_catalog.json`、`uiuc_geoms.json`）、`svgs/`（1:5000 / 1:10000 矢量底图）
