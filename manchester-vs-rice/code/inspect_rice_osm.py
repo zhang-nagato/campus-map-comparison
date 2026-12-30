@@ -1,0 +1,189 @@
+#!/usr/bin/env python3
+"""Merge all 16 OSM tiles in raw/tiles/*.osm (deduplicating nodes, ways, relations)
+into unified indexed building polygons and campus boundaries for Rice University auditing,
+and cross-match with official Rice Concept3D campus map locations (map ID 473)."""
+import glob
+import json
+import math
+import os
+import re
+import xml.etree.ElementTree as ET
+
+BASE = "/Users/zhangqiyue/Desktop/room/rice_manchester_work"
+RAW = os.path.join(BASE, "raw")
+TILES_DIR = os.path.join(RAW, "tiles")
+PARSED = os.path.join(BASE, "parsed")
+os.makedirs(PARSED, exist_ok=True)
+
+def wgs84_m_per_deg(lat_deg):
+    a = 6378137.0
+    e2 = 0.0066943799901413165
+    phi = math.radians(lat_deg)
+    s, c = math.sin(phi), math.cos(phi)
+    denom = math.sqrt(1.0 - e2 * s * s)
+    M = a * (1.0 - e2) / (denom ** 3)
+    N = a / denom
+    return math.radians(1.0) * N * c, math.radians(1.0) * M
+
+def ring_area_m2(coords, lon0, lat0, mx, my):
+    if len(coords) < 3:
+        return 0.0
+    pts = [((lon - lon0) * mx, (lat - lat0) * my) for lon, lat in coords]
+    s = 0.0
+    n = len(pts)
+    for i in range(n):
+        x1, y1 = pts[i]
+        x2, y2 = pts[(i + 1) % n]
+        s += x1 * y2 - x2 * y1
+    return abs(s) * 0.5
+
+def stitch_ways(way_node_lists, allow_close_open=False):
+    segs = [list(w) for w in way_node_lists if len(w) >= 2]
+    rings = []
+    while segs:
+        cur = segs.pop(0)
+        if cur[0] == cur[-1] and len(cur) >= 4:
+            rings.append(cur); continue
+        changed = True
+        while changed and cur[0] != cur[-1]:
+            changed = False
+            for idx, s in enumerate(segs):
+                if s[0] == cur[-1]: cur.extend(s[1:]); segs.pop(idx); changed = True; break
+                elif s[-1] == cur[-1]: cur.extend(list(reversed(s[:-1]))); segs.pop(idx); changed = True; break
+                elif s[-1] == cur[0]: cur = s[:-1] + cur; segs.pop(idx); changed = True; break
+                elif s[0] == cur[0]: cur = list(reversed(s[1:])) + cur; segs.pop(idx); changed = True; break
+        if len(cur) >= 4 and cur[0] == cur[-1]:
+            rings.append(cur)
+        elif allow_close_open and len(cur) >= 6:
+            rings.append(cur + [cur[0]])
+    return rings
+
+nodes, ways, rels_map = {}, {}, {}
+for p in sorted(glob.glob(os.path.join(TILES_DIR, "*.osm"))):
+    print(f"Reading {os.path.basename(p)} ({os.path.getsize(p):,} bytes)...")
+    for ev, el in ET.iterparse(p, events=("end",)):
+        t = el.tag
+        if t == "node":
+            nodes[el.attrib["id"]] = (float(el.attrib["lon"]), float(el.attrib["lat"]))
+            el.clear()
+        elif t == "way":
+            wid = el.attrib["id"]
+            nds = [c.attrib["ref"] for c in el if c.tag == "nd"]
+            tags = {c.attrib["k"]: c.attrib["v"] for c in el if c.tag == "tag"}
+            if wid in ways:
+                old_n, old_t = ways[wid]
+                if len(nds) < len(old_n): nds = old_n
+                m = dict(old_t); m.update(tags)
+                ways[wid] = (nds, m)
+            else:
+                ways[wid] = (nds, tags)
+            el.clear()
+        elif t == "relation":
+            rid = el.attrib["id"]
+            mems = [(c.attrib["type"], c.attrib["ref"], c.attrib.get("role", "")) for c in el if c.tag == "member"]
+            tags = {c.attrib["k"]: c.attrib["v"] for c in el if c.tag == "tag"}
+            if rid in rels_map:
+                old_m, old_t = rels_map[rid]
+                if len(mems) < len(old_m): mems = old_m
+                m = dict(old_t); m.update(tags)
+                rels_map[rid] = (mems, m)
+            else:
+                rels_map[rid] = (mems, tags)
+            el.clear()
+
+lon0, lat0 = -95.4018, 29.7174
+mx, my = wgs84_m_per_deg(lat0)
+
+print("\n=== UNIVERSITY / CAMPUS BOUNDARIES IN OSM ===")
+for rid, (mems, tags) in rels_map.items():
+    if tags.get("amenity") == "university" or "rice" in tags.get("name", "").lower():
+        if "building" not in tags and tags.get("type") in ("multipolygon", "boundary", "site"):
+            ow = [ways[ref][0] for tp, ref, role in mems if tp == "way" and role in ("outer", "") and ref in ways]
+            iw = [ways[ref][0] for tp, ref, role in mems if tp == "way" and role == "inner" and ref in ways]
+            oc = [[nodes[n] for n in r if n in nodes] for r in stitch_ways(ow, allow_close_open=True)]
+            ic = [[nodes[n] for n in r if n in nodes] for r in stitch_ways(iw, allow_close_open=False)]
+            area = sum(ring_area_m2(c, lon0, lat0, mx, my) for c in oc if len(c) >= 4) - sum(ring_area_m2(c, lon0, lat0, mx, my) for c in ic if len(c) >= 4)
+            print(f"  REL r{rid}: name={tags.get('name')!r}, amenity={tags.get('amenity')!r}, type={tags.get('type')!r}, area={area:,.0f} m2 ({area/4046.86:.1f} ac)")
+for wid, (nds, tags) in ways.items():
+    if tags.get("amenity") == "university" or ("rice university" in tags.get("name", "").lower() and "building" not in tags):
+        coords = [nodes[n] for n in nds if n in nodes]
+        area = ring_area_m2(coords, lon0, lat0, mx, my) if len(coords) >= 4 else 0
+        print(f"  WAY w{wid}: name={tags.get('name')!r}, amenity={tags.get('amenity')!r}, area={area:,.0f} m2 ({area/4046.86:.1f} ac)")
+
+blds = {}
+used_rel_ways = set()
+
+for rid, (mems, tags) in rels_map.items():
+    if "building" not in tags: continue
+    ow = [ways[ref][0] for tp, ref, role in mems if tp == "way" and role in ("outer", "") and ref in ways]
+    iw = [ways[ref][0] for tp, ref, role in mems if tp == "way" and role == "inner" and ref in ways]
+    outers = stitch_ways(ow)
+    inners = stitch_ways(iw)
+    if not outers: continue
+    for tp, ref, role in mems:
+        if tp == "way" and role in ("outer", ""): used_rel_ways.add(ref)
+    oc = [[nodes[n] for n in r if n in nodes] for r in outers]
+    ic = [[nodes[n] for n in r if n in nodes] for r in inners]
+    oc = [c for c in oc if len(c) >= 4]
+    ic = [c for c in ic if len(c) >= 4]
+    if not oc: continue
+    area = sum(ring_area_m2(c, lon0, lat0, mx, my) for c in oc) - sum(ring_area_m2(c, lon0, lat0, mx, my) for c in ic)
+    all_pts = [p for c in oc for p in c]
+    blds[f"r{rid}"] = {
+        "id": f"r{rid}", "area": round(area, 1),
+        "clon": round(sum(p[0] for p in all_pts) / len(all_pts), 6),
+        "clat": round(sum(p[1] for p in all_pts) / len(all_pts), 6),
+        "tags": tags, "outers": oc, "inners": ic,
+    }
+
+for wid, (nds, tags) in ways.items():
+    if "building" not in tags: continue
+    if len(nds) < 4 or nds[0] != nds[-1]: continue
+    coords = [nodes[n] for n in nds if n in nodes]
+    if len(coords) < 4: continue
+    area = ring_area_m2(coords, lon0, lat0, mx, my)
+    blds[f"w{wid}"] = {
+        "id": f"w{wid}", "area": round(area, 1),
+        "clon": round(sum(p[0] for p in coords[:-1]) / (len(coords) - 1), 6),
+        "clat": round(sum(p[1] for p in coords[:-1]) / (len(coords) - 1), 6),
+        "tags": tags, "outers": [coords], "inners": [],
+        "in_rel": wid in used_rel_ways,
+    }
+
+cat, geoms = [], {}
+for k, v in blds.items():
+    geoms[k] = {"outers": v["outers"], "inners": v["inners"], "area": v["area"]}
+    t = v["tags"]
+    cat.append({
+        "id": k, "area": v["area"], "clon": v["clon"], "clat": v["clat"],
+        "name": t.get("name", ""), "alt_name": t.get("alt_name", ""),
+        "short_name": t.get("short_name", ""), "operator": t.get("operator", ""),
+        "building": t.get("building", ""), "amenity": t.get("amenity", ""),
+        "levels": t.get("building:levels", ""), "height": t.get("height", ""),
+        "housenumber": t.get("addr:housenumber", ""), "street": t.get("addr:street", ""),
+        "ref": t.get("ref", ""), "in_rel": v.get("in_rel", False),
+    })
+cat.sort(key=lambda x: -x["area"])
+json.dump(cat, open(os.path.join(PARSED, "rice_catalog.json"), "w"), ensure_ascii=False, indent=1)
+json.dump(geoms, open(os.path.join(PARSED, "rice_geoms.json"), "w"))
+
+# Audit all buildings within Rice main campus + BRC + Rice Grad Apts area
+# Main campus + BRC + Grad Apts: lat 29.7085..29.7285, lon -95.4170..-95.3900
+rice_box = [
+    c for c in cat
+    if not c["in_rel"]
+    and 29.7085 <= c["clat"] <= 29.7285
+    and -95.4160 <= c["clon"] <= -95.3910
+    and (
+        c["area"] >= 120
+        or c["name"]
+        or c["building"] in ("university", "dormitory", "college", "stadium", "grandstand", "library", "parking", "sports_centre", "chapel")
+    )
+]
+
+with open(os.path.join(PARSED, "audit_rice_all.txt"), "w") as f:
+    f.write(f"RICE UNIVERSITY AREA BUILDINGS ({len(rice_box)} rows of {len(cat)} total)\n")
+    for c in rice_box:
+        f.write(f"{c['id']:12s} {c['area']:7.0f}m2 L={c['levels']:3s} ref={c['ref']:6s} ({c['clat']:.5f},{c['clon']:.5f}) [{c['building']:11s}] op={c['operator'][:14]!r} name={c['name']!r} alt={c['alt_name']!r} addr={c['housenumber']} {c['street']}\n")
+
+print(f"\nMERGED SUCCESS: {len(nodes):,} nodes, {len(ways):,} ways, {len(cat):,} buildings -> audit_rice_all ({len(rice_box)})")

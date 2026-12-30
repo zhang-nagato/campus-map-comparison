@@ -1,6 +1,6 @@
 # Campus Map Comparison（高校校园平面与三维地图对比集）
 
-本项目收录十五组同比例尺高校校园平面地图对比、历史演进与三维交互校园地图研究的完整成果，包括交互式 2D/3D HTML 地图、高分辨率主图与分图索引、矢量 SVG、PDF 图册、校园占地面积/建筑面积/容积率估算报告与 Excel 明细表，以及制图与三维引擎源码。
+本项目收录十六组同比例尺高校校园平面地图对比、历史演进与三维交互校园地图研究的完整成果，包括交互式 2D/3D HTML 地图、高分辨率主图与分图索引、矢量 SVG、PDF 图册、校园占地面积/建筑面积/容积率估算报告与 Excel 明细表，以及制图与三维引擎源码。
 
 ## 🌐 在线预览（GitHub Pages）
 
@@ -20,6 +20,7 @@
 - **项目十三 · 曼彻斯特大学 vs 佐治亚理工学院（Georgia Tech）**：https://zhang-nagato.github.io/campus-map-comparison/manchester-vs-gatech/
 - **项目十四 · 曼彻斯特大学 vs 康奈尔大学（Cornell University）**：https://zhang-nagato.github.io/campus-map-comparison/manchester-vs-cornell/
 - **项目十五 · 曼彻斯特大学 vs 南肯辛顿三校（帝国理工 IC / RCA / RCM 及文博地标）**：https://zhang-nagato.github.io/campus-map-comparison/manchester-vs-south-kensington/
+- **项目十六 · 曼彻斯特大学 vs 美国莱斯大学（Rice University）**：https://zhang-nagato.github.io/campus-map-comparison/manchester-vs-rice/
 
 ---
 
@@ -39,13 +40,14 @@
 12. [`manchester-vs-uiuc/`](./manchester-vs-uiuc/) — 曼彻斯特大学与伊利诺伊大学香槟分校（UIUC）
 13. [`manchester-vs-gatech/`](./manchester-vs-gatech/) — 曼彻斯特大学与佐治亚理工学院（Georgia Tech）
 14. [`manchester-vs-cornell/`](./manchester-vs-cornell/) — 曼彻斯特大学与康奈尔大学（Cornell University）
-15. [`manchester-vs-south-kensington/`](./manchester-vs-south-kensington/) — 曼彻斯特大学与南肯辛顿三校（帝国理工 IC / 皇家艺术学院 RCA / 皇家音乐学院 RCM 及文博地标）
+15. [`manchester-vs-south-kensington/`](./manchester-vs-south-kensington/) — 曼彻斯特大学与南肯辛顿三校（IC / RCA / RCM）
+16. [`manchester-vs-rice/`](./manchester-vs-rice/) — 曼彻斯特大学与美国莱斯大学（Rice University）
     - **终版主成果**：
-      - [`曼大与南肯辛顿三校校园平面地图对比_终版.html`](./manchester-vs-south-kensington/曼大与南肯辛顿三校校园平面地图对比_终版.html)（及目录默认首页 `index.html`）
-      - [`曼大与南肯辛顿三校校园平面地图对比_终版.pdf`](./manchester-vs-south-kensington/曼大与南肯辛顿三校校园平面地图对比_终版.pdf)
-      - [`曼大与南肯辛顿三校校园平面对比_01_同比例双板块主图.png`](./manchester-vs-south-kensington/曼大与南肯辛顿三校校园平面对比_01_同比例双板块主图.png)
-      - [`曼大与南肯辛顿三校校园平面对比_02_南肯辛顿双核放大与指标汇总.png`](./manchester-vs-south-kensington/曼大与南肯辛顿三校校园平面对比_02_南肯辛顿双核放大与指标汇总.png)
-      - [`曼大与南肯辛顿三校校园平面对比_03_四校全建筑与文博地标索引.png`](./manchester-vs-south-kensington/曼大与南肯辛顿三校校园平面对比_03_四校全建筑与文博地标索引.png)
-      - [`曼大与南肯辛顿三校校园建筑清单与空间布局对比报告.md`](./manchester-vs-south-kensington/曼大与南肯辛顿三校校园建筑清单与空间布局对比报告.md)
-      - [`曼大与南肯辛顿三校主要建筑与空间指标对照.xlsx`](./manchester-vs-south-kensington/曼大与南肯辛顿三校主要建筑与空间指标对照.xlsx)
-    - **代码与结构化数据（`code/`）**：全部 9 个 Python 源码脚本、`four_schools_data.json`、`parsed/`（`sk_catalog.json`、`sk_geoms.json`）、`svgs/`（1:3000 / 1:8000 矢量底图）
+      - [`曼大与莱斯大学校园平面地图对比_终版.html`](./manchester-vs-rice/曼大与莱斯大学校园平面地图对比_终版.html)（及目录默认首页 `index.html`）
+      - [`曼大与莱斯大学校园平面地图对比_终版.pdf`](./manchester-vs-rice/曼大与莱斯大学校园平面地图对比_终版.pdf)
+      - [`曼大与莱斯大学校园平面对比_01_同比例双校主图.png`](./manchester-vs-rice/曼大与莱斯大学校园平面对比_01_同比例双校主图.png)
+      - [`曼大与莱斯大学校园平面对比_02_莱斯双核放大与曼大飞地指标.png`](./manchester-vs-rice/曼大与莱斯大学校园平面对比_02_莱斯双核放大与曼大飞地指标.png)
+      - [`曼大与莱斯大学校园平面对比_03_两校全建筑分类索引.png`](./manchester-vs-rice/曼大与莱斯大学校园平面对比_03_两校全建筑分类索引.png)
+      - [`曼大与莱斯大学校园建筑清单与空间布局对比报告.md`](./manchester-vs-rice/曼大与莱斯大学校园建筑清单与空间布局对比报告.md)
+      - [`曼大与莱斯大学主要建筑与空间指标对照.xlsx`](./manchester-vs-rice/曼大与莱斯大学主要建筑与空间指标对照.xlsx)
+    - **代码与结构化数据（`code/`）**：全部 6 个 Python 源码脚本、`two_schools_data.json`、`parsed/`（`rice_catalog.json`、`rice_geoms.json`）、`svgs/`（1:4000 / 1:8000 矢量底图）
